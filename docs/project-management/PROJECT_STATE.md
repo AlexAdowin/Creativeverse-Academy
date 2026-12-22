@@ -16,6 +16,7 @@ Mise à jour : 2026-12-22.
 - Leçon modèle « Construire une boîte en perspective à deux points de fuite », en français et en anglais, avec figures calculées.
 - Leçon « Ombrer une couleur » (DRW-17), dans les deux langues, relue par un agent distinct.
 - Lecteur de leçons bilingue : parcours, leçons, boîte à manipuler, auto-évaluation avec corrections, seconde évaluation, progression gardée dans le navigateur, export et import.
+- Vérificateur de série d'ombrage dans « Ombrer une couleur » : il mesure les écarts de T, S et V selon les seuils de la leçon et montre la série corrigée. L'apprenant répond lui-même aux critères.
 
 ## Limites connues
 - Le style de l'application est provisoire : design et maquettes sont reportés (D-018).
@@ -45,11 +46,11 @@ D-015 fixe l'étendue du parcours et remplace D-003. D-018 lance le code et repo
 - Sections, exercices et critères en nombre égal dans les deux langues.
 - Relecture par un agent distinct : trois attributions fausses et plusieurs imprécisions trouvées, puis corrigées.
 - Maquette, dans Firefox seulement : trois états de l'horizon, 400 déplacements au clavier sans valeur invalide, auto-évaluation oui/non. Souris et tactile non testés automatiquement.
-- Application, le 2026-12-22 : 37 tests Vitest, ESLint, TypeScript et construction statique réussis.
+- Application, le 2026-12-22 : 45 tests Vitest, ESLint, TypeScript et construction statique réussis.
 - Parcours complet dans Firefox 136 (souris, clavier, largeurs 1280 et 375 px, export et import) : réussi. axe-core : aucune violation sur les cinq pages contrôlées. Des erreurs « Permission denied » viennent du pilote de test (`__bidi_args`) : la page n'en enregistre aucune.
+- Vérificateur de couleurs : saisie au clavier, choix d'une couleur, erreurs, deux langues, largeurs 320, 375 et 1280 px dans Firefox. 22 680 séries justes calculées : aucune accusée à cause des arrondis d'écran.
 - Non testés : tactile, Chrome, Safari, lecteur d'écran. Le script du parcours Firefox n'est pas dans le dépôt (T-118).
 
 ## Prochaine tâche
 1. T-112 : essai des deux leçons dans l'application par le porteur du projet.
-2. T-116 : vérificateur de couleurs dans la leçon « Ombrer une couleur ».
-3. T-113 : suite du module 2.
+2. T-113 : suite du module 2.

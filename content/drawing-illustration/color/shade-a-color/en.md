@@ -103,6 +103,8 @@ Start with the simple series, then add these effects once you can say where the 
 
 Note H, S and V for your five tones, then answer yes or no.
 
+<!-- interactive: shading-series -->
+
 - [ ] H varies by no more than 3 degrees, for a color whose S is at least 40.
   > Set H back to its starting number on the tone that drifted.
 - [ ] S varies by no more than 5 points with the numbers showing, or 10 points by eye.

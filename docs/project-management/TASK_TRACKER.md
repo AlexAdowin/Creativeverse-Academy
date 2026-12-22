@@ -34,6 +34,6 @@ Statuts : à faire, en cours, bloqué, terminé.
 | T-113 | Module 2 complet (DRW-05 à DRW-08) | Après T-112 |
 | T-114 | Spécification et maquette du lecteur de leçons, sans compte ni base | Terminé ; design reporté (D-018) |
 | T-115 | Lecteur de leçons, étapes 1 à 4 de la spécification | Terminé, sauf les tests listés en T-118 |
-| T-116 | Vérificateur de couleurs (teinte, saturation, valeur) dans « Ombrer une couleur » | À faire |
+| T-116 | Vérificateur de couleurs (teinte, saturation, valeur) dans « Ombrer une couleur » | Terminé |
 | T-117 | Reprendre le design et les maquettes | Reporté par le porteur du projet |
 | T-118 | CI : tests, construction et parcours Playwright (Chrome, Firefox, WebKit, tactile) ; essai au lecteur d'écran | À faire |

@@ -103,6 +103,8 @@ Commencez par la série simple, puis ajoutez ces effets quand vous pouvez dire d
 
 Relevez T, S et V de vos cinq tons, puis répondez par oui ou par non.
 
+<!-- interactive: shading-series -->
+
 - [ ] T varie de 3 degrés au plus, pour une couleur dont S vaut au moins 40.
   > Remettez T à sa valeur de départ sur le ton qui s'écarte.
 - [ ] S varie de 5 points au plus avec les nombres affichés, 10 points à l'œil.

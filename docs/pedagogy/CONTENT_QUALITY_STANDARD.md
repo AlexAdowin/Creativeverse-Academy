@@ -25,7 +25,7 @@ En-tête (identifiant, langue, compétence, niveau, prérequis, statut, sources)
 
 - Les modules et leurs titres sont dans `content/<domaine>/path.yaml`.
 - Chaque critère `- [ ]` est suivi de sa correction, sur une ligne `  > …`. Elle s'affiche quand l'apprenant répond « non ».
-- Un exercice interactif s'insère avec `<!-- interactive: two-point-box -->`, au même endroit dans les deux langues.
+- Un exercice interactif s'insère avec `<!-- interactive: two-point-box -->`, au même endroit dans les deux langues. Identifiants disponibles : `web/lib/interactives.ts`.
 - Une figure à plusieurs étapes peut avoir une version pour téléphone, nommée `<figure>.narrow.svg`.
 - Pas de HTML dans les leçons.
 
