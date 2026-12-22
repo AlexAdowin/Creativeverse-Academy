@@ -31,7 +31,7 @@ Date des contrôles : 2026-12-22.
 | S-13 | [Adobe Learn](https://www.adobe.com/learn) | Adobe | Tutoriels | Accessible | À vérifier |
 | S-14 | [Interaction Design Foundation](https://ixdf.org/) | IxDF | Cours et articles | [Conditions lues](https://ixdf.org/about/terms-of-use) (extraits) | Interdit : reproduction, œuvres dérivées, extraction, usage en formation commerciale. Lien seulement |
 | S-15 | [ART 121, Foundations of Drawing](https://courses.vccs.edu/courses/ART121-FoundationsofDrawing/detail) | Virginia's Community Colleges | Programme officiel | Étudiée (objectifs) | Non trouvée. Lien seulement |
-| S-16 | [The Dimensions of Colour](http://www.huevaluechroma.com/) | David Briggs, 2007-2022 | Site de référence sur la couleur | Étudiée en partie (1.3, 2.2, 2.3, 3.5, 8.1, 9.3, 10.1, 10.2, 10.4, 10.5, 10.8) | CC BY-ND 2.5 Australie, usage commercial compris : pas de version modifiée ou traduite |
+| S-16 | [The Dimensions of Colour](http://www.huevaluechroma.com/) | David Briggs, 2007-2022 | Site de référence sur la couleur | Étudiée en partie (1.3, 2.1, 2.2, 2.3, 3.5, 8.1, 9.3, 10.1, 10.2, 10.4, 10.5, 10.8) | CC BY-ND 2.5 Australie, usage commercial compris : pas de version modifiée ou traduite |
 | S-17 | [A Critical Review of Research on Student Self-Assessment](https://www.frontiersin.org/articles/10.3389/feduc.2019.00087/full) | Heidi Andrade, *Frontiers in Education*, 2019 | Revue de recherche | Étudiée en partie | CC BY |
 | S-18 | [CSS Color Module Level 4](https://www.w3.org/TR/css-color-4/) | W3C | Spécification technique | Étudiée en partie (9.1, CIE Lab) | À vérifier avant toute reprise ; lien et reformulation seulement |
 
@@ -56,7 +56,7 @@ Dates de publication : notées seulement lorsqu'elles ont été relevées.
 | B-08 | [*The Human Figure*](https://archive.org/details/human-figure-john-vanderpoel), 1907 | John H. Vanderpoel | Étudié en partie (introduction) |
 | B-09 | [*A Color Notation*](https://www.gutenberg.org/ebooks/26054) | A. H. Munsell (1858-1918) | Étudié en partie (§ 11, 12, 20, 21, échelle des valeurs et photomètre) |
 | B-10 | [*Freehand Perspective and Sketching*](https://archive.org/details/freehandperspec00nortgoog), 1909 | Dora Miriam Norton | Étudié en partie (ch. II à VI, VIII, XXVII, XXXIII, XXXIV) |
-| B-11 | [*Free-Hand Drawing, Light and Shade and Free-Hand Perspective*](https://archive.org/details/freehanddrawingl00crosiala), 1892 | Anson Kent Cross (1862-1944) | Étudié en partie (p. 123 à 126) |
+| B-11 | [*Free-Hand Drawing, Light and Shade and Free-Hand Perspective*](https://archive.org/details/freehanddrawingl00crosiala), 1892 | Anson Kent Cross (1862-1944) | Étudié en partie (p. 17, 123 à 126) |
 
 **Droits sur les ouvrages anciens.** B-03 à B-06 et B-09 sont diffusés par Project Gutenberg, qui vérifie le domaine public pour les États-Unis. Dans les pays qui protègent une œuvre 70 ans après la mort de l'auteur, Speed (mort en 1957) reste protégé jusqu'à la fin de 2027. On reformule donc, sans reprendre ses textes ni ses images. La situation de B-07 et B-08 est à confirmer avant toute reprise d'image. Internet Archive indique que B-10 et B-11 ne sont plus protégés aux États-Unis ; la date de mort de Norton n'a pas été trouvée. L'exemplaire de B-10 vient de Google, qui demande un usage non commercial de ses fichiers : on ne redistribue ni le fichier ni ses images.
 

@@ -16,7 +16,7 @@ ARCHIVE = {"B-07-bridgman": "constructive-anatomy-by-george-b.-bridgman",
            "B-08-vanderpoel": "human-figure-john-vanderpoel",
            "B-10-norton": "freehandperspec00nortgoog",
            "B-11-cross": "freehanddrawingl00crosiala"}
-BRIGGS = ["013", "022", "023", "035", "081", "093", "101", "102", "104", "105", "108"]
+BRIGGS = ["013", "021", "022", "023", "035", "081", "093", "101", "102", "104", "105", "108"]
 KRITA = "https://docs.krita.org/en/"
 PAGES = {
     "S-02-ctrlpaint-library": "https://www.ctrlpaint.com/library",

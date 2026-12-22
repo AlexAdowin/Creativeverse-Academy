@@ -28,6 +28,9 @@ Termes à employer dans les leçons. Les définitions sont des formulations de l
 | terminateur | terminator | Limite entre la zone éclairée et l'ombre propre |
 | ombre propre | form shadow | Partie du volume détournée de la lumière |
 | ombre portée | cast shadow | Zone privée de lumière par un autre objet |
+| ombre de contact | contact shadow | Zone très sombre où deux surfaces se touchent |
+| lumière réfléchie | reflected light | Lumière renvoyée dans l'ombre par les surfaces voisines |
+| contre-jour | backlight | Lumière placée derrière le sujet |
 | contraste simultané | simultaneous contrast | Changement d'apparence d'une couleur selon ses voisines |
 | miniature | thumbnail | Petit croquis de composition |
 | geste | gesture | Action générale d'une pose |

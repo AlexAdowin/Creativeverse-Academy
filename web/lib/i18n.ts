@@ -98,6 +98,20 @@ const fr = {
     tooLight: (gap: number) => `Trop claire de ${gap} : assombrissez-la.`,
     tooDark: (gap: number) => `Trop foncée de ${gap} : éclaircissez-la.`,
   },
+  sphere: {
+    label: "Boule mate posée au sol, éclairée par une seule lumière",
+    turn: "Tourner la lumière",
+    height: "Hauteur de la lumière",
+    show: "Montrer les zones",
+    legend: "A : lumière. B : ombre propre. C : ombre portée. Ligne orange : terminateur.",
+    sides: {
+      front: "Lumière de face : la plus grande partie de l’ombre propre est cachée.",
+      side: "Les deux zones de la boule se voient bien.",
+      back: "Contre-jour : l’ombre propre occupe plus de la moitié de la boule visible.",
+    },
+    length: (n: string) => `Au sol, la longueur de l’ombre portée vaut ${n} fois la largeur de la boule.`,
+    help: "Devinez où passe la limite de l’ombre, puis cochez « Montrer les zones » pour vérifier.",
+  },
   shading: {
     label: "Vérificateur de série d’ombrage",
     help: "Ces nombres sont un exemple raté : la rangée B de la leçon. Remplacez-les par les vôtres, ou touchez une case de couleur pour la choisir.",
@@ -212,6 +226,20 @@ const en: Dictionary = {
     close: "Right.",
     tooLight: (gap) => `Too light by ${gap}: make it darker.`,
     tooDark: (gap) => `Too dark by ${gap}: make it lighter.`,
+  },
+  sphere: {
+    label: "Matte ball on the floor, lit by a single light",
+    turn: "Turn the light",
+    height: "Height of the light",
+    show: "Show the zones",
+    legend: "A: light. B: form shadow. C: cast shadow. Orange line: terminator.",
+    sides: {
+      front: "Light from the front: most of the form shadow is hidden.",
+      side: "Both zones of the ball are easy to see.",
+      back: "Backlight: the form shadow covers more than half of the ball you see.",
+    },
+    length: (n) => `On the floor, the cast shadow measures ${n} × the width of the ball.`,
+    help: "Guess where the edge of the shadow runs, then tick “Show the zones” to check.",
   },
   shading: {
     label: "Shading series checker",
