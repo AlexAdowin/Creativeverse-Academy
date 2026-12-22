@@ -12,6 +12,11 @@ Phase actuelle et prochaine tâche : `docs/project-management/PROJECT_STATE.md`.
 ## Fin de session
 Mettre à jour `PROJECT_STATE.md` et `TASK_TRACKER.md`, enregistrer les décisions, noter les tests réellement exécutés.
 
+## Économie de contexte
+- Lire d'abord `PROJECT_STATE.md`, puis seulement les fichiers utiles à la tâche. Ne pas relire `MASTER_BRIEF.md` en entier : y chercher une section.
+- Une étape = une leçon ou une fonctionnalité, terminée par `/session-checkpoint` et un commit. Ouvrir ensuite une nouvelle session.
+- Filtrer les sorties longues ; garder les sources téléchargées hors du dépôt.
+
 ## Validation requise avant
 Architecture définitive, structure de base de données, installation importante, service payant, compte ou intégration externe, changement de direction produit, passage à la phase suivante, déploiement.
 

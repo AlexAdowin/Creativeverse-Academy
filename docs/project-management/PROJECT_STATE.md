@@ -14,13 +14,14 @@ Mise à jour : 2026-12-22.
 - Recherche comparative, référentiel de 31 compétences, carte de dix modules, standard éditorial, glossaire.
 - Trois agents et deux skills de continuité.
 - Leçon modèle « Construire une boîte en perspective à deux points de fuite », en français et en anglais, avec figures calculées.
+- Leçon « Ombrer une couleur » (DRW-17), dans les deux langues, relue par un agent distinct.
 
 ## Limites connues
 - Les sources ont été lues par passages, pas en entier.
 - Le module 8 (personnages et décors) n'a pas encore de source étudiée.
 - Les compétences marquées « * » demandent une lecture complémentaire avant rédaction.
 - Les seuils de 3 et 10 mm de la leçon modèle ne sont pas éprouvés.
-- Aucun apprenant n'a encore essayé la leçon.
+- Aucun apprenant n'a encore essayé les leçons.
 
 ## Non commencé
 Spécification, architecture définitive, développement, laboratoires.
@@ -42,4 +43,4 @@ D-015 fixe l'étendue du parcours et remplace D-003. Voir [DECISIONS_LOG.md](DEC
 
 ## Prochaine tâche
 1. T-112 : essai de la leçon modèle par le porteur du projet.
-2. T-109 : leçon « Ombrer une couleur » (DRW-17).
+2. T-114 : spécification et maquette du lecteur de leçons, dès que D-016 est validée.

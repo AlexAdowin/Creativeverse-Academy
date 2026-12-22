@@ -31,7 +31,7 @@ Date des contrôles : 2026-12-22.
 | S-13 | [Adobe Learn](https://www.adobe.com/learn) | Adobe | Tutoriels | Accessible | À vérifier |
 | S-14 | [Interaction Design Foundation](https://ixdf.org/) | IxDF | Cours et articles | [Conditions lues](https://ixdf.org/about/terms-of-use) (extraits) | Interdit : reproduction, œuvres dérivées, extraction, usage en formation commerciale. Lien seulement |
 | S-15 | [ART 121, Foundations of Drawing](https://courses.vccs.edu/courses/ART121-FoundationsofDrawing/detail) | Virginia's Community Colleges | Programme officiel | Étudiée (objectifs) | Non trouvée. Lien seulement |
-| S-16 | [The Dimensions of Colour](http://www.huevaluechroma.com/) | David Briggs, 2007-2022 | Site de référence sur la couleur | Étudiée en partie (2.2, 2.3, 3.5, 10.1, 10.2, 10.4, 10.8) | CC BY-ND 2.5 Australie, usage commercial compris : pas de version modifiée ou traduite |
+| S-16 | [The Dimensions of Colour](http://www.huevaluechroma.com/) | David Briggs, 2007-2022 | Site de référence sur la couleur | Étudiée en partie (2.2, 2.3, 3.5, 9.3, 10.1, 10.2, 10.4, 10.5, 10.8) | CC BY-ND 2.5 Australie, usage commercial compris : pas de version modifiée ou traduite |
 | S-17 | [A Critical Review of Research on Student Self-Assessment](https://www.frontiersin.org/articles/10.3389/feduc.2019.00087/full) | Heidi Andrade, *Frontiers in Education*, 2019 | Revue de recherche | Étudiée en partie | CC BY |
 
 Dates de publication : notées seulement lorsqu'elles ont été relevées.

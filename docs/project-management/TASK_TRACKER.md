@@ -19,16 +19,17 @@ Statuts : à faire, en cours, bloqué, terminé.
 
 | ID | Tâche | Statut |
 |---|---|---|
-| T-101 | Créer les skills `resume-project` et `session-checkpoint` | Terminé, chargement à vérifier à la prochaine session |
-| T-102 | Créer les trois agents pédagogiques | Terminé, chargement à vérifier à la prochaine session |
+| T-101 | Créer les skills `resume-project` et `session-checkpoint` | Terminé, chargés par Claude Code |
+| T-102 | Créer les trois agents pédagogiques | Terminé, chargés par Claude Code |
 | T-103 | Lire les conditions de Drawabox, Proko et Ctrl+Paint | À faire, dans un navigateur |
 | T-104 | Rechercher les ouvrages et programmes de référence | Terminé pour les modules 1 à 5, partiel ensuite |
 | T-105 | Rapport comparatif | Terminé, relu par un agent distinct |
 | T-106 | Référentiel de compétences et carte du parcours | Terminé en version 0.1, relu par un agent distinct |
 | T-107 | Leçon modèle en français et en anglais (DRW-05) | Terminé ; temps passé non mesuré |
 | T-108 | Relecture de la leçon par un agent distinct | Terminé, corrections contrôlées |
-| T-109 | Leçon « Ombrer une couleur » (DRW-17), en deux langues | À faire, prochaine |
+| T-109 | Leçon « Ombrer une couleur » (DRW-17), en deux langues | Terminé, relu par un agent distinct ; retouches finales non recontrôlées |
 | T-110 | Étudier les passages marqués « * » dans le référentiel | À faire avant les leçons concernées |
 | T-111 | Trouver des sources pour le module 8, personnages et décors | À faire |
 | T-112 | Essai de la leçon modèle par le porteur du projet | À faire |
 | T-113 | Module 2 complet (DRW-05 à DRW-08) | Après T-112 |
+| T-114 | Spécification et maquette du lecteur de leçons, sans compte ni base | En attente de validation, avec le choix de la stack (D-016) |

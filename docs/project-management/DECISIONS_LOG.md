@@ -121,3 +121,11 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Justification** : demande du porteur du projet.
 - **Conséquences** : contenu bien plus long à produire. Les modules sortent un par un, et le premier module complet sert de test avant les suivants.
 - **Statut** : validé pour l'étendue ; proposé pour l'ordre des modules.
+
+## D-016 — Lecteur de leçons avant la plateforme
+- **Problème** : aucune interface n'existe, et deux leçons sont prêtes à être essayées.
+- **Options** : attendre la phase 4 ; construire d'abord un lecteur de leçons léger.
+- **Décision** : lecteur bilingue en Next.js, React, TypeScript et Tailwind CSS, pages préparées à l'avance, progression gardée dans le navigateur, sans compte ni base.
+- **Justification** : utilisable tôt, léger pour le poste, base réutilisable ensuite.
+- **Conséquences** : progression liée à un seul navigateur, ce que l'interface doit dire. Spécification et maquette avant le code.
+- **Statut** : proposé.
