@@ -40,4 +40,8 @@ Termes à employer dans les leçons. Les définitions sont des formulations de l
 | contre-jour | backlight | Lumière placée derrière le sujet |
 | contraste simultané | simultaneous contrast | Changement d'apparence d'une couleur selon ses voisines |
 | miniature | thumbnail | Petit croquis de composition |
+| zone | area | Partie fermée du dessin, remplie d'un seul gris |
+| masse | mass | Zones voisines réunies par un même gris |
+| répartition | distribution | Place donnée au clair et au foncé dans une image |
+| notan | notan | Mot japonais, « foncé, clair » : la répartition chez Dow |
 | geste | gesture | Action générale d'une pose |

@@ -1,7 +1,7 @@
 import { expect, it } from "vitest";
-import { StudioDocument, type Brush } from "@/lib/studio/document";
-import { BALL, CAST, CONTACT, EXERCISES, measure, READING, startingLayers, TERMINATOR, angleAt, type ExerciseId } from "@/lib/studio/exercises";
-import type { Ellipse } from "@/lib/studio/paint";
+import { blankPixels, MAX_LAYERS, StudioDocument, type Brush } from "@/lib/studio/document";
+import { BALL, CAST, CONTACT, EXERCISES, FIRST_LAYER, measure, READING, startingLayers, TERMINATOR, angleAt, type ExerciseId } from "@/lib/studio/exercises";
+import { flatten, FULL, readV, type Ellipse } from "@/lib/studio/paint";
 import { TARGETS } from "@/lib/tone-planes";
 
 const open = (id: ExerciseId) => new StudioDocument(startingLayers(id));
@@ -81,3 +81,28 @@ it("vary-edges: notices an erased contact shadow and a blurred outline", () => {
 });
 
 it("uses the grays of the lessons", () => expect(READING.map((r) => r[2]).slice(1)).toEqual(TARGETS));
+
+it("free drawing: exercise 5 of value-plan can be done with six copies", () => {
+  const doc = new StudioDocument(startingLayers("free"), FIRST_LAYER.free), lines = doc.active;
+  const line = (points: (readonly [number, number])[], tone: number, size = 4) => stroke(doc, points, { size, opacity: 1, soft: false, tone });
+  const horizon = [[0, 800], [700, 800]] as const;
+  line([[700, 500], [1100, 500], [1100, 950], [700, 950], [700, 500]], 0);
+  line([...horizon], 0); line([[1100, 800], [1799, 800]], 0);
+  line([[850, 950], [700, 1199]], 0); line([[950, 950], [1150, 1199]], 0);
+  for (let i = 0; i < 6; i++) { doc.select(lines); doc.duplicate(); }
+  expect(doc.layers).toHaveLength(MAX_LAYERS);
+  doc.select(lines);
+  const copy = doc.layers.find((l) => l.copy)!;
+  doc.show(lines, false);
+  doc.select(copy.id);
+  if (!copy.visible) { expect(doc.fill(100, 100, 12, 10)).toBe("hidden"); doc.show(copy.id, true); }
+  const zones = [[300, 300, 12], [300, 1000, 12], [1500, 1000, 12], [900, 700, 88], [900, 1100, 88]] as const;
+  for (const [x, y, v] of zones) doc.fill(x, y, v, 10);
+  line([...horizon], 12, 12); line([[862, 950], [938, 950]], 88, 12);
+  const out = blankPixels();
+  flatten(out, doc.layers, FULL);
+  for (const [x, y, v] of [...zones, [300, 800, 12], [900, 950, 88]] as const) expect(Math.abs(readV(out, x, y) - v)).toBeLessThan(1);
+  // Two joined areas change together: this is why the lesson starts over from the lines.
+  doc.fill(300, 1000, 50, 10);
+  expect(readV(copy.data, 300, 300)).toBeCloseTo(50, 0);
+});

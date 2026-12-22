@@ -48,8 +48,8 @@ Dates de publication : notées seulement lorsqu'elles ont été relevées.
 |---|---|---|---|
 | B-01 | *The Animator's Survival Kit* | Richard Williams | Repéré, exemplaire à obtenir |
 | B-02 | *The Illusion of Life: Disney Animation* | Frank Thomas, Ollie Johnston | Repéré, exemplaire à obtenir |
-| B-03 | [*The Practice and Science of Drawing*](https://www.gutenberg.org/ebooks/14264) | Harold Speed (1873-1957) | Étudié en partie (ch. VIII, IX, XIII, XV, XVIII) |
-| B-04 | [*Composition*](https://www.gutenberg.org/ebooks/45410) | Arthur W. Dow (1857-1922) | Étudié en partie (ch. I, III, XII, XIII) |
+| B-03 | [*The Practice and Science of Drawing*](https://www.gutenberg.org/ebooks/14264) | Harold Speed (1873-1957) | Étudié en partie (ch. VIII, IX, XIII à XVI, XVIII) |
+| B-04 | [*Composition*](https://www.gutenberg.org/ebooks/45410) | Arthur W. Dow (1857-1922) | Étudié en partie (ch. I, III, VIII à X, XII, XIII) |
 | B-05 | [*The Elements of Drawing*](https://www.gutenberg.org/ebooks/30325) | John Ruskin | Étudié en partie (préface, lettre I dont exercices III et VIII, § 194) |
 | B-06 | [*The Theory and Practice of Perspective*](https://www.gutenberg.org/ebooks/20165) | G. A. Storey (1834-1919) | Étudié en partie (règles 1 à 10, ch. XXI, XXII, XXIV à XXVIII, LXVI, LXXXVIII, LXXXIX, XCI, XCVI à XCVIII) |
 | B-07 | [*Constructive Anatomy*](https://archive.org/details/constructive-anatomy-by-george-b.-bridgman), 1920 | George B. Bridgman | Étudié en partie (introduction, masses) |

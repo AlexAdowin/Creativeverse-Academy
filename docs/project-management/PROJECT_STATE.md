@@ -22,6 +22,7 @@ Mise à jour : 2026-12-22.
 - Leçon « Séparer lumière et ombre » (DRW-10), dans les deux langues, avec une boule dont on déplace la lumière. Relue par un agent distinct, puis corrigée.
 - Leçon « Modeler un volume sans contour » (DRW-11), dans les deux langues, avec trois plans de gris à régler sur une boule. Relue par un agent distinct, puis corrigée.
 - Leçon « Varier les contours » (DRW-12), dans les deux langues, avec quatre bords à choisir. Relue par un agent distinct, puis corrigée. **Le module 3 est complet**, avec la nature morte comme réalisation.
+- Leçon « Répartir clair et foncé » (DRW-13), première du module 4, dans les deux langues, avec une scène dont on change les gris, jusqu'à six versions à comparer et une planche PNG. Relue par un agent distinct, puis corrigée.
 - Skill `/new-lesson` et parcours Firefox dans le dépôt : `npm run e2e` (D-021).
 - **Atelier de dessin** dans l'application (D-022) : pinceau, gomme, pot, pipette, ellipse, calques, neuf gris, annulation, export PNG, sauvegarde dans le navigateur. Trois exercices du module 3 avec leur point de départ et des mesures automatiques, plus un dessin libre.
 - Pratique entièrement numérique (D-020) : les quatre premières leçons sont converties, mesures en pixels, variante en peinture retirée. Passages convertis relus par un agent distinct.
@@ -56,7 +57,7 @@ D-015 fixe l'étendue du parcours et remplace D-003. D-018 lance le code et repo
 - Sections, exercices et critères en nombre égal dans les deux langues.
 - Relecture par un agent distinct : trois attributions fausses et plusieurs imprécisions trouvées, puis corrigées.
 - Maquette, dans Firefox seulement : trois états de l'horizon, 400 déplacements au clavier sans valeur invalide, auto-évaluation oui/non. Souris et tactile non testés automatiquement.
-- Application, le 2026-12-22 : 101 tests Vitest, ESLint, TypeScript et construction statique réussis.
+- Application, le 2026-12-22 : 110 tests Vitest, ESLint, TypeScript et construction statique réussis.
 - Parcours complet dans Firefox 136 (souris, clavier, largeurs 1280 et 375 px, export et import) : réussi. axe-core : aucune violation sur les cinq pages contrôlées. Des erreurs « Permission denied » viennent du pilote de test (`__bidi_args`) : la page n'en enregistre aucune.
 - Vérificateur de couleurs : saisie au clavier, choix d'une couleur, erreurs, deux langues, largeurs 320, 375 et 1280 px dans Firefox. 22 680 séries justes calculées : aucune accusée à cause des arrondis d'écran.
 - Leçon DRW-06 : règle du carré, huit points et alignement des ellipses vérifiés par projection 3D sur 20 000 positions, puis par un second calcul indépendant du relecteur.
@@ -64,13 +65,14 @@ D-015 fixe l'étendue du parcours et remplace D-003. D-018 lance le code et repo
 - Leçon DRW-09 : régularité de l'échelle vérifiée sur CIE L* par deux calculs indépendants. Corrections finales non relues une seconde fois.
 - Leçon DRW-10 : terminateur et ombre portée vérifiés par calcul, pour 100 positions de lumière dans l'outil.
 - Leçon DRW-11 : ellipses recalculées par le relecteur. Remplissage simulé au pixel, sans fuite même avec une ellipse décalée de 3 px (`tools/simulate_model_a_form_fill.py`). Tailles de pinceau calculées, non essayées. Corrections finales non relues une seconde fois.
-- `npm run e2e`, le 2026-12-22 : les dix parcours réussissent dans Firefox, axe-core compris.
+- `npm run e2e`, le 2026-12-22 : les onze parcours réussissent dans Firefox, axe-core compris.
 - Leçon DRW-12 : largeurs de pénombre recalculées par le relecteur, effet de la gomme simulé, non essayé. Corrections finales non relues une seconde fois.
 - Atelier : les étapes des leçons DRW-10 à DRW-12 sont rejouées par les tests et atteignent tous les critères mesurés, dont la gomme de 200 px en 5 et en 8 passages. Doigt et stylet simulés, pas essayés avec un vrai appareil.
+- Leçon DRW-13 : pourcentages et nombre de masses recalculés par le relecteur sur les 729 répartitions possibles. L'exercice 5 est rejoué dans l'atelier par un test, avec une scène simplifiée. Corrections finales non relues une seconde fois.
 - Manipulations dans Krita vérifiées dans son manuel, pas dans le logiciel.
 - Non testés : tactile, Chrome, Safari, lecteur d'écran (T-118).
 
 ## Prochaine tâche
-1. T-112 : essai des neuf leçons dans l'application par le porteur du projet.
+1. T-112 : essai des dix leçons dans l'application par le porteur du projet.
 2. T-123 : essai de l'atelier par le porteur du projet, avec un stylet ou un téléphone si possible.
-3. T-122 : leçon DRW-13, « Répartir clair et foncé », première du module 4. Source : B-04, dont les passages marqués « * » sont à lire.
+3. T-122 : leçon DRW-14, « Hiérarchiser une image », qui termine le module 4. Sources : B-04 et B-05. Elle reprend les six versions de l'exercice 5 de DRW-13.

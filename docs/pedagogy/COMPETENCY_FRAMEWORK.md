@@ -20,7 +20,7 @@ Domaine couvert : dessin et illustration (`DRW`). Version 0.1, proposition issue
 | DRW-10 | Séparer lumière et ombre | Ombre propre, ombre portée et terminateur identifiés sur une sphère | D | DRW-07, DRW-09 | self | S-16, B-03, B-11 |
 | DRW-11 | Modeler un volume | Volume lisible sans contour | I | DRW-10 | self | B-03, B-05, S-16 |
 | DRW-12 | Varier les contours | Contours nets et perdus choisis selon la forme | I | DRW-11 | self | B-03, S-16 |
-| DRW-13 | Répartir clair et foncé | Miniature lisible en deux ou trois valeurs | D | DRW-09 | auto, self | B-04 * |
+| DRW-13 | Répartir clair et foncé | Miniature lisible en deux ou trois valeurs | D | DRW-09 | auto, self | B-04, B-03 |
 | DRW-14 | Hiérarchiser une image | Un élément dominant, reconnu en premier par l'apprenant après une pause | I | DRW-13 | self | B-04, B-05 |
 | DRW-15 | Décrire une couleur | Situer une couleur par teinte, valeur et chroma | D | DRW-09 | auto | B-09, S-16 |
 | DRW-16 | Contrôler les valeurs en couleur | Image en couleur qui reste lisible en gris | I | DRW-13, DRW-15 | auto, self | B-04, S-16 |

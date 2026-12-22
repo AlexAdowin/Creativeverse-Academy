@@ -13,6 +13,7 @@ const components = {
   "sphere-light": dynamic(() => import("./sphere-light")),
   "tone-planes": dynamic(() => import("./tone-planes")),
   "edge-choice": dynamic(() => import("./edge-choice")),
+  "value-plan": dynamic(() => import("./value-plan")),
   "shading-series": dynamic(() => import("./shading-series")),
 } satisfies Record<InteractiveId, unknown>;
 
