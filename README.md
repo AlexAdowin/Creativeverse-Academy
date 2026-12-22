@@ -2,7 +2,7 @@
 
 Outil d'autoformation à la création numérique, ouvert à toute personne qui veut apprendre et réaliser ses propres projets : illustration, animation, UI/UX, graphisme, 3D et motion design. En français et en anglais.
 
-**État : premières leçons utilisables en local.** Le lecteur contient deux leçons, l'auto-évaluation et le suivi de progression. Il n'est pas en ligne, et son apparence est provisoire.
+**État : premières leçons utilisables en local.** L'application contient dix leçons bilingues, un atelier de dessin en gris, l'auto-évaluation et le suivi de progression. Il n'est pas en ligne, et son apparence est provisoire.
 
 ## Lancer l'application
 
@@ -36,6 +36,7 @@ Cloner le dépôt, ouvrir Claude Code dans le dossier, puis taper `/resume-proje
 | [Modèle d'évaluation](docs/pedagogy/EVALUATION_MODEL.md) | Comment progresser et prouver ses acquis sans évaluateur |
 | [Architecture](docs/architecture/SYSTEM_ARCHITECTURE.md) | Proposition technique, non validée |
 | [Roadmap](docs/project-management/ROADMAP.md) | Phases et critères de sortie |
+| [Suivi des tâches](docs/project-management/TASK_TRACKER.md) | Tâches faites et à faire |
 | [Décisions](docs/project-management/DECISIONS_LOG.md) | Décisions proposées et validées |
 | [Risques](docs/project-management/RISKS.md) | Risques techniques, pédagogiques et produit |
 | [Outillage Claude Code](docs/development/CLAUDE_CODE_SETUP.md) | Agents, skills, MCP, hooks et mémoire proposés |

@@ -1,6 +1,6 @@
 # Outillage Claude Code
 
-Statut : trois agents pédagogiques et deux skills de continuité créés le 2026-12-22 ; le reste est proposé. Formats vérifiés dans la documentation officielle le 2026-12-22 : [sous-agents](https://code.claude.com/docs/en/sub-agents), [skills](https://code.claude.com/docs/en/skills), [mémoire](https://code.claude.com/docs/en/memory), [hooks](https://code.claude.com/docs/en/hooks).
+Statut : trois agents pédagogiques et trois skills (`resume-project`, `session-checkpoint`, `new-lesson`) créés le 2026-12-22 ; le reste est proposé. Formats vérifiés dans la documentation officielle le 2026-12-22 : [sous-agents](https://code.claude.com/docs/en/sub-agents), [skills](https://code.claude.com/docs/en/skills), [mémoire](https://code.claude.com/docs/en/memory), [hooks](https://code.claude.com/docs/en/hooks).
 
 ## Agents
 
@@ -29,7 +29,8 @@ Règle : l'agent qui produit ne valide pas. Sans relecteur humain (D-012), `cont
 |---|---|---|
 | `resume-project`, `session-checkpoint` | Après validation de la phase 0 | Continuité |
 | `research-curriculum`, `review-content` | Phase 1 | |
-| `create-learning-path`, `create-lesson` | Phase 1, après la leçon modèle | Le modèle fixe le standard |
+| `new-lesson` | Créé (D-021) | Méthode complète, des sources au commit. Remplace `create-lesson` |
+| `create-learning-path` | Au prochain parcours | |
 | `test-feature`, `review-ui` | Phase 4 | |
 | `release-check` | Phase 8 | |
 | `review-architecture` | À réexaminer | Redondant avec l'agent `software-architect` |

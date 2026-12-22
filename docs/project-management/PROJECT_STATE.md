@@ -37,6 +37,19 @@ Mise à jour : 2026-12-22.
 - Les seuils des leçons (10, 30 et 100 px, écarts de T et S) ne sont pas éprouvés.
 - Aucun apprenant n'a encore essayé les leçons.
 
+## Préférences du porteur du projet
+- Réponses et documentation en français, simples et courtes.
+- L'essentiel d'abord : contenu et outils. Design et maquettes plus tard (D-018).
+- Aller au-delà des bases, avec des conseils concrets, jusqu'à des projets personnels complets.
+- Faire les exercices dans l'application quand c'est possible (D-022).
+- Ajouter des skills ou des outils est bienvenu s'ils améliorent le résultat. Services payants, comptes et déploiement demandent toujours un accord.
+- Avancer d'une leçon à la fois, puis proposer la suivante.
+
+## Méthode à garder
+- Une leçon reste en `draft` jusqu'au rapport de l'agent relecteur et au traitement de ses constats.
+- Regarder les captures et les figures : elles ont montré des défauts que les tests ne voyaient pas.
+- Rejouer dans `web/tests/studio.test.ts` les exercices prévus pour l'atelier.
+
 ## Validation en attente
 Aucune ne bloque la suite. Tout déploiement demande un accord.
 

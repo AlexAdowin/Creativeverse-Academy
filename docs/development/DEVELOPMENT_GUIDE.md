@@ -4,7 +4,7 @@ Tout ce qui est nécessaire est dans le dépôt : contenus, décisions, état, a
 
 ## Première installation
 
-1. Installer Git, Node.js 22.12 ou plus récent, Python 3.8 ou plus récent, et Claude Code.
+1. Installer Git, Node.js 22.12 ou plus récent, Python 3.8 ou plus récent, Firefox (pour `npm run e2e`) et Claude Code.
 2. Donner à l'appareil l'accès en écriture au dépôt : ajouter sa clé SSH au compte GitHub propriétaire, ou inviter un autre compte GitHub comme collaborateur. Le compte Claude et le compte GitHub sont indépendants.
 3. Cloner et entrer dans le dossier :
 
@@ -30,7 +30,7 @@ npm ci
 npm run dev
 ```
 
-Ouvrir ensuite <http://localhost:3000>. Les dépendances occupent environ 700 Mo. Aucune variable d'environnement n'est nécessaire. La progression reste dans le navigateur : pour la retrouver sur un autre appareil, l'exporter puis l'importer depuis la page « Ma progression ».
+Ouvrir ensuite <http://localhost:3000>. Les dépendances occupent environ 700 Mo. Aucune variable d'environnement n'est nécessaire. La progression reste dans le navigateur : pour la retrouver sur un autre appareil, l'exporter puis l'importer depuis la page « Ma progression ». Les dessins de l'atelier restent aussi dans le navigateur et ne sont pas dans cet export : les enregistrer en PNG.
 
 ## Changer d'appareil
 
