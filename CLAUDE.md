@@ -41,6 +41,8 @@ Architecture définitive, structure de base de données, installation importante
 ## Documentation
 - `docs/product/` : vision, exigences, brief d'origine
 - `docs/pedagogy/` : méthode de recherche, sources, référentiels
+- `content/` : leçons en `fr.md` et `en.md`, règles dans `docs/pedagogy/CONTENT_QUALITY_STANDARD.md`
+- `tools/` : scripts qui calculent les figures (`python3 tools/<script>.py`)
 - `docs/architecture/` : architecture, données, API, sécurité
 - `docs/development/` : outillage et guides
 - `docs/project-management/` : état, tâches, décisions, risques, roadmap

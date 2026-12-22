@@ -29,8 +29,8 @@ Traiter une discipline à fond avant d'ouvrir la suivante. Le premier parcours s
 
 | Ordre | Sujet | Raison |
 |---|---|---|
-| 1 | Fondamentaux du dessin : trait, formes, construction, perspective | Pilote |
-| 2 | Tronc commun visuel : composition, couleur, typographie | Partagé par plusieurs écoles |
+| 1 | Dessin et illustration, composition et couleur comprises | Pilote (D-015) |
+| 2 | Typographie et mise en page | Complète le tronc commun visuel |
 | 3 | UI/UX et accessibilité | Sources ouvertes disponibles |
 | 4 | Principes de l'animation | S'appuie sur le dessin |
 | 5 | 3D | Dépend de Blender, dont l'interface évolue |

@@ -4,39 +4,42 @@ Mise à jour : 2026-12-22.
 
 | | |
 |---|---|
-| Phase | 0, cadrage |
-| Objectif | Faire valider le cadrage |
-| Application | Inexistante : aucun code |
+| Phase | 1, recherche pédagogique |
+| Objectif | Parcours « Dessin et illustration » sourcé, et modèle de leçon éprouvé |
+| Application | Inexistante : aucun code applicatif |
+| Dépôt | `AlexAdowin/Creativeverse-Academy`, public, branche `main` |
 
 ## Terminé
-- Examen du dossier (vide au départ), du poste et des outils.
-- Documents de cadrage, brief d'origine archivé.
-- Dépôt Git local, branche `main`.
-- Réponses du porteur du projet intégrées, modèle d'évaluation en autonomie rédigé.
+- Phase 0, validée par le porteur du projet.
+- Recherche comparative, référentiel de 31 compétences, carte de dix modules, standard éditorial, glossaire.
+- Trois agents et deux skills de continuité.
+- Leçon modèle « Construire une boîte en perspective à deux points de fuite », en français et en anglais, avec figures calculées.
 
-## En cours
-- Publication sur GitHub. L'authentification SSH fonctionne, mais SSH ne permet pas de créer un dépôt et `gh` n'est pas installé.
+## Limites connues
+- Les sources ont été lues par passages, pas en entier.
+- Le module 8 (personnages et décors) n'a pas encore de source étudiée.
+- Les compétences marquées « * » demandent une lecture complémentaire avant rédaction.
+- Les seuils de 3 et 10 mm de la leçon modèle ne sont pas éprouvés.
+- Aucun apprenant n'a encore essayé la leçon.
 
 ## Non commencé
-- Recherche pédagogique approfondie, spécification, architecture définitive, développement.
-- Agents, skills et hooks : proposés, pas créés.
+Spécification, architecture définitive, développement, laboratoires.
 
 ## Décisions
-D-011, D-013 et D-014 validées ; D-001 et D-012 en partie ; D-002 à D-010 proposées. Voir [DECISIONS_LOG.md](DECISIONS_LOG.md).
+D-015 fixe l'étendue du parcours et remplace D-003. Voir [DECISIONS_LOG.md](DECISIONS_LOG.md).
 
 ## Problèmes ouverts
-- Questions Q1, Q4 et Q5 du [PRD](../product/PRD.md).
-- Drawabox et Proko refusent l'accès automatisé : conditions à lire dans un navigateur.
+- Questions Q4 (mineurs) et Q5 (budget, accès gratuit ou payant) du [PRD](../product/PRD.md).
+- Drawabox et Proko refusent l'accès automatisé.
 - Ubuntu 20.04 n'est plus listé par Playwright ; Docker absent.
 
-## Tests
-Aucun test logiciel : il n'y a pas de code. Contrôles effectués : accès HTTP aux sources, lecture de certaines licences, versions npm, authentification SSH à GitHub, liens internes de la documentation.
+## Contrôles effectués
+- Prérequis du référentiel : aucun cycle, aucune référence manquante.
+- Figures : alignement du coin arrière vérifié par calcul, rendu contrôlé dans Firefox.
+- Sections, exercices et critères en nombre égal dans les deux langues.
+- Relecture par un agent distinct : trois attributions fausses et plusieurs imprécisions trouvées, puis corrigées.
+- Aucun test logiciel : il n'y a pas d'application.
 
 ## Prochaine tâche
-1. Créer le dépôt GitHub vide, puis `git push -u origin main` (T-006).
-2. Obtenir la validation de la phase 0 et du pilote (Q1).
-3. Après validation : T-101 et T-102.
-
-## Validations en attente
-- Phase 0 dans son ensemble.
-- Pilote « Fondamentaux du dessin » (D-002, D-003).
+1. T-112 : essai de la leçon modèle par le porteur du projet.
+2. T-109 : leçon « Ombrer une couleur » (DRW-17).

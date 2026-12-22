@@ -14,7 +14,7 @@ Statut : ébauche de phase 0. Les user stories et les critères d'acceptation d�
 
 ## 2. Périmètre proposé pour le pilote
 
-Un seul parcours complet, « Fondamentaux du dessin », de la découverte à un projet personnel terminé.
+Un seul parcours complet, « Dessin et illustration », de la découverte à un projet personnel terminé (D-015). Il couvre construction, lumière, composition, couleur, figure et décors : voir la [carte du parcours](../pedagogy/CURRICULUM_MAP.md). Les modules sont livrés un par un.
 
 Pourquoi celui-ci :
 - il sert de base à l'illustration, au concept art et à une partie de l'animation ;
@@ -60,8 +60,7 @@ Exigences transversales dès le pilote : WCAG 2.2 niveau AA, usage mobile pour l
 
 | ID | Question | Bloque |
 |---|---|---|
-| Q1 | Le pilote « Fondamentaux du dessin » convient-il ? | Phase 1 |
 | Q4 | Des mineurs seront-ils acceptés, et dans quels pays ? | Phase 2 |
 | Q5 | Budget mensuel d'hébergement, et accès gratuit ou payant ? | Phase 3 |
 
-Réponses reçues le 2026-12-22 : Q2, aucun relecteur ni évaluateur humain (D-011, D-012) ; Q3, français et anglais en parallèle (D-013).
+Réponses reçues le 2026-12-22 : Q1, parcours élargi au-delà des fondamentaux (D-015) ; Q2, aucun relecteur ni évaluateur humain (D-011, D-012) ; Q3, français et anglais en parallèle (D-013).

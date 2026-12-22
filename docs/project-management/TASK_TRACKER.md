@@ -11,19 +11,24 @@ Statuts : à faire, en cours, bloqué, terminé.
 | T-003 | Contrôler l'accès aux sources du brief | Terminé (14 entrées ; 2 refusent l'accès automatisé) |
 | T-004 | Rédiger les documents de cadrage | Terminé |
 | T-005 | Initialiser le dépôt Git local | Terminé |
-| T-006 | Créer le dépôt GitHub et pousser | Bloqué : création par le titulaire du compte |
+| T-006 | Créer le dépôt GitHub et pousser | Terminé |
 | T-008 | Intégrer les réponses du porteur du projet (D-011 à D-014) | Terminé |
-| T-007 | Valider la phase 0 | En attente du porteur du projet |
+| T-007 | Valider la phase 0 | Terminé |
 
-## Phase 1 (après validation)
+## Phase 1
 
-| ID | Tâche | Dépend de |
+| ID | Tâche | Statut |
 |---|---|---|
-| T-101 | Créer les skills `resume-project` et `session-checkpoint` | T-007 |
-| T-102 | Créer les trois agents pédagogiques | T-007 |
-| T-103 | Lire les conditions de Drawabox, Proko et Ctrl+Paint | Q1 |
-| T-104 | Rechercher les ouvrages et programmes de dessin de référence | Q1 |
-| T-105 | Rédiger le rapport comparatif | T-103, T-104 |
-| T-106 | Établir le graphe de compétences | T-105 |
-| T-107 | Rédiger une leçon modèle en français et en anglais, et mesurer le temps passé | T-106 |
-| T-108 | Faire relire la leçon par `content-quality-reviewer` | T-102, T-107 |
+| T-101 | Créer les skills `resume-project` et `session-checkpoint` | Terminé, chargement à vérifier à la prochaine session |
+| T-102 | Créer les trois agents pédagogiques | Terminé, chargement à vérifier à la prochaine session |
+| T-103 | Lire les conditions de Drawabox, Proko et Ctrl+Paint | À faire, dans un navigateur |
+| T-104 | Rechercher les ouvrages et programmes de référence | Terminé pour les modules 1 à 5, partiel ensuite |
+| T-105 | Rapport comparatif | Terminé, relu par un agent distinct |
+| T-106 | Référentiel de compétences et carte du parcours | Terminé en version 0.1, relu par un agent distinct |
+| T-107 | Leçon modèle en français et en anglais (DRW-05) | Terminé ; temps passé non mesuré |
+| T-108 | Relecture de la leçon par un agent distinct | Terminé, corrections contrôlées |
+| T-109 | Leçon « Ombrer une couleur » (DRW-17), en deux langues | À faire, prochaine |
+| T-110 | Étudier les passages marqués « * » dans le référentiel | À faire avant les leçons concernées |
+| T-111 | Trouver des sources pour le module 8, personnages et décors | À faire |
+| T-112 | Essai de la leçon modèle par le porteur du projet | À faire |
+| T-113 | Module 2 complet (DRW-05 à DRW-08) | Après T-112 |

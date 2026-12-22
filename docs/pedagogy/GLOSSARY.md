@@ -1,0 +1,23 @@
+# Glossaire français–anglais
+
+Termes à employer dans les leçons. Les définitions sont des formulations de l'académie.
+
+| Français | English | Sens |
+|---|---|---|
+| ligne d'horizon | horizon line | Hauteur de l'œil de l'observateur |
+| point de fuite | vanishing point | Point où convergent, sur le dessin, des droites parallèles dans l'espace |
+| arête | edge (of a box) | Ligne où deux faces se rencontrent |
+| contour | edge (of a shape) | Limite visible entre deux formes |
+| raccourci | foreshortening | Raccourcissement apparent d'une forme orientée vers l'œil |
+| forme du fond | negative space | Forme du vide autour du sujet |
+| mise en place | blocking in | Premier tracé simplifié des formes |
+| valeur | value | Degré de clair ou de foncé |
+| teinte | hue | Ce qui distingue rouge, jaune, bleu, etc. |
+| chroma | chroma | Force d'une couleur par rapport à un gris de même valeur |
+| saturation | saturation | Pureté d'une couleur relativement à sa propre luminosité |
+| terminateur | terminator | Limite entre la zone éclairée et l'ombre propre |
+| ombre propre | form shadow | Partie du volume détournée de la lumière |
+| ombre portée | cast shadow | Zone privée de lumière par un autre objet |
+| contraste simultané | simultaneous contrast | Changement d'apparence d'une couleur selon ses voisines |
+| miniature | thumbnail | Petit croquis de composition |
+| geste | gesture | Action générale d'une pose |

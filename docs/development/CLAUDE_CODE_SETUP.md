@@ -1,6 +1,6 @@
 # Outillage Claude Code
 
-Statut : proposition. Agents, skills et hooks ne sont pas encore créés. Formats vérifiés dans la documentation officielle le 2026-12-22 : [sous-agents](https://code.claude.com/docs/en/sub-agents), [skills](https://code.claude.com/docs/en/skills), [mémoire](https://code.claude.com/docs/en/memory), [hooks](https://code.claude.com/docs/en/hooks).
+Statut : trois agents pédagogiques et deux skills de continuité créés le 2026-12-22 ; le reste est proposé. Formats vérifiés dans la documentation officielle le 2026-12-22 : [sous-agents](https://code.claude.com/docs/en/sub-agents), [skills](https://code.claude.com/docs/en/skills), [mémoire](https://code.claude.com/docs/en/memory), [hooks](https://code.claude.com/docs/en/hooks).
 
 ## Agents
 

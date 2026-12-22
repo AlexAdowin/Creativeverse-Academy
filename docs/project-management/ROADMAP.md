@@ -7,7 +7,7 @@ Aucune date n'est donnée : le coût d'une leçon et la disponibilité de l'équ
 | Phase | Contenu pour le pilote | Critère de sortie |
 |---|---|---|
 | 0. Cadrage | Documents de ce dépôt | Votre validation |
-| 1. Recherche | Fondamentaux du dessin : sources, compétences, une leçon modèle | Parcours sourcé, relu par un agent distinct, leçon modèle en français et en anglais |
+| 1. Recherche | Parcours « Dessin et illustration » : sources, compétences, une leçon modèle | Parcours sourcé, relu par un agent distinct, leçon modèle en français et en anglais |
 | 2. Spécification | Rôles, parcours utilisateur, user stories | Critères d'acceptation validés |
 | 3. Architecture et design | Stack, schéma, design system, maquettes | Décisions structurantes validées |
 | 4. Socle | Comptes, catalogue, leçons, progression | Tests et permissions vérifiés |

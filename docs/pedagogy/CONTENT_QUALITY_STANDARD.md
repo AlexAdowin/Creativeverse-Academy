@@ -1,0 +1,26 @@
+# Standard éditorial des leçons
+
+Version 0.1, établie avec la première leçon modèle.
+
+## Emplacement
+
+`content/<domaine>/<module>/<leçon>/fr.md` et `en.md`, avec les figures dans le même dossier. Les lettres placées sur les figures sont communes aux deux langues.
+
+## Structure obligatoire
+
+En-tête (identifiant, langue, compétence, niveau, prérequis, statut, sources), puis : objectifs, matériel, geste clé, explication, démonstration, conseils, erreurs fréquentes, exercices (de base, si vous bloquez, pour aller plus loin, personnel), vérifier seul, seconde évaluation, références, mention de relecture.
+
+## Règles
+
+1. Une leçon entraîne une compétence.
+2. Chaque affirmation technique a une source étudiée ou une démonstration vérifiable. Sinon, elle est marquée « choix de l'académie ».
+3. Chaque conseil donne sa raison.
+4. Chaque critère se voit ou se mesure.
+5. Les figures géométriques sont calculées par un script de `tools/`, pas dessinées à l'œil.
+6. Les termes viennent du [glossaire](GLOSSARY.md).
+7. Les versions française et anglaise ont les mêmes sections, exercices et seuils. Chacune est écrite naturellement, sans calque.
+8. Toute figure a un texte de remplacement.
+
+## Statuts
+
+`draft` → `ai-reviewed` → `published`. Le passage à `ai-reviewed` demande un contrôle par un agent qui n'a pas rédigé la leçon. Mention affichée : « Relu par IA à partir des sources citées, non relu par un expert ».

@@ -7,8 +7,8 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Options** : GitHub ; dépôt local seul.
 - **Décision** : dépôt sur le compte GitHub `AlexAdowin`.
 - **Justification** : demande explicite.
-- **Conséquences** : le dépôt distant doit être créé par le titulaire du compte. Visibilité privée proposée tant que le produit n'est pas public.
-- **Statut** : validé (création du dépôt) ; proposé (nom `creativeverse-academy`, visibilité privée).
+- **Conséquences** : dépôt `AlexAdowin/Creativeverse-Academy`, créé par le titulaire du compte. Il est public : tout ce qui est poussé est visible.
+- **Statut** : validé.
 
 ## D-002 — Un parcours complet avant l'élargissement
 - **Problème** : le périmètre initial est trop large pour une première version.
@@ -16,7 +16,7 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Décision** : un seul parcours complet.
 - **Justification** : teste au plus tôt la chaîne entière, du cours à la compétence validée.
 - **Conséquences** : les autres écoles attendent le bilan du pilote.
-- **Statut** : proposé.
+- **Statut** : validé avec la phase 0.
 
 ## D-003 — Pilote « Fondamentaux du dessin »
 - **Problème** : choisir le premier parcours.
@@ -24,7 +24,7 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Décision** : dessin.
 - **Justification** : base de plusieurs écoles, exercices de perspective vérifiables par calcul.
 - **Conséquences** : évaluation en autonomie à concevoir (D-011) ; licences de Drawabox et Proko à vérifier.
-- **Statut** : proposé.
+- **Statut** : remplacé par D-015.
 
 ## D-004 — Compétences partagées entre parcours
 - **Problème** : plusieurs sujets se répètent d'une école à l'autre.
@@ -32,7 +32,7 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Décision** : graphe.
 - **Justification** : un cours de couleur unique, réutilisé partout.
 - **Conséquences** : contrôle des cycles, interface de navigation à soigner.
-- **Statut** : proposé.
+- **Statut** : validé avec la phase 0.
 
 ## D-005 — Monolithe modulaire
 - **Problème** : forme générale de l'application.
@@ -80,7 +80,7 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Décision** : par phase.
 - **Justification** : des consignes techniques écrites avant le choix de la stack seraient à refaire.
 - **Conséquences** : trois agents et les skills de continuité au démarrage de la phase 1.
-- **Statut** : proposé.
+- **Statut** : validé avec la phase 0.
 
 ## D-011 — Évaluation sans évaluateur humain
 - **Problème** : l'outil doit fonctionner pour toute personne apprenant seule.
@@ -113,3 +113,11 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Justification** : demande du porteur du projet.
 - **Conséquences** : objectif personnel et projet par étapes entrent dans le pilote ; plus de rôle évaluateur.
 - **Statut** : validé.
+
+## D-015 — Parcours complet « Dessin et illustration »
+- **Problème** : les seuls fondamentaux du dessin ne suffisent pas à guider l'apprenant jusqu'à son projet.
+- **Options** : fondamentaux seuls ; parcours complet de dix modules.
+- **Décision** : parcours complet, avec construction, lumière, composition, couleur et colorimétrie, figure, décors et projet final. Chaque leçon contient des conseils et des corrections d'erreurs.
+- **Justification** : demande du porteur du projet.
+- **Conséquences** : contenu bien plus long à produire. Les modules sortent un par un, et le premier module complet sert de test avant les suivants.
+- **Statut** : validé pour l'étendue ; proposé pour l'ordre des modules.
