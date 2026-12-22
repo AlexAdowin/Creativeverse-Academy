@@ -4,7 +4,9 @@ const config: NextConfig = {
   output: "export",
   trailingSlash: true,
   reactStrictMode: true,
-  agentRules: false, // project rules live in the root CLAUDE.md
+  // Project rules live in the root CLAUDE.md: keep `next dev` from writing AGENTS.md.
+  agentRules: false,
+  experimental: { agentUpgrade: false },
   turbopack: { root: import.meta.dirname },
 };
 export default config;
