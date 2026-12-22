@@ -1,0 +1,43 @@
+# CreativeVerse Academy
+
+Académie de création numérique : cours sourcés, pratique, évaluation sur preuves, portfolio.
+Phase actuelle et prochaine tâche : `docs/project-management/PROJECT_STATE.md`.
+
+## Reprise de session
+1. Lire `PROJECT_STATE.md`, `TASK_TRACKER.md` et `DECISIONS_LOG.md` dans `docs/project-management/`.
+2. Lancer `git status` et `git log --oneline -10`.
+3. Signaler les incohérences entre documents et code avant de continuer.
+4. Chercher dans les fichiers avant de poser une question.
+
+## Fin de session
+Mettre à jour `PROJECT_STATE.md` et `TASK_TRACKER.md`, enregistrer les décisions, noter les tests réellement exécutés.
+
+## Validation requise avant
+Architecture définitive, structure de base de données, installation importante, service payant, compte ou intégration externe, changement de direction produit, passage à la phase suivante, déploiement.
+
+## Règles pédagogiques
+- Aucune source, expert, programme ou certification inventé.
+- Toute source utilisée figure dans `docs/pedagogy/SOURCE_REGISTER.md`. « Accessible » ne veut pas dire « vérifiée ».
+- Distinguer les faits documentés des propositions pédagogiques.
+- Rédiger des contenus originaux. Vérifier la licence avant toute réutilisation.
+- Une leçon consultée n'est pas une compétence acquise : il faut une preuve.
+- Aucun contenu publié sans relecture humaine.
+
+## Règles techniques
+- Permissions vérifiées côté serveur. Masquer un élément d'interface n'est pas une protection.
+- Aucun secret dans Git, dans un prompt ou dans le code frontend.
+- Pas de bouton sans action, de fausse intégration ni de donnée fictive présentée comme réelle.
+- Une fonctionnalité est terminée quand ses critères d'acceptation ont été vérifiés.
+- Une décision validée se remplace par une nouvelle entrée du journal, jamais en silence.
+
+## Conventions
+- Échanges et documentation en français ; code et identifiants en anglais.
+- Stack : proposée seulement (décisions D-005 à D-009). Aucune commande de build ou de test n'existe encore.
+- Le chemin local contient une espace : toujours mettre les chemins entre guillemets.
+
+## Documentation
+- `docs/product/` : vision, exigences, brief d'origine
+- `docs/pedagogy/` : méthode de recherche, sources, référentiels
+- `docs/architecture/` : architecture, données, API, sécurité
+- `docs/development/` : outillage et guides
+- `docs/project-management/` : état, tâches, décisions, risques, roadmap

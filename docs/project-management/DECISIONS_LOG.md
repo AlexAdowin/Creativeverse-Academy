@@ -1,0 +1,83 @@
+# Journal des décisions
+
+Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22.
+
+## D-001 — Dépôt GitHub
+- **Problème** : héberger et sauvegarder le projet.
+- **Options** : GitHub ; dépôt local seul.
+- **Décision** : dépôt sur le compte GitHub `AlexAdowin`.
+- **Justification** : demande explicite.
+- **Conséquences** : le dépôt distant doit être créé par le titulaire du compte. Visibilité privée proposée tant que le produit n'est pas public.
+- **Statut** : validé (création du dépôt) ; proposé (nom `creativeverse-academy`, visibilité privée).
+
+## D-002 — Un parcours complet avant l'élargissement
+- **Problème** : le périmètre initial est trop large pour une première version.
+- **Options** : six écoles en parallèle ; une école complète ; un seul parcours complet.
+- **Décision** : un seul parcours complet.
+- **Justification** : teste au plus tôt la chaîne entière, du cours à la compétence validée.
+- **Conséquences** : les autres écoles attendent le bilan du pilote.
+- **Statut** : proposé.
+
+## D-003 — Pilote « Fondamentaux du dessin »
+- **Problème** : choisir le premier parcours.
+- **Options** : dessin ; UI/UX.
+- **Décision** : dessin.
+- **Justification** : base de plusieurs écoles, exercices de perspective vérifiables par calcul.
+- **Conséquences** : évaluation humaine indispensable ; licences de Drawabox et Proko à vérifier.
+- **Statut** : proposé.
+
+## D-004 — Compétences partagées entre parcours
+- **Problème** : plusieurs sujets se répètent d'une école à l'autre.
+- **Options** : arbre strict ; graphe avec relations plusieurs-à-plusieurs.
+- **Décision** : graphe.
+- **Justification** : un cours de couleur unique, réutilisé partout.
+- **Conséquences** : contrôle des cycles, interface de navigation à soigner.
+- **Statut** : proposé.
+
+## D-005 — Monolithe modulaire
+- **Problème** : forme générale de l'application.
+- **Options** : microservices ; frontend et API séparés ; monolithe modulaire.
+- **Décision** : monolithe modulaire Next.js.
+- **Justification** : taille de l'équipe et du produit.
+- **Conséquences** : discipline requise sur les frontières entre modules.
+- **Statut** : proposé, à trancher en phase 3.
+
+## D-006 — PostgreSQL avec Supabase
+- **Problème** : base, authentification et fichiers.
+- **Options** : Supabase ; PostgreSQL managé avec Better Auth et stockage S3.
+- **Décision** : Supabase, en restant sur du PostgreSQL standard.
+- **Justification** : moins de services à assembler, sortie possible.
+- **Conséquences** : compte externe, puis offre payante probable en production.
+- **Statut** : proposé, à trancher en phase 3.
+
+## D-007 — TypeScript 6.0
+- **Problème** : la version 7.1 est publiée mais hors de la plage acceptée par `typescript-eslint` et `eslint-config-next`.
+- **Options** : 7.1 sans ces outils ; 6.0 avec.
+- **Décision** : 6.0.x.
+- **Justification** : l'analyse statique compte davantage que la dernière version.
+- **Conséquences** : à réexaminer quand ces outils accepteront la version 7.
+- **Statut** : proposé.
+
+## D-008 — Node 24
+- **Problème** : Node 22, installé sur le poste, arrive en fin de vie le 2027-04-30.
+- **Options** : 22 ; 24.
+- **Décision** : 24.
+- **Justification** : maintenu jusqu'au 2028-04-30.
+- **Conséquences** : installation à prévoir sur le poste.
+- **Statut** : proposé.
+
+## D-009 — Tests navigateur
+- **Problème** : Ubuntu 20.04 n'est plus dans la liste des systèmes pris en charge par Playwright.
+- **Options** : mettre le poste à jour ; exécuter les tests en CI.
+- **Décision** : CI d'abord, mise à jour du poste recommandée.
+- **Justification** : ne bloque pas le projet.
+- **Conséquences** : retour plus lent sur les tests de bout en bout.
+- **Statut** : proposé.
+
+## D-010 — Agents et skills créés au besoin
+- **Problème** : douze agents et dix skills demandés.
+- **Options** : tout créer maintenant ; créer par phase.
+- **Décision** : par phase.
+- **Justification** : des consignes techniques écrites avant le choix de la stack seraient à refaire.
+- **Conséquences** : trois agents et les skills de continuité au démarrage de la phase 1.
+- **Statut** : proposé.
