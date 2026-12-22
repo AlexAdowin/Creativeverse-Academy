@@ -1,6 +1,6 @@
 # CreativeVerse Academy
 
-Académie de création numérique : cours sourcés, pratique, évaluation sur preuves, portfolio.
+Outil d'autoformation à la création numérique, ouvert à tous, en français et en anglais : cours sourcés, pratique, évaluation autonome, projets complets.
 Phase actuelle et prochaine tâche : `docs/project-management/PROJECT_STATE.md`.
 
 ## Reprise de session
@@ -21,7 +21,9 @@ Architecture définitive, structure de base de données, installation importante
 - Distinguer les faits documentés des propositions pédagogiques.
 - Rédiger des contenus originaux. Vérifier la licence avant toute réutilisation.
 - Une leçon consultée n'est pas une compétence acquise : il faut une preuve.
-- Aucun contenu publié sans relecture humaine.
+- Aucun relecteur ni évaluateur humain n'est requis (D-011, D-012). Relecture par un agent distinct du rédacteur, mention « non relu par un expert » affichée.
+- Toujours afficher comment une compétence a été établie : `docs/pedagogy/EVALUATION_MODEL.md`. L'IA ne valide jamais une compétence.
+- Chaque parcours mène à un projet personnel complet.
 
 ## Règles techniques
 - Permissions vérifiées côté serveur. Masquer un élément d'interface n'est pas une protection.
@@ -32,6 +34,7 @@ Architecture définitive, structure de base de données, installation importante
 
 ## Conventions
 - Échanges et documentation en français ; code et identifiants en anglais.
+- Interface et cours publiés en français et en anglais, en parallèle (D-013).
 - Stack : proposée seulement (décisions D-005 à D-009). Aucune commande de build ou de test n'existe encore.
 - Le chemin local contient une espace : toujours mettre les chemins entre guillemets.
 

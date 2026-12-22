@@ -7,13 +7,13 @@ Aucune date n'est donnée : le coût d'une leçon et la disponibilité de l'équ
 | Phase | Contenu pour le pilote | Critère de sortie |
 |---|---|---|
 | 0. Cadrage | Documents de ce dépôt | Votre validation |
-| 1. Recherche | Fondamentaux du dessin : sources, compétences, une leçon modèle | Parcours sourcé et relu par une personne |
+| 1. Recherche | Fondamentaux du dessin : sources, compétences, une leçon modèle | Parcours sourcé, relu par un agent distinct, leçon modèle en français et en anglais |
 | 2. Spécification | Rôles, parcours utilisateur, user stories | Critères d'acceptation validés |
 | 3. Architecture et design | Stack, schéma, design system, maquettes | Décisions structurantes validées |
 | 4. Socle | Comptes, catalogue, leçons, progression | Tests et permissions vérifiés |
-| 5. Apprentissage | Soumissions, grilles, compétences | Une compétence validée de bout en bout |
+| 5. Apprentissage | Exercices, auto-évaluation, projet personnel | Une compétence établie sur preuves et un projet mené à terme |
 | 6. Premier laboratoire | Perspective Lab | Exercice vérifié par calcul |
-| **Pilote** | Quelques apprenants réels | Bilan, puis décision de poursuivre |
+| **Pilote** | Le porteur du projet, puis d'autres apprenants volontaires | Bilan, puis décision de poursuivre |
 | 7. Élargissement | Autres écoles, portfolio, assistant IA | Par itérations |
 | 8. Qualité et mise en ligne | Audits, sauvegardes, déploiement | Votre accord explicite |
 

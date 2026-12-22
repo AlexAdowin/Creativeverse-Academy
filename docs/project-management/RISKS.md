@@ -6,8 +6,8 @@ Niveaux estimés par jugement, sans données chiffrées.
 |---|---|---|---|---|
 | K-01 | Dispersion : six écoles commencées, aucune terminée | Élevée | Élevé | Un seul parcours pilote (D-002) |
 | K-02 | Coût de production des contenus sous-estimé | Élevée | Élevé | Mesurer le temps d'une leçon modèle avant de planifier |
-| K-03 | Pas d'évaluateurs humains | Élevée | Élevé | Question Q2 ; à défaut, auto-évaluation présentée comme telle, sans validation |
-| K-04 | Erreurs dans des cours rédigés avec l'IA | Moyenne | Élevé | Sources lues, relecture séparée, validation humaine |
+| K-03 | Auto-évaluation trop indulgente ou trop sévère | Élevée | Moyen | Critères observables, exemples comparatifs, seconde évaluation à distance, origine affichée (D-011) |
+| K-04 | Erreurs dans des cours rédigés et relus par IA | Élevée | Élevé | Sources lues, relecture par un agent distinct, mention visible, signalement (D-012) |
 | K-05 | Atteinte aux droits d'auteur | Moyenne | Élevé | Contenus originaux, registre des licences |
 | K-06 | Mineurs et données personnelles | Moyenne | Élevé | Question Q4 avant la spécification |
 | K-07 | Fichiers malveillants ou illicites téléversés | Moyenne | Élevé | Contrôles techniques, signalement, pas de publication automatique |
@@ -17,3 +17,4 @@ Niveaux estimés par jugement, sans données chiffrées.
 | K-11 | Dépendance à Supabase | Faible | Moyen | PostgreSQL standard, accès isolé dans un module |
 | K-12 | Coûts de stockage des vidéos et portfolios | Moyenne | Moyen | Quotas par compte, vidéos par lien externe au départ |
 | K-13 | Dépendance à une seule personne | Moyenne | Moyen | Documentation versionnée, protocole de reprise |
+| K-14 | Versions française et anglaise qui divergent | Moyenne | Moyen | Même identifiant de leçon, glossaire commun, contrôle des deux versions à chaque correction |

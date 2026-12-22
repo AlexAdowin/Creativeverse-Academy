@@ -23,7 +23,7 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Options** : dessin ; UI/UX.
 - **Décision** : dessin.
 - **Justification** : base de plusieurs écoles, exercices de perspective vérifiables par calcul.
-- **Conséquences** : évaluation humaine indispensable ; licences de Drawabox et Proko à vérifier.
+- **Conséquences** : évaluation en autonomie à concevoir (D-011) ; licences de Drawabox et Proko à vérifier.
 - **Statut** : proposé.
 
 ## D-004 — Compétences partagées entre parcours
@@ -81,3 +81,35 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Justification** : des consignes techniques écrites avant le choix de la stack seraient à refaire.
 - **Conséquences** : trois agents et les skills de continuité au démarrage de la phase 1.
 - **Statut** : proposé.
+
+## D-011 — Évaluation sans évaluateur humain
+- **Problème** : l'outil doit fonctionner pour toute personne apprenant seule.
+- **Options** : évaluateurs humains ; notation par IA ; preuves d'origines multiples.
+- **Décision** : vérification automatique, auto-évaluation guidée et projet réalisé, avec l'origine toujours affichée.
+- **Justification** : fonctionne pour tous sans prétendre qu'un programme juge une œuvre.
+- **Conséquences** : une compétence purement artistique ne sera jamais affichée « Vérifiée ». Voir [EVALUATION_MODEL.md](../pedagogy/EVALUATION_MODEL.md).
+- **Statut** : validé (absence d'évaluateur demandée, choix de la méthode délégué).
+
+## D-012 — Cours sans relecteur humain
+- **Problème** : garantir la qualité des cours sans expert.
+- **Options** : relecture humaine ; relecture par un agent distinct ; aucune relecture.
+- **Décision** : relecture par un agent distinct, mention visible et signalement d'erreur.
+- **Justification** : demande du porteur du projet, avec transparence envers l'apprenant.
+- **Conséquences** : risque d'erreur résiduel plus élevé (K-04).
+- **Statut** : validé pour l'absence de relecteur ; proposé pour la mention et le signalement.
+
+## D-013 — Français et anglais en parallèle
+- **Problème** : langues de l'interface et des cours.
+- **Options** : français d'abord ; deux langues dès le départ.
+- **Décision** : deux langues dès le départ.
+- **Justification** : demande du porteur du projet.
+- **Conséquences** : chaque leçon et chaque correction concernent deux versions ; glossaire commun nécessaire.
+- **Statut** : validé.
+
+## D-014 — Outil personnel orienté projet
+- **Problème** : finalité du produit.
+- **Options** : académie avec encadrement ; outil d'autoformation pour particuliers.
+- **Décision** : outil d'autoformation menant à des projets complets.
+- **Justification** : demande du porteur du projet.
+- **Conséquences** : objectif personnel et projet par étapes entrent dans le pilote ; plus de rôle évaluateur.
+- **Statut** : validé.

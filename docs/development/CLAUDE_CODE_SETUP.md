@@ -21,7 +21,7 @@ Les douze agents du brief sont conservés comme cible, mais créés au moment o�
 
 Le champ `tools` restreint les outils disponibles, pas les dossiers. Les limites par dossier seront des consignes, à compléter par un hook si une garantie devient nécessaire.
 
-Règle : l'agent qui produit ne valide pas. Les relecteurs n'ont pas d'outil d'écriture.
+Règle : l'agent qui produit ne valide pas. Sans relecteur humain (D-012), `content-quality-reviewer` devient le contrôle principal des cours. Les relecteurs n'ont pas d'outil d'écriture.
 
 ## Skills
 

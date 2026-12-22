@@ -1,6 +1,6 @@
 # CreativeVerse Academy
 
-Académie numérique d'apprentissage de la création : illustration, animation, UI/UX, graphisme, 3D et motion design.
+Outil d'autoformation à la création numérique, ouvert à toute personne qui veut apprendre et réaliser ses propres projets : illustration, animation, UI/UX, graphisme, 3D et motion design. En français et en anglais.
 
 **État : phase 0 (cadrage). Aucune application n'est encore développée.** Ce dépôt contient pour l'instant la documentation de cadrage.
 
@@ -13,6 +13,7 @@ Académie numérique d'apprentissage de la création : illustration, animation, 
 | [Exigences](docs/product/PRD.md) | Exigences, périmètre proposé, hypothèses, questions ouvertes |
 | [Stratégie de recherche](docs/pedagogy/RESEARCH_STRATEGY.md) | Méthode de construction des cursus |
 | [Registre des sources](docs/pedagogy/SOURCE_REGISTER.md) | Sources, statut de vérification, conditions de réutilisation |
+| [Modèle d'évaluation](docs/pedagogy/EVALUATION_MODEL.md) | Comment progresser et prouver ses acquis sans évaluateur |
 | [Architecture](docs/architecture/SYSTEM_ARCHITECTURE.md) | Proposition technique, non validée |
 | [Roadmap](docs/project-management/ROADMAP.md) | Phases et critères de sortie |
 | [Décisions](docs/project-management/DECISIONS_LOG.md) | Décisions proposées et validées |

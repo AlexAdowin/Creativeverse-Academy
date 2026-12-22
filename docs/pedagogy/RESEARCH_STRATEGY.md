@@ -13,7 +13,8 @@ Traiter une discipline à fond avant d'ouvrir la suivante. Le premier parcours s
 3. **Comparer** : relever l'ordre des notions dans chaque source et les désaccords.
 4. **Structurer** : établir le graphe des compétences et de leurs prérequis.
 5. **Rendre mesurable** : pour chaque compétence, un objectif observable, un exercice et des critères.
-6. **Relire** : contrôle par une autre personne ou un autre agent, puis validation humaine.
+6. **Relire** : contrôle par un agent distinct du rédacteur, à partir des sources.
+7. **Produire en deux langues** : versions française et anglaise de la même leçon, avec un glossaire commun des termes techniques.
 
 ## Niveaux de preuve
 
@@ -41,13 +42,14 @@ Traiter une discipline à fond avant d'ouvrir la suivante. Le premier parcours s
 - Faut-il enseigner la perspective avant ou après la construction de volumes ?
 - Quelle part de pratique libre et d'exercices les sources recommandent-elles ?
 - Quels critères observables distinguent un travail débutant d'un travail intermédiaire ?
-- Que disent les travaux de recherche sur la pratique délibérée et le retour formatif en arts visuels ?
+- Que disent les travaux de recherche sur la pratique délibérée et l'auto-évaluation en arts visuels ?
+- Quels critères de dessin sont mesurables de façon fiable par un programme ?
 
 ## Livrables du pilote
 
 - Rapport comparatif sourcé.
 - Graphe de compétences avec prérequis.
-- Une leçon complète, qui servira de modèle pour le standard éditorial.
+- Une leçon complète en français et en anglais, qui servira de modèle pour le standard éditorial.
 - Mesure du temps passé, pour réviser la roadmap.
 
 ## Droits d'auteur

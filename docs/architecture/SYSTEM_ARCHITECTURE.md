@@ -26,6 +26,8 @@ Un module n'accède pas aux tables d'un autre : il passe par ses fonctions publi
 - `LearningProgress` (consultation) et `CompetencyRecord` (maîtrise) restent séparés. Un `CompetencyRecord` pointe toujours vers des preuves.
 - Une soumission évaluée n'est jamais écrasée : chaque tentative est une nouvelle ligne.
 - Une évaluation conserve la version de la grille utilisée.
+- Chaque preuve porte son origine : `automatic`, `self_assessment` ou `project`.
+- Les textes pédagogiques sont stockés par langue (`fr`, `en`) sous un même identifiant de leçon. La progression ne dépend pas de la langue.
 
 Le schéma complet attend la validation du modèle métier (phase 3).
 

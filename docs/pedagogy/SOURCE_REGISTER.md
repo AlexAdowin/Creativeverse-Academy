@@ -10,7 +10,7 @@ Date des contrôles : 2026-12-22.
 - **Accessible** : la page répond, contenu non étudié.
 - **Licence lue** : conditions de réutilisation lues à la source, contenu non étudié.
 - **Étudiée** : contenu lu, notions relevées.
-- **Validée** : étudiée, puis relue par une personne.
+- **Validée** : étudiée, puis contrôlée par un agent distinct de celui qui l'a étudiée.
 
 ## Sources en ligne
 
