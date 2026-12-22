@@ -49,11 +49,12 @@ Les commandes `npm` se lancent dans `web/`, les scripts Python à la racine.
 |---|---|
 | `npm run dev` | Lance l'application en local |
 | `npm test` | Tests des contenus, de la progression et de la géométrie |
+| `npm run e2e` | Joue les parcours dans Firefox sur le site construit, avec contrôle d'accessibilité. `npm run e2e -- app cylinder` en choisit quelques-uns. Firefox doit être installé ; `FIREFOX_PATH` indique un autre emplacement |
+| `SHOW_DRAFTS=1 npm run dev` | Montre aussi les leçons en brouillon |
 | `npm run lint` et `npm run typecheck` | Contrôles du code |
 | `npm run build` | Construit le site dans `web/out/`. Échoue si une leçon est incomplète |
 | `python3 tools/fetch_sources.py` | Télécharge les textes sources dans `.sources/`. Utile seulement pour rédiger ou relire une leçon |
-| `python3 tools/build_two_point_box_figures.py` | Recalcule les figures de la leçon « boîte » |
-| `python3 tools/build_shade_a_color_figures.py` | Recalcule les figures de la leçon « ombrer » |
+| `python3 tools/build_<leçon>_figures.py` | Recalcule les figures d'une leçon |
 
 ## Ce qui n'est pas dans le dépôt
 

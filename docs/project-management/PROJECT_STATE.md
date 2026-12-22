@@ -12,7 +12,7 @@ Mise à jour : 2026-12-22.
 ## Terminé
 - Phase 0, validée par le porteur du projet.
 - Recherche comparative, référentiel de 31 compétences, carte de dix modules, standard éditorial, glossaire.
-- Trois agents et deux skills de continuité.
+- Trois agents et trois skills.
 - Leçon modèle « Construire une boîte en perspective à deux points de fuite », en français et en anglais, avec figures calculées.
 - Leçon « Ombrer une couleur » (DRW-17), dans les deux langues, relue par un agent distinct.
 - Leçon « Construire un cylindre avec des ellipses justes » (DRW-06), dans les deux langues, avec un cylindre à manipuler. Relue par un agent distinct ; il a recontrôlé les passages réécrits, sauf trois précisions finales.
@@ -20,6 +20,8 @@ Mise à jour : 2026-12-22.
 - Leçon « Placer des objets dans une pièce » (DRW-08), dans les deux langues, avec un personnage à déplacer sur le sol. Relue par un agent distinct, puis corrigée. **Le module 2 est complet.**
 - Leçon « Régler ses valeurs » (DRW-09), première du module 3, dans les deux langues, avec une échelle à régler à l'œil. Relue par un agent distinct, puis corrigée.
 - Leçon « Séparer lumière et ombre » (DRW-10), dans les deux langues, avec une boule dont on déplace la lumière. Relue par un agent distinct, puis corrigée.
+- Leçon « Modeler un volume sans contour » (DRW-11), dans les deux langues, avec trois plans de gris à régler sur une boule. Relue par un agent distinct, puis corrigée.
+- Skill `/new-lesson` et parcours Firefox dans le dépôt : `npm run e2e` (D-021).
 - Pratique entièrement numérique (D-020) : les quatre premières leçons sont converties, mesures en pixels, variante en peinture retirée. Passages convertis relus par un agent distinct.
 - Lecteur de leçons bilingue : parcours, leçons, boîte à manipuler, auto-évaluation avec corrections, seconde évaluation, progression gardée dans le navigateur, export et import.
 - Vérificateur de série d'ombrage dans « Ombrer une couleur » : il mesure les écarts de T, S et V selon les seuils de la leçon et montre la série corrigée. L'apprenant répond lui-même aux critères.
@@ -52,16 +54,18 @@ D-015 fixe l'étendue du parcours et remplace D-003. D-018 lance le code et repo
 - Sections, exercices et critères en nombre égal dans les deux langues.
 - Relecture par un agent distinct : trois attributions fausses et plusieurs imprécisions trouvées, puis corrigées.
 - Maquette, dans Firefox seulement : trois états de l'horizon, 400 déplacements au clavier sans valeur invalide, auto-évaluation oui/non. Souris et tactile non testés automatiquement.
-- Application, le 2026-12-22 : 74 tests Vitest, ESLint, TypeScript et construction statique réussis.
+- Application, le 2026-12-22 : 82 tests Vitest, ESLint, TypeScript et construction statique réussis.
 - Parcours complet dans Firefox 136 (souris, clavier, largeurs 1280 et 375 px, export et import) : réussi. axe-core : aucune violation sur les cinq pages contrôlées. Des erreurs « Permission denied » viennent du pilote de test (`__bidi_args`) : la page n'en enregistre aucune.
 - Vérificateur de couleurs : saisie au clavier, choix d'une couleur, erreurs, deux langues, largeurs 320, 375 et 1280 px dans Firefox. 22 680 séries justes calculées : aucune accusée à cause des arrondis d'écran.
 - Leçon DRW-06 : règle du carré, huit points et alignement des ellipses vérifiés par projection 3D sur 20 000 positions, puis par un second calcul indépendant du relecteur.
 - Leçon DRW-08 : formule, carrelage et tableau vérifiés par projection 3D, puis par un second calcul indépendant du relecteur. Les corrections finales n'ont pas été relues une seconde fois. Outil contrôlé dans Firefox : souris, clavier, deux langues, 320, 375 et 1280 px.
 - Leçon DRW-09 : régularité de l'échelle vérifiée sur CIE L* par deux calculs indépendants. Corrections finales non relues une seconde fois.
 - Leçon DRW-10 : terminateur et ombre portée vérifiés par calcul, pour 100 positions de lumière dans l'outil.
+- Leçon DRW-11 : ellipses recalculées par le relecteur. Remplissage simulé au pixel, sans fuite même avec une ellipse décalée de 3 px (`tools/simulate_model_a_form_fill.py`). Tailles de pinceau calculées, non essayées. Corrections finales non relues une seconde fois.
+- `npm run e2e`, le 2026-12-22 : les huit parcours réussissent dans Firefox, axe-core compris.
 - Manipulations dans Krita vérifiées dans son manuel, pas dans le logiciel.
-- Non testés : tactile, Chrome, Safari, lecteur d'écran. Le script du parcours Firefox n'est pas dans le dépôt (T-118).
+- Non testés : tactile, Chrome, Safari, lecteur d'écran (T-118).
 
 ## Prochaine tâche
-1. T-112 : essai des sept leçons dans l'application par le porteur du projet.
-2. T-119 : leçon DRW-11, « Modeler un volume » sans contour. Sources : B-03 (dessin par masses) et S-16, page 2.2 (zones de demi-lumière).
+1. T-112 : essai des huit leçons dans l'application par le porteur du projet.
+2. T-119 : leçon DRW-12, « Varier les contours », avec la skill `/new-lesson`. Source : B-03 (contours nets et perdus) ; S-16 à relire en complément. Elle termine le module 3 par la nature morte en valeurs.

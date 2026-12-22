@@ -42,7 +42,8 @@ Architecture définitive, structure de base de données, installation importante
 - Échanges et documentation en français ; code et identifiants en anglais.
 - Interface et cours publiés en français et en anglais, en parallèle (D-013).
 - Stack du lecteur de leçons validée : Next.js, React, TypeScript, Tailwind CSS (D-016). Base de données et authentification : proposées seulement.
-- Commandes, dans `web/` : `npm ci`, `npm run dev`, `npm test`, `npm run lint`, `npm run typecheck`, `npm run build`.
+- Commandes, dans `web/` : `npm ci`, `npm run dev`, `npm test`, `npm run lint`, `npm run typecheck`, `npm run build`, `npm run e2e`.
+- Nouvelle leçon : suivre la skill `/new-lesson`.
 - Design et maquettes reportés (D-018) : garder le style provisoire.
 - Toujours mettre les chemins entre guillemets : le dossier local peut contenir une espace.
 

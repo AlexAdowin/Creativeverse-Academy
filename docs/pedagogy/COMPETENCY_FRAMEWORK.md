@@ -18,7 +18,7 @@ Domaine couvert : dessin et illustration (`DRW`). Version 0.1, proposition issue
 | DRW-08 | Placer des objets dans un espace | Plusieurs objets sur un même horizon, à la bonne échelle | I | DRW-05 | auto, self | B-06, B-10 |
 | DRW-09 | Régler des valeurs | Échelle de valeurs à écarts réguliers | D | DRW-01 | auto | B-04, B-05, B-09, S-16, S-18 |
 | DRW-10 | Séparer lumière et ombre | Ombre propre, ombre portée et terminateur identifiés sur une sphère | D | DRW-07, DRW-09 | self | S-16, B-03, B-11 |
-| DRW-11 | Modeler un volume | Volume lisible sans contour | I | DRW-10 | self | B-03, S-16 |
+| DRW-11 | Modeler un volume | Volume lisible sans contour | I | DRW-10 | self | B-03, B-05, S-16 |
 | DRW-12 | Varier les contours | Contours nets et perdus choisis selon la forme | I | DRW-11 | self | B-03 |
 | DRW-13 | Répartir clair et foncé | Miniature lisible en deux ou trois valeurs | D | DRW-09 | auto, self | B-04 * |
 | DRW-14 | Hiérarchiser une image | Un élément dominant, reconnu en premier par l'apprenant après une pause | I | DRW-13 | self | B-04, B-05 |

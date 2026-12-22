@@ -1,0 +1,47 @@
+import { audit, finish, go, ok, overflow, p, SHOTS, size, txt, wait } from "./browser.mjs";
+
+await size({ width: 1280, height: 900 });
+await go("/fr/");
+const order = await p.$$eval("main a[href*=lecons]", (a) => a.map((x) => x.getAttribute("href")));
+ok("ordre des leçons", order.findIndex((x) => x.includes("two-point")) < order.findIndex((x) => x.includes("cylinder")), order);
+await go("/fr/lecons/cylinder-ellipses/");
+ok("prérequis", (await txt()).includes("Construire une boîte en perspective"));
+ok("3 figures", await p.$$eval("picture img", (a) => a.length === 3 && a.every((i) => i.complete && i.naturalWidth > 0)));
+const out = () => txt("figure output"),
+  f = (k) => p.$eval(`[data-handle=${k}]`, (e) => e.focus());
+ok("départ", (await out()) === "On voit le dessus. L’ellipse du bas est la plus ouverte.", await out());
+await f("horizon");
+for (let i = 0; i < 60; i++) await p.keyboard.press("ArrowDown");
+await wait();
+ok("clavier: dessous", (await out()) === "On voit le dessous. L’ellipse du haut est la plus ouverte.", await out());
+await p.keyboard.press("Home");
+await wait();
+ok("bornes", await p.$eval("[data-handle=horizon]", (e) => e.getAttribute("aria-valuenow") === e.getAttribute("aria-valuemin")));
+const h = await p.$("[data-handle=horizon]");
+await h.evaluate((e) => e.closest("svg").scrollIntoView({ block: "center" }));
+await wait(400);
+const bb = await h.boundingBox();
+const x = Math.round(bb.x + bb.width / 2),
+  y = Math.round(bb.y + bb.height / 2);
+await p.mouse.move(x, y);
+await p.mouse.down();
+for (let i = 1; i <= 5; i++) await p.mouse.move(x, Math.round(y - i * 38 * (bb.width / 52)));
+await p.mouse.up();
+await wait();
+ok("souris: traversé", (await out()).startsWith("On ne voit ni"), await out());
+await p.screenshot({ path: SHOTS + "cyl-tool.png" });
+await audit("cylindre");
+ok("5 critères", (await p.$$("fieldset")).length === 5);
+await go("/en/lessons/cylinder-ellipses/");
+ok("anglais", (await out()).startsWith("You see the top."));
+await p.screenshot({ path: SHOTS + "cyl-desk.png", fullPage: true });
+await size({ width: 375, height: 750 });
+await go("/fr/lecons/cylinder-ellipses/");
+await overflow("375");
+await audit("mobile");
+ok("figures étroites", (await p.$$eval("picture img", (a) => a.filter((i) => i.currentSrc.includes("narrow")).length)) === 2);
+await p.screenshot({ path: SHOTS + "cyl-mobile.png", fullPage: true });
+await size({ width: 320, height: 700 });
+await go("/fr/lecons/cylinder-ellipses/");
+await overflow("320");
+await finish();

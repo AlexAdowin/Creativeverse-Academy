@@ -1,0 +1,63 @@
+import { audit, btn, finish, go, ok, overflow, p, SHOTS, size, slide, txt, wait } from "./browser.mjs";
+
+const G = "[role=group][aria-label*=lan]",
+  U = "/fr/lecons/model-a-form/",
+  out = () => txt(G + " output");
+const set = async (i, v) => {
+  await p.evaluate((G, i) => document.querySelectorAll(G + " fieldset input")[i].click(), G, i);
+  await wait(60);
+  await slide(G + " input[type=range]", v);
+  await wait(60);
+};
+const shot = async (n) => (await p.$(G)).screenshot({ path: n });
+const check = async (t) => {
+  await (await btn(t)).click();
+  await wait();
+};
+await size({ width: 1280, height: 900 });
+await go("/fr/");
+const order = await p.$$eval("main a[href*=lecons]", (a) => a.map((x) => x.getAttribute("href").split("/")[3]));
+ok("ordre", order.indexOf("model-a-form") === order.indexOf("light-and-shadow") + 1 && order.includes("light-and-shadow"), order);
+await go(U);
+ok("4 figures", await p.$$eval("picture img", (a) => a.length === 4 && a.every((i) => i.complete && i.naturalWidth > 0)));
+ok("5 critères", (await p.$$("fieldset")).length === 6);
+ok("nombres cachés", (await out()) === "");
+await shot(SHOTS + "pl-a.png");
+await check("Vérifier");
+ok("départ", (await out()).startsWith("0 plan juste sur 3. L’ordre est rompu entre les plans 1 et 2"), await out());
+await p.focus(G + " input[type=range]");
+await p.keyboard.press("ArrowRight");
+await wait();
+ok("masqué après un réglage", (await out()) === "");
+await set(0, 81);
+await set(1, 57);
+await set(2, 55);
+await check("Vérifier");
+ok("2 sur 3", (await out()).trim() === "2 plans justes sur 3.", await out());
+ok("trop clair de 6", (await txt("[data-result='1']")).includes("Trop clair de 6"));
+await set(0, 75);
+await set(1, 62);
+await set(2, 50);
+await check("Vérifier");
+ok("tout juste", (await out()).startsWith("3 plans justes"), await out());
+await shot(SHOTS + "pl-b.png");
+await audit("fr");
+await check("Nouvel essai");
+ok("nouvel essai masqué", (await out()) === "");
+await check("Vérifier");
+ok("nouvel essai: 0", (await out()).startsWith("0 plan"), await out());
+await go("/en/lessons/model-a-form/");
+await check("Check");
+ok("anglais", (await out()).startsWith("0 of 3 planes right. The order breaks between planes 1 and 2"), await out());
+await audit("en");
+await size({ width: 375, height: 750 });
+await go(U);
+await check("Vérifier");
+await overflow("375");
+await audit("mobile");
+ok("figures étroites", (await p.$$eval("picture img", (a) => a.filter((i) => i.currentSrc.includes("narrow")).length)) === 4);
+await shot(SHOTS + "pl-m.png");
+await size({ width: 320, height: 700 });
+await go(U);
+await overflow("320");
+await finish();

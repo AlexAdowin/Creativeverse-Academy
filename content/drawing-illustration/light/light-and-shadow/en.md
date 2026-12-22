@@ -77,7 +77,7 @@ Turn the light and watch the terminator and the shadow on the floor.
 The lamp is at the upper left. The floor is seen slightly from above. So the light comes slightly from your side. Create four layers, from bottom to top: floor, cast shadow, ball, lines.
 
 1. **The ball and the light.** Draw a circle 600 px wide, centered 700 px from the left and 550 px from the top. Add an arrow from point (280, 230) to point (425, 340), in pixels from the left and top. It aims at the center and goes down at about 37 degrees.
-2. **The terminator.** On the lines layer, draw an ellipse 160 px wide and 600 px high, with the same center. Rotate it 37 degrees clockwise: its long axis is now at a right angle to the arrow. Only its half farthest from the lamp is the terminator.
+2. **The terminator.** On a new layer, draw an ellipse 160 px wide and 600 px high, with the same center. Rotate it 37 degrees clockwise around its center: its long axis is now at a right angle to the arrow. Merge this layer with the lines layer. Only its half farthest from the lamp is the terminator.
 3. **The cast shadow.** On its own layer, draw an ellipse of 930 × 250 px, centered 1060 px from the left and 820 px from the top. Add the contact shadow: an ellipse of 210 × 90 px, centered 700 px from the left and 820 px from the top. The ball hides almost all of the contact shadow.
 4. **The grays.** Fill whole shapes, from back to front:
    - the floor layer, with gray 7;

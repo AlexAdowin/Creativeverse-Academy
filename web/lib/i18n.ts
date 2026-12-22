@@ -112,6 +112,26 @@ const fr = {
     length: (n: string) => `Au sol, la longueur de l’ombre portée vaut ${n} fois la largeur de la boule.`,
     help: "Devinez où passe la limite de l’ombre, puis cochez « Montrer les zones » pour vérifier.",
   },
+  planes: {
+    label: "Plans de gris à régler sur une boule",
+    help: "La pleine lumière et l’ombre sont déjà justes. Réglez les trois plans numérotés pour que la lumière baisse sans retour en arrière, jusqu’à l’ombre.",
+    flat: "Vos plans unis",
+    blended: "Les mêmes gris, fondus",
+    choose: "Plan à régler",
+    names: ["Lumière moyenne", "Demi-teinte claire", "Demi-teinte sombre"],
+    tone: (n: number) => `Gris du plan ${n}`,
+    check: "Vérifier",
+    again: "Nouvel essai",
+    score: (right: number) => `${right} ${right > 1 ? "plans justes" : "plan juste"} sur 3.`,
+    order: (step: number) => step === 0 ? "Le plan 1 doit être plus foncé que la pleine lumière."
+      : step === 3 ? "Le plan 3 doit rester plus clair que l’ombre."
+      : `L’ordre est rompu entre les plans ${step} et ${step + 1} : la lumière doit baisser de l’un à l’autre.`,
+    allRight: "3 plans justes sur 3 : la boule paraît ronde. Refaites-la maintenant dans votre logiciel.",
+    result: (n: number, v: number, target: number) => `Plan ${n} : V ${v}, visé ${target}.`,
+    close: "Juste.",
+    tooLight: (gap: number) => `Trop clair de ${gap} : assombrissez-le.`,
+    tooDark: (gap: number) => `Trop foncé de ${gap} : éclaircissez-le.`,
+  },
   shading: {
     label: "Vérificateur de série d’ombrage",
     help: "Ces nombres sont un exemple raté : la rangée B de la leçon. Remplacez-les par les vôtres, ou touchez une case de couleur pour la choisir.",
@@ -240,6 +260,26 @@ const en: Dictionary = {
     },
     length: (n) => `On the floor, the cast shadow measures ${n} × the width of the ball.`,
     help: "Guess where the edge of the shadow runs, then tick “Show the zones” to check.",
+  },
+  planes: {
+    label: "Planes of gray to set on a ball",
+    help: "The full light and the shadow are already right. Set the three numbered planes so that the light keeps dropping, all the way to the shadow.",
+    flat: "Your flat planes",
+    blended: "The same grays, blended",
+    choose: "Plane to set",
+    names: ["Medium light", "Light half-tone", "Dark half-tone"],
+    tone: (n) => `Gray of plane ${n}`,
+    check: "Check",
+    again: "New try",
+    score: (right) => `${right} of 3 planes right.`,
+    order: (step) => step === 0 ? "Plane 1 must be darker than the full light."
+      : step === 3 ? "Plane 3 must stay lighter than the shadow."
+      : `The order breaks between planes ${step} and ${step + 1}: the light must drop from one to the next.`,
+    allRight: "3 of 3 planes right: the ball looks round. Now make it again in your own program.",
+    result: (n, v, target) => `Plane ${n}: V ${v}, target ${target}.`,
+    close: "Right.",
+    tooLight: (gap) => `Too light by ${gap}: make it darker.`,
+    tooDark: (gap) => `Too dark by ${gap}: make it lighter.`,
   },
   shading: {
     label: "Shading series checker",

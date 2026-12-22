@@ -159,7 +159,7 @@ export function assertPair(fr: Lesson, en: Lesson) {
 
 export type Library = { path: LearningPath; lessons: Record<Lang, Lesson>[] };
 
-export function loadLibrary(contentDir = CONTENT_DIR): Library {
+export function loadLibrary(contentDir = CONTENT_DIR, drafts = false): Library {
   const base = path.join(contentDir, DOMAIN);
   const learningPath = pathSchema.parse(parseYaml(readFileSync(path.join(base, "path.yaml"), "utf8")));
   const modules = learningPath.modules.map((m) => m.folder);
@@ -191,12 +191,12 @@ export function loadLibrary(contentDir = CONTENT_DIR): Library {
     // Competencies are numbered in learning order.
     lessons.push(...inModule.sort((a, b) => a.fr.competency.localeCompare(b.fr.competency)));
   }
-  return { path: learningPath, lessons: lessons.filter((l) => l.fr.status !== "draft") };
+  return { path: learningPath, lessons: lessons.filter((l) => drafts || l.fr.status !== "draft") };
 }
 
 let cached: Library | undefined;
-/** Drafts are never returned. Cached for production builds only. */
+/** A build never contains drafts. `SHOW_DRAFTS=1 npm run dev` shows them locally. */
 export function getLibrary(): Library {
-  if (process.env.NODE_ENV !== "production") return loadLibrary();
+  if (process.env.NODE_ENV !== "production") return loadLibrary(CONTENT_DIR, process.env.SHOW_DRAFTS === "1");
   return (cached ??= loadLibrary());
 }

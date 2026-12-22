@@ -32,11 +32,11 @@ export function badJump(values: number[]): { box: number; jump: number } | null 
 }
 
 /** A new uneven scale with new slider ranges: black and white stay, every other box starts outside the limit. */
-export function newTry(random: () => number): { values: number[]; starts: number[] } {
-  const starts = TARGETS.map((target) => Math.min(100 - SPAN, Math.max(0, target - 10 - Math.floor(random() * 41))));
-  const values = TARGETS.map((target, i) => {
-    if (i === 0 || i === 8) return target;
-    const options = Array.from({ length: SPAN + 1 }, (_, k) => starts[i]! + k).filter((v) => Math.abs(v - target) > LIMIT + 2 && Math.abs(v - target) <= 25);
+export function newTry(random: () => number, targets = TARGETS, span = SPAN): { values: number[]; starts: number[] } {
+  const starts = targets.map((target) => Math.min(100 - span, Math.max(0, target - 10 - Math.floor(random() * 41))));
+  const values = targets.map((target, i) => {
+    if (target === 0 || target === 100) return target;
+    const options = Array.from({ length: span + 1 }, (_, k) => starts[i]! + k).filter((v) => Math.abs(v - target) > LIMIT + 2 && Math.abs(v - target) <= 25);
     return options[Math.floor(random() * options.length)]!;
   });
   return { values, starts };

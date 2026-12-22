@@ -161,3 +161,11 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Justification** : demande du porteur du projet.
 - **Conséquences** : les quatre leçons publiées sont converties et la variante en peinture est retirée. Les ouvrages anciens restent valables pour la géométrie et l'observation, pas pour les outils. Cette décision remplace la partie « papier » de l'hypothèse H5 du PRD.
 - **Statut** : validé.
+
+## D-021 — Skill de rédaction et parcours de navigateur dans le dépôt
+- **Problème** : la méthode de rédaction et les tests Firefox n'existaient que sur un poste, alors que le projet doit se poursuivre partout (D-017).
+- **Options** : tout garder en local ; Playwright avec ses navigateurs ; `puppeteer-core` avec le Firefox déjà installé.
+- **Décision** : skill `/new-lesson` ; parcours dans `web/e2e/`, lancés par `npm run e2e`, avec `puppeteer-core` et `axe-core` en dépendances de développement.
+- **Justification** : le porteur du projet a invité à ajouter des skills et des outils. `puppeteer-core` ne télécharge aucun navigateur, et le premier poste n'est plus pris en charge par Playwright.
+- **Conséquences** : Firefox doit être installé. Rien ne s'ajoute au site publié. Chrome, Safari et le tactile restent à couvrir (T-118).
+- **Statut** : appliqué, modifiable.

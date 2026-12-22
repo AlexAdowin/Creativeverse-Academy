@@ -26,6 +26,10 @@ Termes à employer dans les leçons. Les définitions sont des formulations de l
 | chroma | chroma | Force d'une couleur par rapport à un gris de même valeur |
 | saturation | saturation | Pureté d'une couleur relativement à sa propre luminosité |
 | terminateur | terminator | Limite entre la zone éclairée et l'ombre propre |
+| plan de ton | plane | Zone d'un volume peinte d'un seul gris |
+| demi-teinte | half-tone | Partie éclairée mais sombre, juste avant l'ombre |
+| fondre | blend | Adoucir le passage entre deux tons voisins |
+| trait de contour | outline | Ligne tracée autour d'une forme |
 | ombre propre | form shadow | Partie du volume détournée de la lumière |
 | ombre portée | cast shadow | Zone privée de lumière par un autre objet |
 | ombre de contact | contact shadow | Zone très sombre où deux surfaces se touchent |

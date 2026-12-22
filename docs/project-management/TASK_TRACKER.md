@@ -36,6 +36,6 @@ Statuts : à faire, en cours, bloqué, terminé.
 | T-115 | Lecteur de leçons, étapes 1 à 4 de la spécification | Terminé, sauf les tests listés en T-118 |
 | T-116 | Vérificateur de couleurs (teinte, saturation, valeur) dans « Ombrer une couleur » | Terminé |
 | T-117 | Reprendre le design et les maquettes | Reporté par le porteur du projet |
-| T-118 | CI : tests, construction et parcours Playwright (Chrome, Firefox, WebKit, tactile) ; essai au lecteur d'écran | À faire |
-| T-119 | Module 3 complet (DRW-09 à DRW-12) | En cours : DRW-09 et DRW-10 terminées, DRW-11 et DRW-12 à faire |
+| T-118 | CI : tests, construction et parcours (Chrome, Firefox, WebKit, tactile) ; essai au lecteur d'écran | En partie : parcours Firefox dans `web/e2e/`. Restent la CI, les autres navigateurs, le tactile et le lecteur d'écran |
+| T-119 | Module 3 complet (DRW-09 à DRW-12) | En cours : DRW-09 à DRW-11 terminées, DRW-12 à faire |
 | T-120 | Convertir les leçons au numérique (D-020) | Terminé |

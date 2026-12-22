@@ -11,6 +11,7 @@ const components = {
   "floor-scale": dynamic(() => import("./floor-scale")),
   "value-scale": dynamic(() => import("./value-scale")),
   "sphere-light": dynamic(() => import("./sphere-light")),
+  "tone-planes": dynamic(() => import("./tone-planes")),
   "shading-series": dynamic(() => import("./shading-series")),
 } satisfies Record<InteractiveId, unknown>;
 

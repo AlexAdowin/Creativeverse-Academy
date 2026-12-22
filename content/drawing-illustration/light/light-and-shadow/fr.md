@@ -77,7 +77,7 @@ Tournez la lumière et observez le terminateur et l'ombre au sol.
 La lampe est en haut à gauche. Le sol est vu légèrement d'en haut. La lumière arrive donc un peu de votre côté. Créez quatre calques, de bas en haut : sol, ombre portée, boule, traits.
 
 1. **La boule et la lumière.** Tracez un cercle de 600 px de large, centré à 700 px de la gauche et 550 px du haut. Ajoutez une flèche du point (280, 230) au point (425, 340), en pixels depuis la gauche et le haut. Elle vise le centre et descend d'environ 37 degrés.
-2. **Le terminateur.** Sur le calque des traits, tracez une ellipse de 160 px de large et 600 px de haut, au même centre. Tournez-la de 37 degrés dans le sens des aiguilles d'une montre : son grand axe est alors à angle droit avec la flèche. Seule sa moitié la plus éloignée de la lampe est le terminateur.
+2. **Le terminateur.** Sur un nouveau calque, tracez une ellipse de 160 px de large et 600 px de haut, au même centre. Tournez-la de 37 degrés dans le sens des aiguilles d'une montre autour de son centre : son grand axe est alors à angle droit avec la flèche. Fusionnez ce calque avec celui des traits. Seule sa moitié la plus éloignée de la lampe est le terminateur.
 3. **L'ombre portée.** Sur son calque, tracez une ellipse de 930 × 250 px, centrée à 1060 px de la gauche et 820 px du haut. Ajoutez l'ombre de contact : une ellipse de 210 × 90 px, centrée à 700 px de la gauche et 820 px du haut. La boule cache presque toute l'ombre de contact.
 4. **Les gris.** Remplissez des formes entières, de l'arrière vers l'avant :
    - le calque du sol, en gris 7 ;
