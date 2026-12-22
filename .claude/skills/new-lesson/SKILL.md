@@ -30,6 +30,8 @@ description: Méthode complète pour rédiger une leçon CreativeVerse, des sour
 - Test dans `web/tests/<id>.test.ts` et parcours dans `web/e2e/<id>.journey.mjs`.
 - Voir un brouillon : `SHOW_DRAFTS=1 npm run dev`. Regarder les captures sur ordinateur et sur téléphone : les tests ne voient pas un dessin faux.
 
+- Si l'exercice 1 peut se faire dans l'atelier : ajouter son point de départ et ses mesures dans `web/lib/studio/exercises.ts`, ses étapes dans `text.ts`, et rejouer les étapes de la leçon dans `web/tests/studio.test.ts`. Un critère non atteint révèle souvent une erreur de la leçon.
+
 ## 5. Relecture indépendante
 - Lancer l'agent `content-quality-reviewer` sur la leçon, ses figures et les textes de l'exercice. Demander un recalcul, le contrôle des sources et la faisabilité pour un débutant.
 - Traiter chaque constat, puis passer les deux fichiers à `ai-reviewed`.

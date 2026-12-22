@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { dictionaries, homePath, progressPath, type Lang } from "@/lib/i18n";
+import { dictionaries, homePath, progressPath, studioPath, type Lang } from "@/lib/i18n";
 
 type Props = { lang: Lang; alternates: Record<Lang, string>; children: ReactNode };
 
@@ -13,6 +13,7 @@ export function PageShell({ lang, alternates, children }: Props) {
         <Link href={homePath(lang)} className="font-display text-xl font-bold text-ink no-underline">CreativeVerse Academy</Link>
         <nav aria-label={t.mainNav} className="flex flex-wrap items-center gap-x-6 sm:ml-auto">
           <Link href={`${homePath(lang)}#path`} className="py-2 text-ink">{t.path}</Link>
+          <Link href={studioPath(lang)} className="py-2 text-ink">{t.studio}</Link>
           <Link href={progressPath(lang)} className="py-2 text-ink">{t.progress}</Link>
           <span className="flex gap-3">
             {(["fr", "en"] as const).map((l) => (

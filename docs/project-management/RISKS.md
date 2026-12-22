@@ -12,7 +12,7 @@ Niveaux estimés par jugement, sans données chiffrées.
 | K-06 | Mineurs et données personnelles | Moyenne | Élevé | Question Q4 avant la spécification |
 | K-07 | Fichiers malveillants ou illicites téléversés | Moyenne | Élevé | Contrôles techniques, signalement, pas de publication automatique |
 | K-08 | Assistant IA qui affirme des erreurs | Moyenne | Moyen | Réponses fondées sur le corpus validé, origine affichée, jamais de note |
-| K-09 | Laboratoires qui dérivent vers un logiciel complet | Moyenne | Moyen | Un exercice et un critère vérifiable par laboratoire |
+| K-09 | Laboratoires qui dérivent vers un logiciel complet | Moyenne | Moyen | Un exercice et un critère vérifiable par laboratoire. Pour l'atelier : n'ajouter un outil que si une leçon le demande (D-022) |
 | K-10 | Poste ancien : Ubuntu 20.04, mémoire limitée, pas de Docker | Élevée | Moyen | CI, base distante, mise à jour du système |
 | K-11 | Dépendance à Supabase | Faible | Moyen | PostgreSQL standard, accès isolé dans un module |
 | K-12 | Coûts de stockage des vidéos et portfolios | Moyenne | Moyen | Quotas par compte, vidéos par lien externe au départ |

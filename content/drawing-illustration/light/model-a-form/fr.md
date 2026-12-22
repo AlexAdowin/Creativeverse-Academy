@@ -78,7 +78,7 @@ Réglez trois plans à l'œil. La seconde boule montre vos gris fondus : un plan
    - sur un nouveau calque, tracez une ellipse pleine avec les mesures du tableau, puis tournez-la de 37 degrés dans le sens des aiguilles d'une montre autour de son centre ;
    - sélectionnez son contenu (dans Krita : clic droit sur le calque, « Select Opaque »), masquez ce calque, revenez sur celui de la boule et remplissez la sélection en gris 6 ;
    - désélectionnez. Avec le pot de peinture réglé sur ce seul calque, remplissez en gris 6 l'espace entre l'ellipse et le bord, du côté de la lampe. Si le gris déborde, annulez et allongez un peu l'ellipse.
-3. **Les autres plans.** Recommencez en gris 7, puis en gris 8. Masquez le calque des traits et plissez les yeux : la boule doit déjà paraître ronde.
+3. **Les autres plans.** Recommencez en gris 7, puis en gris 8. Pour le gris 8, l'espace près du bord est très mince, environ 16 px : agrandissez l'affichage avant de le remplir. Masquez le calque des traits et plissez les yeux : la boule doit déjà paraître ronde.
 4. **Fondre.** Dupliquez le calque de la boule et masquez la copie. Prélevez à la pipette le gris d'un plan. Avec un pinceau doux d'environ 60 px, à 30 % d'opacité environ, suivez le bord qui le sépare du plan voisin. Recommencez avec le gris de l'autre côté. Pour le terminateur, prenez environ 30 px : le passage doit rester étroit.
 5. **La lumière réfléchie.** Dans l'ombre propre, passez très légèrement le gris 4 le long du bord opposé à la lampe. L'ombre reste plus foncée près du terminateur. Arrêtez-vous avant V 32 : le bord doit rester plus foncé que le sol.
 

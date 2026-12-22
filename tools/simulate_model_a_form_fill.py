@@ -8,7 +8,7 @@ from math import acos, cos, degrees, hypot, radians, sin
 
 LEFT, TOP, SIZE = 380, 230, 640
 CX, CY, RADIUS = 700, 550, 300
-LAMP_SIDE = (475, 375)
+LAMP_SIDE = (467, 373)  # in the thin space left beside the gray 8 ellipse
 LIGHT = (-cos(radians(40)), -sin(radians(40)) * cos(radians(25)), sin(radians(40)) * sin(radians(25)))
 TERMINATOR = (CX, CY, 160, 600, 5)
 PLANES = [(620, 490, 155, 575, 6), (570, 450, 135, 510, 7), (510, 405, 95, 355, 8)]

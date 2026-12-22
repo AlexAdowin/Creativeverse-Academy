@@ -4,10 +4,13 @@ export const isLang = (value: string): value is Lang => (LANGS as readonly strin
 
 const LESSONS = { fr: "lecons", en: "lessons" };
 const PROGRESS = { fr: "progression", en: "progress" };
+const STUDIO = { fr: "atelier", en: "studio" };
 
 export const homePath = (lang: Lang) => `/${lang}/`;
 export const lessonPath = (lang: Lang, id: string) => `/${lang}/${LESSONS[lang]}/${id}/`;
 export const progressPath = (lang: Lang) => `/${lang}/${PROGRESS[lang]}/`;
+export const studioPath = (lang: Lang, id?: string) => `/${lang}/${STUDIO[lang]}/${id ? `${id}/` : ""}`;
+export const studioSegment = (lang: Lang) => STUDIO[lang];
 export const lessonsSegment = (lang: Lang) => LESSONS[lang];
 export const progressSegment = (lang: Lang) => PROGRESS[lang];
 
@@ -16,6 +19,7 @@ const fr = {
   intro: "Du premier trait au projet complet, à votre rythme. Vous apprenez, vous dessinez, vous vérifiez vous-même.",
   start: "Commencer une leçon",
   path: "Parcours",
+  studio: "Atelier",
   progress: "Ma progression",
   mainNav: "Navigation principale",
   skip: "Aller au contenu",
@@ -185,6 +189,7 @@ const en: Dictionary = {
   intro: "From your first line to a complete project, at your own pace. You learn, you draw, you check your own work.",
   start: "Start a lesson",
   path: "Path",
+  studio: "Studio",
   progress: "My progress",
   mainNav: "Main navigation",
   skip: "Skip to content",

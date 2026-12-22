@@ -78,7 +78,7 @@ Set three planes by eye. The second ball shows your grays blended: a plane out o
    - on a new layer, draw a filled ellipse using the measurements in the table, then rotate it 37 degrees clockwise around its center;
    - select its contents (in Krita: right-click the layer, "Select Opaque"), hide that layer, go back to the ball layer and fill the selection with gray 6;
    - deselect. With the fill tool set to this layer only, fill the space between the ellipse and the outline, on the lamp side, with gray 6. If the gray spills, undo and make the ellipse slightly longer.
-3. **The other planes.** Do the same with gray 7, then gray 8. Hide the lines layer and squint: the ball should already look round.
+3. **The other planes.** Do the same with gray 7, then gray 8. For gray 8, the space near the outline is very thin, about 16 px: zoom in before you fill it. Hide the lines layer and squint: the ball should already look round.
 4. **Blend.** Duplicate the ball layer and hide the copy. Pick up the gray of one plane with the color picker. With a soft brush about 60 px wide, at about 30% opacity, follow the edge between it and the next plane. Repeat with the gray from the other side. For the terminator, use about 30 px: the passage must stay narrow.
 5. **Reflected light.** In the form shadow, go very lightly with gray 4 along the outline opposite the lamp. The shadow stays darker near the terminator. Stop before V 32: the edge must stay darker than the floor.
 

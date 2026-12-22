@@ -169,3 +169,11 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Justification** : le porteur du projet a invité à ajouter des skills et des outils. `puppeteer-core` ne télécharge aucun navigateur, et le premier poste n'est plus pris en charge par Playwright.
 - **Conséquences** : Firefox doit être installé. Rien ne s'ajoute au site publié. Chrome, Safari et le tactile restent à couvrir (T-118).
 - **Statut** : appliqué, modifiable.
+
+## D-022 — Atelier de dessin dans l'application
+- **Problème** : les exercices de dessin demandaient un autre logiciel, et l'application ne pouvait rien mesurer.
+- **Options** : garder un logiciel externe ; intégrer un éditeur existant ; écrire un petit atelier.
+- **Décision** : petit atelier en Canvas 2D dans `web/lib/studio/`, sans nouvelle dépendance. Image de 1800 × 1200 px, huit calques au plus, gris seulement. Un point de départ et des mesures par exercice.
+- **Justification** : demande du porteur du projet. Les opérations sur les pixels sont des fonctions pures : les tests rejouent les étapes des leçons.
+- **Conséquences** : les dessins restent dans le navigateur (IndexedDB) et s'exportent en PNG. Une mesure réussie ne change pas le niveau de la compétence : les autres critères se jugent à l'œil. Krita reste conseillé pour les projets complets. Un outil ne s'ajoute que si une leçon le demande (K-09).
+- **Statut** : validé, première version.
