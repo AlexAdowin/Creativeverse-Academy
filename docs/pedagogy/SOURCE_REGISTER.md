@@ -50,7 +50,7 @@ Dates de publication : notées seulement lorsqu'elles ont été relevées.
 | B-03 | [*The Practice and Science of Drawing*](https://www.gutenberg.org/ebooks/14264) | Harold Speed (1873-1957) | Étudié en partie (ch. VIII, IX, XIII, XV, XVIII) |
 | B-04 | [*Composition*](https://www.gutenberg.org/ebooks/45410) | Arthur W. Dow (1857-1922) | Étudié en partie (ch. I, III) |
 | B-05 | [*The Elements of Drawing*](https://www.gutenberg.org/ebooks/30325) | John Ruskin | Étudié en partie (préface, lettre I, § 194) |
-| B-06 | [*The Theory and Practice of Perspective*](https://www.gutenberg.org/ebooks/20165) | G. A. Storey (1834-1919) | Étudié en partie (règles 1 à 10, ch. XXI) |
+| B-06 | [*The Theory and Practice of Perspective*](https://www.gutenberg.org/ebooks/20165) | G. A. Storey (1834-1919) | Étudié en partie (règles 1 à 10, ch. XXI, XXII, LXXXVIII, LXXXIX, XCI, XCVI à XCVIII) |
 | B-07 | [*Constructive Anatomy*](https://archive.org/details/constructive-anatomy-by-george-b.-bridgman), 1920 | George B. Bridgman | Étudié en partie (introduction, masses) |
 | B-08 | [*The Human Figure*](https://archive.org/details/human-figure-john-vanderpoel), 1907 | John H. Vanderpoel | Étudié en partie (introduction) |
 | B-09 | [*A Color Notation*](https://www.gutenberg.org/ebooks/26054) | A. H. Munsell (1858-1918) | Étudié en partie (§ 11, 12, 20, 21) |

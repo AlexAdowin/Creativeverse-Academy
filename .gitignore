@@ -28,3 +28,4 @@ CLAUDE.local.md
 
 # Textes sources téléchargés (tools/fetch_sources.py)
 .sources/
+__pycache__/

@@ -172,6 +172,7 @@ export function loadLibrary(contentDir = CONTENT_DIR): Library {
   }
   for (const name of modules) {
     if (!existsSync(path.join(base, name))) continue;
+    const inModule: Record<Lang, Lesson>[] = [];
     for (const id of directories(path.join(base, name)).sort()) {
       const dir = path.join(base, name, id);
       const load = (lang: Lang) => {
@@ -185,8 +186,10 @@ export function loadLibrary(contentDir = CONTENT_DIR): Library {
         if (!learningPath.competencies[c]) throw new Error(`${id}: ${c} is missing from path.yaml`);
       }
       if (lessons.some((l) => l.fr.id === id)) throw new Error(`${id}: duplicate lesson id`);
-      lessons.push(pair);
+      inModule.push(pair);
     }
+    // Competencies are numbered in learning order.
+    lessons.push(...inModule.sort((a, b) => a.fr.competency.localeCompare(b.fr.competency)));
   }
   return { path: learningPath, lessons: lessons.filter((l) => l.fr.status !== "draft") };
 }

@@ -36,6 +36,7 @@ modules:
 competencies:
   DRW-01: { fr: Contrôler le trait, en: Control your line }
   DRW-05: { fr: Construire une boîte en perspective, en: Build a box in perspective }
+  DRW-06: { fr: Construire cylindres et ellipses, en: Build cylinders and ellipses }
   DRW-10: { fr: Séparer lumière et ombre, en: Separate light and shadow }
   DRW-15: { fr: Décrire une couleur, en: Describe a color }
   DRW-17: { fr: Ombrer une couleur, en: Shade a color }

@@ -61,6 +61,13 @@ const fr = {
     under: "La boîte est au-dessus de l’horizon : on voit le dessous.",
     none: "L’horizon traverse la boîte : ni dessus, ni dessous.",
   },
+  cylinder: {
+    label: "Cylindre à manipuler",
+    help: "Déplacez un point bleu vers le haut ou le bas, à la souris, au doigt ou avec les flèches du clavier. Les courbes rouges sont cachées.",
+    horizon: "Hauteur de l’horizon", top: "Hauteur du dessus", base: "Hauteur de la base",
+    faces: { top: "On voit le dessus.", under: "On voit le dessous.", none: "On ne voit ni le dessus, ni le dessous." },
+    open: { top: "L’ellipse du haut est la plus ouverte.", base: "L’ellipse du bas est la plus ouverte.", same: "Les deux ellipses sont aussi ouvertes l’une que l’autre." },
+  },
   shading: {
     label: "Vérificateur de série d’ombrage",
     help: "Ces nombres sont un exemple raté : la rangée B de la leçon. Remplacez-les par les vôtres, ou touchez une case de couleur pour la choisir.",
@@ -138,6 +145,13 @@ const en: Dictionary = {
     top: "The box is below the horizon: you see its top.",
     under: "The box is above the horizon: you see its underside.",
     none: "The horizon crosses the box: neither top nor underside.",
+  },
+  cylinder: {
+    label: "Cylinder to manipulate",
+    help: "Move a blue point up or down with the mouse, your finger or the arrow keys. Red curves are hidden.",
+    horizon: "Height of the horizon", top: "Height of the top", base: "Height of the base",
+    faces: { top: "You see the top.", under: "You see the underside.", none: "You see neither the top nor the underside." },
+    open: { top: "The upper ellipse is more open.", base: "The lower ellipse is more open.", same: "Both ellipses are equally open." },
   },
   shading: {
     label: "Shading series checker",

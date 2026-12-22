@@ -27,6 +27,7 @@ En-tête (identifiant, langue, compétence, niveau, prérequis, statut, sources)
 - Chaque critère `- [ ]` est suivi de sa correction, sur une ligne `  > …`. Elle s'affiche quand l'apprenant répond « non ».
 - Un exercice interactif s'insère avec `<!-- interactive: two-point-box -->`, au même endroit dans les deux langues. Identifiants disponibles : `web/lib/interactives.ts`.
 - Une figure à plusieurs étapes peut avoir une version pour téléphone, nommée `<figure>.narrow.svg`.
+- Dans un module, les leçons s'affichent dans l'ordre des numéros de compétence.
 - Pas de HTML dans les leçons.
 
 La construction échoue si une traduction, une figure, un texte de remplacement ou une correction manque, ou si les deux langues n'ont pas la même structure.

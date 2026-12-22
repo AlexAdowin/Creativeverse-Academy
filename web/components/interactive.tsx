@@ -6,6 +6,7 @@ import type { InteractiveId } from "@/lib/interactives";
 // Each exercise is a separate file, loaded only by the pages that use it.
 const components = {
   "two-point-box": dynamic(() => import("./two-point-box")),
+  cylinder: dynamic(() => import("./cylinder")),
   "shading-series": dynamic(() => import("./shading-series")),
 } satisfies Record<InteractiveId, unknown>;
 

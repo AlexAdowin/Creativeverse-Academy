@@ -64,4 +64,4 @@ L'ordre est un choix de l'académie, éclairé par les programmes comparés. Ceu
 
 ## Production des leçons
 
-La première leçon rédigée est « [Construire une boîte en perspective à deux points de fuite](../../content/drawing-illustration/construction/two-point-box/fr.md) » (DRW-05). Elle sert de modèle. La deuxième est « [Ombrer une couleur](../../content/drawing-illustration/color/shade-a-color/fr.md) » (DRW-17).
+La première leçon rédigée est « [Construire une boîte en perspective à deux points de fuite](../../content/drawing-illustration/construction/two-point-box/fr.md) » (DRW-05). Elle sert de modèle. La deuxième est « [Ombrer une couleur](../../content/drawing-illustration/color/shade-a-color/fr.md) » (DRW-17), la troisième « [Construire un cylindre avec des ellipses justes](../../content/drawing-illustration/construction/cylinder-ellipses/fr.md) » (DRW-06).

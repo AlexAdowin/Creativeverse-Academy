@@ -13,7 +13,7 @@ Domaine couvert : dessin et illustration (`DRW`). Version 0.1, proposition issue
 | DRW-03 | Voir les formes du fond | Dessiner un objet par les vides qui l'entourent | D | DRW-02 | self | B-03 |
 | DRW-04 | Encadrer une forme complexe | Bloquer une silhouette avec des droites, puis l'affiner | D | DRW-02 | self | B-03 |
 | DRW-05 | Construire une boîte en perspective | Boîte à deux points de fuite, arêtes convergentes | D | DRW-01 | auto | B-06 |
-| DRW-06 | Construire cylindres et ellipses | Ellipses inscrites dans un carré en perspective | D | DRW-05 | auto, self | B-06 *, S-04 |
+| DRW-06 | Construire cylindres et ellipses | Ellipses inscrites dans un carré en perspective | D | DRW-05 | auto, self | B-06, S-04 |
 | DRW-07 | Assembler des volumes | Décomposer un objet courant en volumes simples | D | DRW-05, DRW-06 | self | B-07 |
 | DRW-08 | Placer des objets dans un espace | Plusieurs objets sur un même horizon, à la bonne échelle | I | DRW-05 | auto, self | B-06 * |
 | DRW-09 | Régler des valeurs | Échelle de valeurs à écarts réguliers | D | DRW-01 | auto | B-05, B-09 |
