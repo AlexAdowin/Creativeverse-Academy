@@ -6,7 +6,7 @@ competency: DRW-05
 level: beginner
 prerequisites: [DRW-01]
 status: ai-reviewed
-sources: [B-06]
+sources: [B-06, S-04]
 ---
 
 # Construire une boîte en perspective à deux points de fuite
@@ -24,7 +24,7 @@ Une boîte bien construite sert de base à presque tout : un meuble, une maison,
 
 ## Matériel
 
-Une feuille A4 en largeur, un crayon, une règle. En numérique, un calque pour les lignes de construction et un autre pour la boîte.
+Un logiciel de dessin avec des calques, un outil ligne droite et des règles en pixels. Krita est gratuit et convient. Créez une image de **2800 × 2100 px**, à la souris ou à la tablette. Prenez un calque pour les lignes de construction et un autre pour la boîte.
 
 ## Le geste clé
 
@@ -45,10 +45,10 @@ Si vous levez ou baissez fortement la tête, les verticales convergent aussi. C'
 
 ![Quatre étapes : l'arête proche AB sous l'horizon, les lignes vers V1 et V2, les deux faces visibles, puis le dessus et les arêtes cachées.](fig-1-steps.svg)
 
-1. Tracez l'horizon H. Placez V1 et V2 près des bords de la feuille. Entre les deux et sous l'horizon, dessinez une verticale **AB** : c'est l'arête la plus proche de vous.
+1. Tracez l'horizon H. Placez V1 et V2 sur les bords gauche et droit de l'image. Entre les deux et sous l'horizon, dessinez une verticale **AB** : c'est l'arête la plus proche de vous.
 2. Reliez légèrement A et B à V1, puis à V2.
 3. Coupez ces lignes par deux verticales, **CD** à gauche et **EF** à droite. Vous choisissez ainsi la largeur des deux faces.
-4. Reliez C à V2 et E à V1 : ces lignes se croisent en **G**, le coin arrière du dessus. Reliez de même D à V2 et F à V1 pour trouver **J**, le coin arrière du dessous. Repassez les arêtes visibles et laissez en pointillé celles qui sont cachées.
+4. Reliez C à V2 et E à V1 : ces lignes se croisent en **G**, le coin arrière du dessus. Reliez de même D à V2 et F à V1 pour trouver **J**, le coin arrière du dessous. Sur le calque de la boîte, repassez les arêtes visibles et laissez en pointillé celles qui sont cachées.
 
 **Le contrôle caché dans la construction :** G et J doivent se trouver sur une même verticale. Vous ne l'avez pas décidé, cela découle du reste. S'ils sont décalés, une ligne est fausse.
 
@@ -68,27 +68,29 @@ La construction est la même partout ; seules changent les arêtes à repasser. 
 
 ## Conseils
 
-- **Éloignez V1 et V2.** S'ils sont trop proches, la boîte paraît étirée, comme vue de trop près. Collez une feuille de chaque côté si besoin.
-- **Tracez léger, repassez ensuite.** Vous pourrez corriger sans effacer toute la boîte.
-- **Posez le crayon sur le point de départ et regardez le point de fuite, pas la pointe.** Votre main suit plus facilement une cible. *(Choix de l'académie : essayez et gardez ce qui marche pour vous.)*
+- **Éloignez V1 et V2.** S'ils sont trop proches, la boîte paraît étirée, comme vue de trop près. Agrandissez l'image sur les côtés si besoin, et recadrez à la fin.
+- **Baissez l'opacité du calque de construction.** Vous repassez la boîte par-dessus, sans rien effacer.
+- **À main levée, partez du coin et regardez le point de fuite, pas le curseur.** Votre main suit plus facilement une cible. *(Choix de l'académie : essayez et gardez ce qui marche pour vous.)*
 - **Dessinez toujours les arêtes cachées pendant l'apprentissage.** Elles donnent le contrôle G–J.
+- **Gardez les assistants de perspective pour la suite.** Krita en propose pour un ou deux points de fuite. Construisez d'abord quelques boîtes sans eux, pour comprendre ce qu'ils font. *(Choix de l'académie.)*
+- **Retournez l'affichage en miroir pour contrôler.** Une erreur que votre œil ne voyait plus ressort souvent. Dans Krita, c'est la touche M. *(Choix de l'académie.)*
 
 ## Erreurs fréquentes
 
 | Ce que vous voyez | Cause probable | Correction |
 |---|---|---|
-| La boîte s'élargit vers l'arrière | Une arête ne vise pas son point de fuite | Prolongez chaque arête à la règle |
-| La boîte penche | Une verticale est inclinée | Comparez-la au bord de la feuille |
+| La boîte s'élargit vers l'arrière | Une arête ne vise pas son point de fuite | Prolongez chaque arête avec l'outil ligne |
+| La boîte penche | Une verticale est inclinée | Comparez-la à un repère vertical, glissé depuis la règle |
 | G et J ne sont pas alignés | Une ligne vise le mauvais point | Contrôlez les huit lignes : A et B vers V1 et V2, C et D vers V2, E et F vers V1 |
 | La boîte semble déformée | V1 et V2 sont trop proches | Écartez-les ou dessinez plus petit |
 
 ## Exercices
 
-**1. De base.** Sur une feuille, un horizon, deux points de fuite et trois boîtes : une au-dessus, une traversée, une au-dessous. Avec la règle.
+**1. De base.** Dans une image, un horizon, deux points de fuite et trois boîtes : une au-dessus, une traversée, une au-dessous. Avec l'outil ligne.
 
-**2. Si vous bloquez.** Reproduisez seulement la figure 1, une étape par feuille. Ne passez à la suivante que si l'étape est juste.
+**2. Si vous bloquez.** Reproduisez seulement la figure 1, une étape par calque. Ne passez à la suivante que si l'étape est juste.
 
-**3. À main levée.** Refaites l'exercice 1 sans règle, puis contrôlez avec elle.
+**3. À main levée.** Refaites l'exercice 1 sans l'outil ligne, puis contrôlez avec lui.
 
 **4. Pour aller plus loin.** Transformez une boîte en objet : tiroirs, porte, étagères. Chaque nouvelle arête horizontale parallèle à la boîte vise V1 ou V2. Les pentes d'un toit suivent une autre règle, vue plus tard.
 
@@ -96,13 +98,13 @@ La construction est la même partout ; seules changent les arêtes à repasser. 
 
 ## Vérifier seul
 
-Prolongez vos arêtes à la règle, puis répondez par oui ou par non. Notez l'endroit précis de chaque « non ».
+Sur un nouveau calque, prolongez vos arêtes avec l'outil ligne, puis répondez par oui ou par non. Notez l'endroit précis de chaque « non ».
 
 - [ ] V1 et V2 sont sur l'horizon.
   > Replacez les deux points sur la même ligne horizontale.
-- [ ] Toutes les verticales sont parallèles au bord de la feuille.
-  > Comparez chaque verticale au bord de la feuille et redressez celle qui penche.
-- [ ] Chaque arête horizontale prolongée passe à moins de 3 mm de son point de fuite avec la règle, 10 mm à main levée.
+- [ ] Toutes les verticales sont parallèles au bord de l'image.
+  > Comparez chaque verticale à un repère vertical et redressez celle qui penche.
+- [ ] Chaque arête horizontale prolongée passe à moins de 30 px de son point de fuite avec l'outil ligne, 100 px à main levée.
   > Refaites seulement l'arête qui s'écarte, en visant son point de fuite.
 - [ ] G et J sont sur une même verticale.
   > Contrôlez les huit lignes : A et B vers V1 et V2, C et D vers V2, E et F vers V1.
@@ -111,7 +113,7 @@ Prolongez vos arêtes à la règle, puis répondez par oui ou par non. Notez l'e
 
 Un « non » ? Corrigez cette seule ligne et refaites une boîte. Il n'y a pas de note.
 
-*Les seuils de 3 et 10 mm sont des choix de l'académie, à ajuster après les premiers essais.*
+*Les seuils de 30 et 100 px sont des choix de l'académie, à ajuster après les premiers essais.*
 
 ## Seconde évaluation
 
@@ -120,6 +122,7 @@ Dans quelques jours, dessinez trois nouvelles boîtes sans relire la leçon. Con
 ## Références
 
 - G. A. Storey, *The Theory and Practice of Perspective* (B-06) : règle 2 pour les verticales, règle 7 pour les points de fuite des horizontales, règle 8 pour les lignes en pente, règle 9 pour la distance, règle 10 pour les parallèles, chapitre XXI (texte autour de la figure 69) pour le cube et l'horizon. [Texte intégral](https://www.gutenberg.org/ebooks/20165), en anglais.
+- Manuel de Krita (S-04), en anglais : [assistants de peinture](https://docs.krita.org/en/user_manual/painting_with_assistants.html) et [vue en miroir](https://docs.krita.org/en/reference_manual/main_menu/view_menu.html).
 - L'alignement de G et J a été vérifié par calcul lors de la création des figures.
 
 ---

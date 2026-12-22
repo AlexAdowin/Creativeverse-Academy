@@ -2,7 +2,7 @@
 
 Usage: python3 tools/build_assemble_volumes_figures.py
 
-Lengths are millimetres on the learner's page. The eye faces the axis of the
+One unit is 10 pixels of the learner's 2800 x 2100 image. The eye faces the axis of the
 object, FOCAL away from it, so a length on that axis, or on a horizontal through
 it and parallel to the page, keeps its size: this is the rule the lesson teaches.
 x goes right, y goes down from the horizon, z goes away from the eye.
@@ -15,14 +15,14 @@ from build_two_point_box_figures import ACCENT, GUIDE, INK, cross, svg, text
 OUT = Path(__file__).resolve().parent.parent / (
     "content/drawing-illustration/construction/assemble-volumes")
 BLUE, PALE, MID, WARM = "#0b5c86", "#e0f3f9", "#a4dded", "#fbe3dc"
-FOCAL = 140                                      # half of V1-V2 on an A4 page
+FOCAL = 140                                      # half of V1-V2: 1400 px
 # Lamp of the demonstration: levels on the axis below the horizon, then half widths.
 O1, O2, O3, O4 = 35, 62, 100, 108
 TOP, BOTTOM, STEM, CORNER = 16, 28, 4, 28
 
 
 class Frame:
-    """Converts lesson millimetres to one panel of a figure."""
+    """Converts lesson units to one panel of a figure."""
 
     def __init__(self, dx, dy, x, horizon, scale, width):
         self.x, self.y, self.k = dx + x, dy + horizon, scale
@@ -137,7 +137,7 @@ def steps(cols=2):
                 f.line((-r, y), (r, y), INK, 3)
                 f.dot((0, y), BLUE)
                 f.label((r, y), f"O{i + 1}", 22, 7, BLUE)
-                f.label((-r, y), f"{y} mm", -12, 7, GUIDE, 18, "end")
+                f.label((-r, y), f"{y * 10} px", -12, 7, GUIDE, 18, "end")
         if n == 1:
             for p, q in ((near, left), (near, right), (left, far), (right, far), (near, near2),
                          (left, left2), (right, right2), (near2, left2), (near2, right2)):
@@ -254,4 +254,4 @@ if __name__ == "__main__":
     for name, draw in (("fig-1-steps", steps), ("fig-2-handle", handles), ("fig-3-objects", objects)):
         (OUT / f"{name}.svg").write_text(draw())
         (OUT / f"{name}.narrow.svg").write_text(draw(cols=1))
-    print("figures written; lowest corner B at %.0f mm" % square(CORNER, O4)[0][1])
+    print("figures written; lowest corner B at %.0f0 px" % square(CORNER, O4)[0][1])

@@ -8,6 +8,10 @@ Termes à employer dans les leçons. Les définitions sont des formulations de l
 | point de fuite | vanishing point | Point où convergent, sur le dessin, des droites parallèles dans l'espace |
 | ellipse | ellipse | Courbe sous laquelle on voit un cercle en perspective |
 | ouverture (d'une ellipse) | openness (of an ellipse) | Hauteur de l'ellipse comparée à sa largeur |
+| échelle | scale | Rapport entre une taille réelle et sa taille dans l'image |
+| emplacement au sol | footprint | Surface qu'un objet occupe sur le sol |
+| carrelage | tiled floor | Grille de carrés au sol, qui sert à placer les objets |
+| calque | layer | Couche transparente d'une image numérique |
 | volume | form | Forme à trois dimensions : boîte, cylindre, cône |
 | cône coupé | cut cone | Cône dont on a retiré la pointe |
 | axe | axis | Ligne centrale d'un volume ou d'un empilement |

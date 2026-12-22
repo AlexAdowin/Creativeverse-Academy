@@ -153,3 +153,11 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Justification** : npm est livré avec Node, donc rien de plus à installer sur un nouvel appareil. Les outils de contrôle de Next.js n'acceptent pas encore TypeScript 7 ni ESLint 10.
 - **Conséquences** : ESLint 9 n'est plus maintenu en amont ; passer à la version 10 dès que les extensions le permettent.
 - **Statut** : appliqué, modifiable.
+
+## D-020 — Parcours entièrement numérique
+- **Problème** : les premières leçons demandaient une feuille, une règle et un crayon.
+- **Options** : papier et numérique au choix ; numérique seulement.
+- **Décision** : toutes les leçons se pratiquent sur un logiciel. Les mesures sont en pixels, dans une image de 2800 × 2100 px pour la perspective. Aucun logiciel n'est imposé ; Krita, gratuit et documenté (S-04), sert d'exemple.
+- **Justification** : demande du porteur du projet.
+- **Conséquences** : les quatre leçons publiées sont converties et la variante en peinture est retirée. Les ouvrages anciens restent valables pour la géométrie et l'observation, pas pour les outils. Cette décision remplace la partie « papier » de l'hypothèse H5 du PRD.
+- **Statut** : validé.

@@ -23,6 +23,9 @@ PAGES = {
     "S-04-krita-colors": KRITA + "general_concepts/colors.html",
     "S-04-krita-perspective": KRITA + "general_concepts/projection/perspective.html",
     "S-04-krita-assistants": KRITA + "user_manual/painting_with_assistants.html",
+    "S-04-krita-view-menu": KRITA + "reference_manual/main_menu/view_menu.html",
+    "S-04-krita-snapping": KRITA + "user_manual/snapping.html",
+    "S-04-krita-line-tool": KRITA + "reference_manual/tools/line.html",
     "S-15-vccs-art121": "https://courses.vccs.edu/courses/ART121-FoundationsofDrawing/detail",
     "S-17-andrade": "https://www.frontiersin.org/articles/10.3389/feduc.2019.00087/full",
 }

@@ -54,7 +54,7 @@ Exigences transversales dès le pilote : WCAG 2.2 niveau AA, usage mobile pour l
 
 - H2 : le public est majeur. Accueillir des mineurs ajoute des obligations.
 - H3 : une petite équipe, peut-être une seule personne, porte le projet.
-- H5 : les apprenants pratiquent dans leurs propres outils (papier, Krita, Blender) et téléversent leurs travaux.
+- H5 : les apprenants pratiquent dans leurs propres outils (Krita, Blender ou équivalents ; pas de papier, D-020) et téléversent leurs travaux.
 
 ## 5. Questions ouvertes
 

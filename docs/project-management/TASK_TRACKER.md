@@ -30,10 +30,12 @@ Statuts : à faire, en cours, bloqué, terminé.
 | T-109 | Leçon « Ombrer une couleur » (DRW-17), en deux langues | Terminé, relu par un agent distinct ; retouches finales non recontrôlées |
 | T-110 | Étudier les passages marqués « * » dans le référentiel | À faire avant les leçons concernées |
 | T-111 | Trouver des sources pour le module 8, personnages et décors | À faire |
-| T-112 | Essai de la leçon modèle par le porteur du projet | À faire |
-| T-113 | Module 2 complet (DRW-05 à DRW-08) | En cours : DRW-05, DRW-06 et DRW-07 terminées, DRW-08 à faire. Commencé avant T-112 à la demande du porteur du projet |
+| T-112 | Essai des leçons, dans un logiciel de dessin, par le porteur du projet | À faire |
+| T-113 | Module 2 complet (DRW-05 à DRW-08) | Terminé. Commencé avant T-112 à la demande du porteur du projet |
 | T-114 | Spécification et maquette du lecteur de leçons, sans compte ni base | Terminé ; design reporté (D-018) |
 | T-115 | Lecteur de leçons, étapes 1 à 4 de la spécification | Terminé, sauf les tests listés en T-118 |
 | T-116 | Vérificateur de couleurs (teinte, saturation, valeur) dans « Ombrer une couleur » | Terminé |
 | T-117 | Reprendre le design et les maquettes | Reporté par le porteur du projet |
 | T-118 | CI : tests, construction et parcours Playwright (Chrome, Firefox, WebKit, tactile) ; essai au lecteur d'écran | À faire |
+| T-119 | Première leçon du module suivant | À faire |
+| T-120 | Convertir les leçons au numérique (D-020) | Terminé |

@@ -43,7 +43,7 @@ L'ordre est un choix de l'académie, éclairé par les programmes comparés. Ceu
 2. Vérifier ses valeurs sous la couleur (DRW-16).
 3. Ombrer une couleur sans la salir ni la griser (DRW-17).
 4. Pourquoi une même couleur change selon ses voisines (DRW-18).
-5. Mélanger : peinture et écran ne fonctionnent pas pareil (DRW-21).
+5. Mélanger des couleurs à l'écran : modes de fusion et opacité (DRW-21).
 6. Éclairer une scène avec une lumière chaude, froide ou colorée (DRW-19).
 7. Composer une palette limitée (DRW-20).
 8. Colorimétrie pratique : modèles RVB, TSV et Lab, espaces, profils, écran et impression (DRW-21).
@@ -52,7 +52,7 @@ L'ordre est un choix de l'académie, éclairé par les programmes comparés. Ceu
 
 | Conseil | Raison | Source |
 |---|---|---|
-| Mesurer bras tendu, un œil fermé | La mesure ne vaut que si la distance ne change pas | B-03, ch. VIII |
+| Mesurer bras tendu, un œil fermé (modèle réel ; sur une photo, utiliser les règles du logiciel) | La mesure ne vaut que si la distance ne change pas | B-03, ch. VIII |
 | Regarder la forme du vide | On dessine ce que l'on voit, pas ce que l'on sait de l'objet | B-03, ch. VIII |
 | Avancer les deux côtés d'une forme ensemble | On les compare sans cesse | B-03, ch. VIII |
 | Bloquer avec des droites, puis s'en libérer | Une droite s'observe mieux qu'une courbe | B-03, ch. VIII |
@@ -64,4 +64,4 @@ L'ordre est un choix de l'académie, éclairé par les programmes comparés. Ceu
 
 ## Production des leçons
 
-La première leçon rédigée est « [Construire une boîte en perspective à deux points de fuite](../../content/drawing-illustration/construction/two-point-box/fr.md) » (DRW-05). Elle sert de modèle. La deuxième est « [Ombrer une couleur](../../content/drawing-illustration/color/shade-a-color/fr.md) » (DRW-17), la troisième « [Construire un cylindre avec des ellipses justes](../../content/drawing-illustration/construction/cylinder-ellipses/fr.md) » (DRW-06), la quatrième « [Assembler des volumes pour dessiner un objet](../../content/drawing-illustration/construction/assemble-volumes/fr.md) » (DRW-07).
+La première leçon rédigée est « [Construire une boîte en perspective à deux points de fuite](../../content/drawing-illustration/construction/two-point-box/fr.md) » (DRW-05). Elle sert de modèle. La deuxième est « [Ombrer une couleur](../../content/drawing-illustration/color/shade-a-color/fr.md) » (DRW-17), la troisième « [Construire un cylindre avec des ellipses justes](../../content/drawing-illustration/construction/cylinder-ellipses/fr.md) » (DRW-06), la quatrième « [Assembler des volumes pour dessiner un objet](../../content/drawing-illustration/construction/assemble-volumes/fr.md) » (DRW-07), la cinquième « [Placer des objets dans une pièce](../../content/drawing-illustration/construction/objects-in-space/fr.md) » (DRW-08).

@@ -24,7 +24,7 @@ By the end, you will be able to:
 
 ## What you need
 
-A drawing program whose color picker shows **HSV** (also called HSB). Not HSL: saturation does not mean the same thing there. A version for paint is included below.
+A drawing program whose color picker shows **HSV** (also called HSB). Not HSL: saturation does not mean the same thing there.
 
 ## The key move
 
@@ -61,8 +61,7 @@ Watch out for two similar words. **Saturation** stays fixed, but **chroma**, the
 
 ## Tips
 
-- **Black is not forbidden in digital work.** A black layer with some transparency, in RGB mode, keeps H and S and lowers only V. It is an exact shortcut.
-- **In paint, black alone dulls the color.** It weakens the color faster than it darkens it. Add back a little of the pure color to make up for it, and correct the hue if it has drifted.
+- **Black is not forbidden.** A black layer with some transparency, in RGB mode, keeps H and S and lowers only V. It is an exact shortcut.
 - **Darken every object by the same ratio.** If the shadow halves V on the ball, it also halves it on the table, under the same light.
 - **Judge a shadow next to the light, never on its own.** A color looks different depending on its neighbors.
 
@@ -95,9 +94,7 @@ Start with the simple series, then add these effects once you can say where the 
 
 **4. Go further.** Paint two objects of different colors crossed by the same cast shadow. Apply the same V ratio to both.
 
-**5. Paint version.** Prepare five mixtures, light to dark. Compare black alone with black corrected by a little pure color.
-
-**6. For your project.** Take the main color of your idea and make its shading series. Keep it: it will feed into your palette.
+**5. For your project.** Take the main color of your idea and make its shading series. Keep it: it will feed into your palette.
 
 ## Check it yourself
 
@@ -118,7 +115,7 @@ Note H, S and V for your five tones, then answer yes or no.
 
 Got a "no"? Fix that one number and compare before and after. There is no grade.
 
-*These limits are the academy's own choice and will be adjusted after the first trials. In near-black tones and pale colors, the numbers are less reliable because of rounding. H runs in a circle: 359 and 1 are only 2 degrees apart. In paint, judge by eye with the last two points.*
+*These limits are the academy's own choice and will be adjusted after the first trials. In near-black tones and pale colors, the numbers are less reliable because of rounding. H runs in a circle: 359 and 1 are only 2 degrees apart.*
 
 ## Second check
 
@@ -126,7 +123,7 @@ In a few days, repeat exercise 3 with a new color without rereading the lesson. 
 
 ## References
 
-- David Briggs, *The Dimensions of Colour* (S-16): [10.1, shading series](http://www.huevaluechroma.com/101.php), including shiny highlights, the black layer and black in paint; [10.2, constant ratios](http://www.huevaluechroma.com/102.php); [9.3, HSB space](http://www.huevaluechroma.com/093.php); [10.4, colored light](http://www.huevaluechroma.com/104.php); [10.5, multiple lights](http://www.huevaluechroma.com/105.php); [3.5, simultaneous contrast](http://www.huevaluechroma.com/035.php).
+- David Briggs, *The Dimensions of Colour* (S-16): [10.1, shading series](http://www.huevaluechroma.com/101.php), including shiny highlights and the black layer; [10.2, constant ratios](http://www.huevaluechroma.com/102.php); [9.3, HSB space](http://www.huevaluechroma.com/093.php); [10.4, colored light](http://www.huevaluechroma.com/104.php); [10.5, multiple lights](http://www.huevaluechroma.com/105.php); [3.5, simultaneous contrast](http://www.huevaluechroma.com/035.php).
 - The colors in the figures are computed, and the ratios in row A were checked.
 
 ---

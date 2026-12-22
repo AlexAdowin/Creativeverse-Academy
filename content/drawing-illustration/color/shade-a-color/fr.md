@@ -24,7 +24,7 @@ Vos ombres sont grises et ternes, ou au contraire criardes ? Cette leçon vous a
 
 ## Matériel
 
-Un logiciel de dessin dont le sélecteur affiche **TSV** (HSV, aussi appelé HSB). Pas TSL (HSL) : la saturation n'y a pas le même sens. Une variante en peinture est proposée plus bas.
+Un logiciel de dessin dont le sélecteur affiche **TSV** (HSV, aussi appelé HSB). Pas TSL (HSL) : la saturation n'y a pas le même sens.
 
 ## Le geste clé
 
@@ -61,8 +61,7 @@ Attention à deux mots proches. La **saturation** reste fixe, mais la **chroma**
 
 ## Conseils
 
-- **Le noir n'est pas interdit en numérique.** Un calque noir plus ou moins transparent, en mode RVB, garde T et S et ne baisse que V. C'est un raccourci exact.
-- **En peinture, le noir seul ternit.** Il affaiblit la couleur plus vite qu'il ne l'assombrit. Rajoutez un peu de la couleur pure pour compenser, et corrigez la teinte si elle a dérivé.
+- **Le noir n'est pas interdit.** Un calque noir plus ou moins transparent, en mode RVB, garde T et S et ne baisse que V. C'est un raccourci exact.
 - **Assombrissez tous les objets dans le même rapport.** Si l'ombre divise V par deux sur la balle, elle le divise aussi par deux sur la table, sous la même lumière.
 - **Jugez l'ombre à côté de la lumière, jamais seule.** Une couleur change d'aspect selon ses voisines.
 
@@ -95,9 +94,7 @@ Commencez par la série simple, puis ajoutez ces effets quand vous pouvez dire d
 
 **4. Pour aller plus loin.** Peignez deux objets de couleurs différentes traversés par la même ombre portée. Appliquez le même rapport de V aux deux.
 
-**5. Variante en peinture.** Préparez cinq mélanges, du clair au foncé. Comparez l'effet du noir seul et du noir corrigé avec un peu de couleur pure.
-
-**6. Pour votre projet.** Prenez la couleur principale de votre idée et créez sa série d'ombrage. Gardez-la : elle servira à votre palette.
+**5. Pour votre projet.** Prenez la couleur principale de votre idée et créez sa série d'ombrage. Gardez-la : elle servira à votre palette.
 
 ## Vérifier seul
 
@@ -118,7 +115,7 @@ Relevez T, S et V de vos cinq tons, puis répondez par oui ou par non.
 
 Un « non » ? Corrigez ce seul nombre et comparez avant et après. Il n'y a pas de note.
 
-*Ces seuils sont des choix de l'académie, à ajuster après les premiers essais. Dans les tons presque noirs, et pour les couleurs pâles, les nombres sont moins fiables à cause des arrondis. T tourne en cercle : 359 et 1 n'ont que 2 degrés d'écart. En peinture, jugez à l'œil avec les deux derniers critères.*
+*Ces seuils sont des choix de l'académie, à ajuster après les premiers essais. Dans les tons presque noirs, et pour les couleurs pâles, les nombres sont moins fiables à cause des arrondis. T tourne en cercle : 359 et 1 n'ont que 2 degrés d'écart.*
 
 ## Seconde évaluation
 
@@ -126,7 +123,7 @@ Dans quelques jours, refaites l'exercice 3 avec une nouvelle couleur, sans relir
 
 ## Références
 
-- David Briggs, *The Dimensions of Colour* (S-16), en anglais : [10.1, séries d'ombrage](http://www.huevaluechroma.com/101.php), y compris le reflet brillant, le calque noir et le noir en peinture ; [10.2, rapports constants](http://www.huevaluechroma.com/102.php) ; [9.3, espace HSB](http://www.huevaluechroma.com/093.php) ; [10.4, lumière colorée](http://www.huevaluechroma.com/104.php) ; [10.5, plusieurs lumières](http://www.huevaluechroma.com/105.php) ; [3.5, contraste simultané](http://www.huevaluechroma.com/035.php).
+- David Briggs, *The Dimensions of Colour* (S-16), en anglais : [10.1, séries d'ombrage](http://www.huevaluechroma.com/101.php), y compris le reflet brillant et le calque noir ; [10.2, rapports constants](http://www.huevaluechroma.com/102.php) ; [9.3, espace HSB](http://www.huevaluechroma.com/093.php) ; [10.4, lumière colorée](http://www.huevaluechroma.com/104.php) ; [10.5, plusieurs lumières](http://www.huevaluechroma.com/105.php) ; [3.5, contraste simultané](http://www.huevaluechroma.com/035.php).
 - Les couleurs des figures sont calculées ; les rapports de la rangée A ont été vérifiés.
 
 ---

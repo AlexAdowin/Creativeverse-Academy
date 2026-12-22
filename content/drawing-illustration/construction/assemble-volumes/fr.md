@@ -6,7 +6,7 @@ competency: DRW-07
 level: beginner
 prerequisites: [DRW-05, DRW-06]
 status: ai-reviewed
-sources: [B-07, B-10, B-11]
+sources: [B-07, B-10, B-11, S-04]
 ---
 
 # Assembler des volumes pour dessiner un objet
@@ -18,13 +18,13 @@ Une lampe, une casserole, une table : presque tous les objets de la maison sont 
 À la fin, vous saurez :
 
 - décomposer un objet courant en deux à cinq volumes simples ;
-- reporter ses proportions sur votre feuille avec une seule échelle ;
+- reporter ses proportions dans votre image avec une seule échelle ;
 - empiler des volumes sur un même axe ;
 - attacher une anse ou un manche au bon endroit.
 
 ## Matériel
 
-Une feuille A4 en largeur, un crayon, une règle et un petit objet simple. En numérique, un calque par volume.
+Un logiciel de dessin avec des calques, un outil ligne droite et des règles en pixels. Krita est gratuit et convient. Créez une image de **2800 × 2100 px**, à la souris ou à la tablette. Prenez un calque par volume. Il vous faut aussi un petit objet simple et de quoi le mesurer.
 
 ## Le geste clé
 
@@ -55,7 +55,7 @@ Placez l'objet sous **M**, le milieu de V1 et V2. Son axe est alors une vertical
 - les hauteurs, mesurées **sur l'axe** ;
 - les largeurs, mesurées **sur l'horizontale qui passe par O**.
 
-Vous pouvez donc mesurer un vrai objet à la règle et reporter ses mesures. Choisissez une échelle : par exemple, 1 cm sur l'objet devient 3 mm sur la feuille. Partout ailleurs, la perspective change les longueurs : ne mesurez pas.
+Vous pouvez donc mesurer un vrai objet à la règle et reporter ses mesures. Choisissez une échelle : par exemple, 1 cm sur l'objet devient 30 px dans l'image. Partout ailleurs, la perspective change les longueurs : ne mesurez pas.
 
 Pour un cylindre, le rayon va de O à **K** et à **L**. Pour construire son carré, divisez le rayon par 0,7 : vous obtenez la distance de O à C et à E. Pour un socle carré, la distance de O à **C** ou à **E** vaut sept dixièmes du côté. Cette règle ne vaut pas pour une base rectangulaire : ses coins ne sont pas sur l'horizontale de O.
 
@@ -63,18 +63,18 @@ Pour un cylindre, le rayon va de O à **K** et à **L**. Pour construire son car
 
 ![Quatre étapes : l'axe et ses quatre niveaux, le socle carré, le pied et l'abat-jour en transparence, puis la lampe terminée.](fig-1-steps.svg)
 
-Dessinez cette lampe avec V1 et V2 à 28 cm l'un de l'autre et l'horizon à 3 cm du haut de la feuille. Sur la figure, V1 et V2 sont hors du cadre.
+Dessinez cette lampe avec V1 et V2 sur les bords gauche et droit de l'image, et l'horizon à 300 px du haut. Sur la figure, V1 et V2 sont hors du cadre.
 
 | Niveau | Sous l'horizon | De chaque côté de l'axe |
 |---|---|---|
-| **O1**, haut de l'abat-jour | 35 mm | 16 mm |
-| **O2**, bas de l'abat-jour | 62 mm | 28 mm |
-| **O3**, dessus du socle | 100 mm | 28 mm |
-| **O4**, dessous du socle | 108 mm | 28 mm |
+| **O1**, haut de l'abat-jour | 350 px | 160 px |
+| **O2**, bas de l'abat-jour | 620 px | 280 px |
+| **O3**, dessus du socle | 1000 px | 280 px |
+| **O4**, dessous du socle | 1080 px | 280 px |
 
 1. **L'axe.** Tracez une verticale sous M. Marquez les quatre niveaux, puis leurs largeurs.
-2. **Le socle.** Au niveau O3, les extrémités sont les coins C et E. Posez la règle sur V1 et C, et prolongez au-delà de C. Faites de même avec V2 et E : les lignes se croisent en A, sur l'axe. Tracez ensuite C vers V2 et E vers V1 pour trouver G. Recommencez au niveau O4 : vous obtenez D et F sur les côtés, B à l'avant et J à l'arrière. Reliez A à B, C à D et E à F par des verticales.
-3. **Le pied et l'abat-jour.** Pour l'abat-jour, les largeurs du tableau donnent K et L. Il vous faut aussi le carré : placez C et E à 23 mm de l'axe au niveau O1, à 40 mm au niveau O2, puis construisez-le comme le socle. Tracez chaque ellipse par ses huit points. Reliez les deux ellipses par deux droites qui les touchent sans les couper. Pour le pied, dessinez un cylindre fin, de 4 mm de rayon, entre O3 et O2. Ses ellipses sont trop petites pour huit points : tracez-les à main levée, hautes d'environ 6 mm en O3 et 3,5 mm en O2.
+2. **Le socle.** Au niveau O3, les extrémités sont les coins C et E. Avec l'outil ligne, partez de V1, passez par C et prolongez. Faites de même avec V2 et E : les lignes se croisent en A, sur l'axe. Tracez ensuite C vers V2 et E vers V1 pour trouver G. Recommencez au niveau O4 : vous obtenez D et F sur les côtés, B à l'avant et J à l'arrière. Reliez A à B, C à D et E à F par des verticales.
+3. **Le pied et l'abat-jour.** Pour l'abat-jour, les largeurs du tableau donnent K et L. Il vous faut aussi le carré : placez C et E à 230 px de l'axe au niveau O1, à 400 px au niveau O2, puis construisez-le comme le socle. Tracez chaque ellipse par ses huit points. Reliez les deux ellipses par deux droites qui les touchent sans les couper. Pour le pied, dessinez un cylindre fin, de 40 px de rayon, entre O3 et O2. Ses ellipses sont trop petites pour huit points : tracez-les à main levée, hautes d'environ 60 px en O3 et 35 px en O2.
 4. **Le tri.** Repassez ce qui se voit. L'abat-jour cache le haut du pied, et le pied cache une partie du socle.
 
 **Le contrôle caché dans la construction :** A, B et G tombent sur l'axe sans que vous l'ayez décidé. Si l'un d'eux s'en écarte, une ligne ou une largeur est fausse.
@@ -96,10 +96,11 @@ Cette règle vaut pour une tasse aux côtés droits. Si la tasse s'évase ou se 
 
 ## Conseils
 
-- **Dessinez les volumes en transparence.** Vous voyez alors si le pied arrive bien au centre du socle.
+- **Dessinez les volumes en transparence, un par calque.** Vous voyez alors si le pied arrive bien au centre du socle.
 - **Arrêtez-vous à cinq volumes.** Au-delà, vous dessinez déjà des détails. *(Choix de l'académie.)*
 - **Sur un cône, ne partez pas des extrémités de l'ellipse.** Sous l'horizon, une forme qui s'élargit vers le bas a des côtés qui touchent les ellipses un peu en arrière de leurs extrémités. Une forme qui se resserre vers le bas fait l'inverse.
 - **Tracez l'anse avec deux courbes.** D'abord sa ligne centrale, ensuite son épaisseur, qui reste ainsi régulière. *(Choix de l'académie.)*
+- **Retournez l'affichage en miroir pour contrôler.** Une erreur que votre œil ne voyait plus ressort souvent. Dans Krita, c'est la touche M. *(Choix de l'académie.)*
 
 ## Erreurs fréquentes
 
@@ -116,9 +117,9 @@ Cette règle vaut pour une tasse aux côtés droits. Si la tasse s'évase ou se 
 
 **2. Si vous bloquez.** Dessinez seulement le socle et l'abat-jour, sans le pied. Vérifiez que leurs centres sont sur l'axe.
 
-**3. D'après un vrai objet.** Choisissez un objet sans anse ni manche, fait de deux à cinq volumes empilés sur un même axe, tous ronds ou à base carrée : un bougeoir, un pot avec son couvercle, une bouteille. Écrivez la liste de ses volumes et mesurez-les à la règle. Gardez l'horizon, V1 et V2 de la démonstration, et placez le niveau le plus haut à 35 mm sous l'horizon. Choisissez une échelle qui garde le niveau le plus bas à 110 mm au plus, et chaque largeur à 30 mm au plus de chaque côté de l'axe. Puis construisez-le.
+**3. D'après un vrai objet.** Choisissez un objet sans anse ni manche, fait de deux à cinq volumes empilés sur un même axe, tous ronds ou à base carrée : un bougeoir, un pot avec son couvercle, une bouteille. Écrivez la liste de ses volumes et mesurez-les à la règle. Gardez l'horizon, V1 et V2 de la démonstration, et placez le niveau le plus haut à 350 px sous l'horizon. Choisissez une échelle qui garde le niveau le plus bas à 1100 px au plus, et chaque largeur à 300 px au plus de chaque côté de l'axe. Puis construisez-le.
 
-**4. Pour aller plus loin.** Dessinez trois fois la même tasse, avec l'anse à droite, devant et à gauche. Prenez un rayon de 24 mm, donc C et E à 34 mm de l'axe, le dessus à 40 mm sous l'horizon et le dessous à 95 mm. Pour l'anse à gauche, partez de V2. Pour l'anse devant, partez de M. Gardez ce même point à l'étape 4.
+**4. Pour aller plus loin.** Dessinez trois fois la même tasse, avec l'anse à droite, devant et à gauche. Prenez un rayon de 240 px, donc C et E à 340 px de l'axe, le dessus à 400 px sous l'horizon et le dessous à 950 px. Pour l'anse à gauche, partez de V2. Pour l'anse devant, partez de M. Gardez ce même point à l'étape 4.
 
 **5. Pour votre projet.** Choisissez un objet important de votre idée. Décomposez-le en volumes et dessinez-le à la hauteur d'horizon de votre scène.
 
@@ -128,20 +129,20 @@ Prenez l'objet de l'exercice 3 et, pour le dernier critère, une tasse de l'exer
 
 - [ ] Je peux nommer chaque volume, et il y en a cinq au plus.
   > Regroupez les petites parties voisines dans un seul volume plus grand.
-- [ ] Les centres de tous les volumes empilés sont sur l'axe, à 1 mm près.
+- [ ] Les centres de tous les volumes empilés sont sur l'axe, à 10 px près.
   > Tracez les diagonales du volume qui s'écarte et ramenez son centre sur l'axe.
-- [ ] Toutes les boîtes visent les mêmes V1 et V2, à 3 mm près. Pas de boîte ? Répondez oui.
-  > Prolongez à la règle les arêtes de chaque boîte et refaites celle qui vise ailleurs.
+- [ ] Toutes les boîtes visent les mêmes V1 et V2, à 30 px près. Pas de boîte ? Répondez oui.
+  > Prolongez avec l'outil ligne les arêtes de chaque boîte et refaites celle qui vise ailleurs.
 - [ ] Hauteur divisée par largeur : le résultat est plus grand pour les ellipses plus basses. Pas d'ellipse ? Répondez oui.
   > Refaites l'ellipse en cause avec ses huit points.
-- [ ] Mesurées sur l'axe, les hauteurs suivent mon échelle, à 1 mm près.
+- [ ] Mesurées sur l'axe, les hauteurs suivent mon échelle, à 10 px près.
   > Remesurez l'objet, puis replacez ce niveau sur l'axe avant de refaire le volume.
-- [ ] Les deux attaches de l'anse sont sur une même verticale, à 1 mm près. Pas encore de tasse ? Dessinez-en une.
+- [ ] Les deux attaches de l'anse sont sur une même verticale, à 10 px près. Pas encore de tasse ? Dessinez-en une.
   > Repartez de la ligne qui passe par O, puis redescendez la verticale depuis le bord.
 
 Un « non » ? Corrigez ce seul volume. Il n'y a pas de note.
 
-*Les seuils de 1 et 3 mm et la limite de cinq volumes sont des choix de l'académie, à ajuster après les premiers essais.*
+*Les seuils de 10 et 30 px et la limite de cinq volumes sont des choix de l'académie, à ajuster après les premiers essais.*
 
 ## Seconde évaluation
 
@@ -152,6 +153,7 @@ Dans quelques jours, choisissez un autre objet et construisez-le sans relire la 
 - Dora M. Norton, *Freehand Perspective and Sketching*, 1909 (B-10) : chapitre IV pour les ellipses d'un même objet, V pour les côtés d'un cône, VI pour le corps dessiné avant l'anse et le bec, et pour l'alignement avec le centre. [Texte numérisé](https://archive.org/details/freehandperspec00nortgoog), en anglais.
 - Anson K. Cross, *Free-Hand Drawing, Light and Shade and Free-Hand Perspective*, 1892 (B-11) : page 123 pour le manche d'une loupe, qui part du centre comme un rayon de roue ; l'appliquer à une anse est un choix de l'académie, cohérent avec Norton. Pages 124 à 126 pour les contours qui touchent les ellipses. [Texte numérisé](https://archive.org/details/freehanddrawingl00crosiala), en anglais.
 - George B. Bridgman, *Constructive Anatomy*, 1920 (B-07), introduction : penser d'abord en masses. Il l'applique au corps humain ; l'étendre aux objets est un choix de l'académie. [Texte numérisé](https://archive.org/details/constructive-anatomy-by-george-b.-bridgman), en anglais.
+- Manuel de Krita (S-04), en anglais : [vue en miroir](https://docs.krita.org/en/reference_manual/main_menu/view_menu.html).
 - La règle d'une seule échelle, l'alignement des attaches et les points de contact du cône ont été vérifiés par calcul avec une projection en trois dimensions.
 
 ---

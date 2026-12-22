@@ -74,6 +74,13 @@ const fr = {
     help: "La ligne bleue passe toujours par le centre O. Les deux attaches restent sur une même verticale.",
     positions: { front: "L’anse est devant : on la voit par la tranche.", side: "L’anse est sur le côté : on voit ses deux attaches.", back: "L’anse est derrière : la tasse cache ses attaches." },
   },
+  floor: {
+    label: "Deux personnes de même taille sur un sol carrelé",
+    move: "Déplacer la personne sur le sol",
+    eye: (cm: number) => `Hauteur de l’œil : ${cm} cm`,
+    result: (distance: number, real: number, eye: number, height: number) => `${distance} px × ${real} ÷ ${eye} = ${height} px de haut`,
+    help: "Déplacez le point bleu, à la souris, au doigt ou avec les flèches du clavier. Le trait rouge va du pied à l’horizon. Les deux personnes mesurent 170 cm.",
+  },
   shading: {
     label: "Vérificateur de série d’ombrage",
     help: "Ces nombres sont un exemple raté : la rangée B de la leçon. Remplacez-les par les vôtres, ou touchez une case de couleur pour la choisir.",
@@ -164,6 +171,13 @@ const en: Dictionary = {
     turn: "Turn the handle",
     help: "The blue line always passes through the center O. Both ends of the handle stay on the same vertical line.",
     positions: { front: "The handle is in front: you see it edge-on.", side: "The handle is at the side: you see both of its ends.", back: "The handle is behind: the mug hides its ends." },
+  },
+  floor: {
+    label: "Two people of the same height on a tiled floor",
+    move: "Move the person on the floor",
+    eye: (cm) => `Height of the eye: ${cm} cm`,
+    result: (distance, real, eye, height) => `${distance} px × ${real} ÷ ${eye} = ${height} px tall`,
+    help: "Move the blue point with the mouse, your finger or the arrow keys. The red line runs from the foot to the horizon. Both people are 170 cm tall.",
   },
   shading: {
     label: "Shading series checker",

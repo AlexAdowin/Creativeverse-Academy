@@ -29,6 +29,7 @@ Architecture définitive, structure de base de données, installation importante
 - Aucun relecteur ni évaluateur humain n'est requis (D-011, D-012). Relecture par un agent distinct du rédacteur, mention « non relu par un expert » affichée.
 - Toujours afficher comment une compétence a été établie : `docs/pedagogy/EVALUATION_MODEL.md`. L'IA ne valide jamais une compétence.
 - Chaque parcours mène à un projet personnel complet.
+- Toute la pratique est numérique (D-020) : logiciel, calques, mesures en pixels. Pas de consigne sur papier.
 
 ## Règles techniques
 - Permissions vérifiées côté serveur. Masquer un élément d'interface n'est pas une protection.

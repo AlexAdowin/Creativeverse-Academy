@@ -20,6 +20,7 @@ En-tête (identifiant, langue, compétence, niveau, prérequis, statut, sources)
 6. Les termes viennent du [glossaire](GLOSSARY.md).
 7. Les versions française et anglaise ont les mêmes sections, exercices et seuils. Chacune est écrite naturellement, sans calque.
 8. Toute figure a un texte de remplacement.
+9. La pratique est numérique (D-020) : logiciel à calques, mesures en pixels. Pour la perspective, l'image fait 2800 × 2100 px, avec V1 et V2 sur ses bords. Un raccourci clavier cité vient du manuel du logiciel.
 
 ## Format lu par l'application
 
