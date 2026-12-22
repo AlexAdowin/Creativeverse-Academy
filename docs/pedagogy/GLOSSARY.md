@@ -16,7 +16,10 @@ Termes à employer dans les leçons. Les définitions sont des formulations de l
 | cône coupé | cut cone | Cône dont on a retiré la pointe |
 | axe | axis | Ligne centrale d'un volume ou d'un empilement |
 | arête | edge (of a box) | Ligne où deux faces se rencontrent |
-| contour | edge (of a shape) | Limite visible entre deux formes |
+| bord, contour | edge (of a shape) | Limite entre deux formes ou deux gris |
+| bord net | sharp edge | Le gris change d'un coup |
+| bord fondu | soft edge | Le gris change peu à peu |
+| bord perdu | lost edge | Les deux gris sont égaux : la limite ne se voit plus |
 | raccourci | foreshortening | Raccourcissement apparent d'une forme orientée vers l'œil |
 | forme du fond | negative space | Forme du vide autour du sujet |
 | mise en place | blocking in | Premier tracé simplifié des formes |

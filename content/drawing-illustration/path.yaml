@@ -42,5 +42,6 @@ competencies:
   DRW-09: { fr: Régler des valeurs, en: Set values }
   DRW-10: { fr: Séparer lumière et ombre, en: Separate light and shadow }
   DRW-11: { fr: Modeler un volume, en: Model a form }
+  DRW-12: { fr: Varier les contours, en: Vary edges }
   DRW-15: { fr: Décrire une couleur, en: Describe a color }
   DRW-17: { fr: Ombrer une couleur, en: Shade a color }

@@ -1,0 +1,63 @@
+import { audit, btn, finish, go, ok, overflow, p, SHOTS, size, txt, wait } from "./browser.mjs";
+
+const G = "[role=group][aria-label*=lit], [role=group][aria-label^=Bords]",
+  U = "/fr/lecons/vary-edges/",
+  out = () => p.$eval(G, (e) => e.querySelector("output").textContent);
+const pick = async (edge, choice) => {
+  await p.evaluate((G, n) => document.querySelector(G).querySelectorAll("input")[n].click(), G, edge * 3 + choice);
+  await wait(60);
+};
+const shot = async (n) => (await p.$(G)).screenshot({ path: SHOTS + n });
+const check = async (t) => {
+  await (await btn(t)).click();
+  await wait();
+};
+await size({ width: 1280, height: 1000 });
+await go("/fr/");
+const order = await p.$$eval("main a[href*=lecons]", (a) => a.map((x) => x.getAttribute("href").split("/")[3]));
+ok("ordre", order.includes("vary-edges") && order.indexOf("vary-edges") === order.indexOf("model-a-form") + 1, order);
+await go(U);
+ok("4 figures", await p.$$eval("picture img", (a) => a.length === 4 && a.every((i) => i.complete && i.naturalWidth > 0)));
+ok("5 critères et 4 bords", (await p.$$("fieldset")).length === 9);
+ok("résultat caché", (await out()) === "");
+await shot("ed-a.png");
+await check("Vérifier");
+ok("départ", (await out()) === "0 bord juste sur 4.", await out());
+await p.evaluate((G) => document.querySelector(G).querySelector("input:checked").focus(), G);
+await p.keyboard.press("ArrowLeft");
+await wait();
+ok("masqué après un choix au clavier", (await out()) === "");
+await check("Vérifier");
+ok("clavier: 1 sur 4", (await out()) === "1 bord juste sur 4.", await out());
+await pick(1, 1);
+await pick(2, 2);
+await pick(3, 1);
+await check("Vérifier");
+ok("tout juste", (await out()).startsWith("4 bords justes"), await out());
+await shot("ed-b.png");
+await audit("fr");
+for (let i = 0; i < 4; i++) await pick(i, 2);
+await shot("ed-c.png");
+await check("Vérifier");
+ok("C dépend de B", (await out()) === "0 bord juste sur 4." && (await txt("[data-result='3']")).includes("Corrigez d’abord B"), await out());
+for (let i = 0; i < 4; i++) await pick(i, 1);
+await shot("ed-d.png");
+await check("Recommencer");
+await check("Vérifier");
+ok("recommencer", (await out()) === "0 bord juste sur 4.", await out());
+await go("/en/lessons/vary-edges/");
+await check("Check");
+ok("anglais", (await out()) === "0 of 4 edges right.", await out());
+ok("raison", (await txt("[data-result='2']")).includes("A sharp edge announces a fold"));
+await audit("en");
+await size({ width: 375, height: 750 });
+await go(U);
+await check("Vérifier");
+await overflow("375");
+await audit("mobile");
+ok("figures étroites", (await p.$$eval("picture img", (a) => a.filter((i) => i.currentSrc.includes("narrow")).length)) === 4);
+await shot("ed-m.png");
+await size({ width: 320, height: 700 });
+await go(U);
+await overflow("320");
+await finish();

@@ -37,5 +37,7 @@ Statuts : à faire, en cours, bloqué, terminé.
 | T-116 | Vérificateur de couleurs (teinte, saturation, valeur) dans « Ombrer une couleur » | Terminé |
 | T-117 | Reprendre le design et les maquettes | Reporté par le porteur du projet |
 | T-118 | CI : tests, construction et parcours (Chrome, Firefox, WebKit, tactile) ; essai au lecteur d'écran | En partie : parcours Firefox dans `web/e2e/`. Restent la CI, les autres navigateurs, le tactile et le lecteur d'écran |
-| T-119 | Module 3 complet (DRW-09 à DRW-12) | En cours : DRW-09 à DRW-11 terminées, DRW-12 à faire |
+| T-119 | Module 3 complet (DRW-09 à DRW-12) | Terminé |
 | T-120 | Convertir les leçons au numérique (D-020) | Terminé |
+| T-121 | Atelier de dessin dans l'application, pour faire les exercices sans autre logiciel | À décider par le porteur du projet |
+| T-122 | Module 4, composition (DRW-13 et DRW-14) | À faire ; lire d'abord les passages « * » de B-04 |
