@@ -37,5 +37,5 @@ Statuts : à faire, en cours, bloqué, terminé.
 | T-116 | Vérificateur de couleurs (teinte, saturation, valeur) dans « Ombrer une couleur » | Terminé |
 | T-117 | Reprendre le design et les maquettes | Reporté par le porteur du projet |
 | T-118 | CI : tests, construction et parcours Playwright (Chrome, Firefox, WebKit, tactile) ; essai au lecteur d'écran | À faire |
-| T-119 | Première leçon du module suivant | À faire |
+| T-119 | Module 3 complet (DRW-09 à DRW-12) | En cours : DRW-09 terminée, DRW-10 à DRW-12 à faire |
 | T-120 | Convertir les leçons au numérique (D-020) | Terminé |

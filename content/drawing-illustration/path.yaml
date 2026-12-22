@@ -39,6 +39,7 @@ competencies:
   DRW-06: { fr: Construire cylindres et ellipses, en: Build cylinders and ellipses }
   DRW-07: { fr: Assembler des volumes, en: Combine simple forms }
   DRW-08: { fr: Placer des objets dans un espace, en: Place objects in a space }
+  DRW-09: { fr: Régler des valeurs, en: Set values }
   DRW-10: { fr: Séparer lumière et ombre, en: Separate light and shadow }
   DRW-15: { fr: Décrire une couleur, en: Describe a color }
   DRW-17: { fr: Ombrer une couleur, en: Shade a color }

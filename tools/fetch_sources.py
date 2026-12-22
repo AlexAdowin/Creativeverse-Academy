@@ -16,7 +16,7 @@ ARCHIVE = {"B-07-bridgman": "constructive-anatomy-by-george-b.-bridgman",
            "B-08-vanderpoel": "human-figure-john-vanderpoel",
            "B-10-norton": "freehandperspec00nortgoog",
            "B-11-cross": "freehanddrawingl00crosiala"}
-BRIGGS = ["022", "023", "035", "093", "101", "102", "104", "105", "108"]
+BRIGGS = ["013", "022", "023", "035", "081", "093", "101", "102", "104", "105", "108"]
 KRITA = "https://docs.krita.org/en/"
 PAGES = {
     "S-02-ctrlpaint-library": "https://www.ctrlpaint.com/library",
@@ -26,7 +26,9 @@ PAGES = {
     "S-04-krita-view-menu": KRITA + "reference_manual/main_menu/view_menu.html",
     "S-04-krita-snapping": KRITA + "user_manual/snapping.html",
     "S-04-krita-line-tool": KRITA + "reference_manual/tools/line.html",
+    "S-04-krita-adjust": KRITA + "reference_manual/filters/adjust.html",
     "S-15-vccs-art121": "https://courses.vccs.edu/courses/ART121-FoundationsofDrawing/detail",
+    "S-18-css-color": "https://www.w3.org/TR/css-color-4/",
     "S-17-andrade": "https://www.frontiersin.org/articles/10.3389/feduc.2019.00087/full",
 }
 

@@ -18,6 +18,7 @@ Mise à jour : 2026-12-22.
 - Leçon « Construire un cylindre avec des ellipses justes » (DRW-06), dans les deux langues, avec un cylindre à manipuler. Relue par un agent distinct ; il a recontrôlé les passages réécrits, sauf trois précisions finales.
 - Leçon « Assembler des volumes pour dessiner un objet » (DRW-07), dans les deux langues, avec une anse à faire tourner. Deux sources ajoutées : Norton (B-10) et Cross (B-11). Relue par un agent distinct, puis corrigée.
 - Leçon « Placer des objets dans une pièce » (DRW-08), dans les deux langues, avec un personnage à déplacer sur le sol. Relue par un agent distinct, puis corrigée. **Le module 2 est complet.**
+- Leçon « Régler ses valeurs » (DRW-09), première du module 3, dans les deux langues, avec une échelle à régler à l'œil. Relue par un agent distinct, puis corrigée.
 - Pratique entièrement numérique (D-020) : les quatre premières leçons sont converties, mesures en pixels, variante en peinture retirée. Passages convertis relus par un agent distinct.
 - Lecteur de leçons bilingue : parcours, leçons, boîte à manipuler, auto-évaluation avec corrections, seconde évaluation, progression gardée dans le navigateur, export et import.
 - Vérificateur de série d'ombrage dans « Ombrer une couleur » : il mesure les écarts de T, S et V selon les seuils de la leçon et montre la série corrigée. L'apprenant répond lui-même aux critères.
@@ -50,14 +51,15 @@ D-015 fixe l'étendue du parcours et remplace D-003. D-018 lance le code et repo
 - Sections, exercices et critères en nombre égal dans les deux langues.
 - Relecture par un agent distinct : trois attributions fausses et plusieurs imprécisions trouvées, puis corrigées.
 - Maquette, dans Firefox seulement : trois états de l'horizon, 400 déplacements au clavier sans valeur invalide, auto-évaluation oui/non. Souris et tactile non testés automatiquement.
-- Application, le 2026-12-22 : 59 tests Vitest, ESLint, TypeScript et construction statique réussis.
+- Application, le 2026-12-22 : 67 tests Vitest, ESLint, TypeScript et construction statique réussis.
 - Parcours complet dans Firefox 136 (souris, clavier, largeurs 1280 et 375 px, export et import) : réussi. axe-core : aucune violation sur les cinq pages contrôlées. Des erreurs « Permission denied » viennent du pilote de test (`__bidi_args`) : la page n'en enregistre aucune.
 - Vérificateur de couleurs : saisie au clavier, choix d'une couleur, erreurs, deux langues, largeurs 320, 375 et 1280 px dans Firefox. 22 680 séries justes calculées : aucune accusée à cause des arrondis d'écran.
 - Leçon DRW-06 : règle du carré, huit points et alignement des ellipses vérifiés par projection 3D sur 20 000 positions, puis par un second calcul indépendant du relecteur.
 - Leçon DRW-08 : formule, carrelage et tableau vérifiés par projection 3D, puis par un second calcul indépendant du relecteur. Les corrections finales n'ont pas été relues une seconde fois. Outil contrôlé dans Firefox : souris, clavier, deux langues, 320, 375 et 1280 px.
+- Leçon DRW-09 : régularité de l'échelle vérifiée sur CIE L* par deux calculs indépendants. Corrections finales non relues une seconde fois.
 - Manipulations dans Krita vérifiées dans son manuel, pas dans le logiciel.
 - Non testés : tactile, Chrome, Safari, lecteur d'écran. Le script du parcours Firefox n'est pas dans le dépôt (T-118).
 
 ## Prochaine tâche
-1. T-112 : essai des cinq leçons dans l'application par le porteur du projet.
-2. T-119 : première leçon du module suivant, à choisir dans [CURRICULUM_MAP.md](../pedagogy/CURRICULUM_MAP.md). Suggestion : le module 3, lumière et valeurs, dont dépend une partie de la couleur.
+1. T-112 : essai des six leçons dans l'application par le porteur du projet.
+2. T-119 : leçon DRW-10, « Séparer lumière et ombre », sur une sphère. Source : S-16, pages 2.2 et 2.3.

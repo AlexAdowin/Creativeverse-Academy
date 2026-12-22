@@ -20,6 +20,7 @@ Termes à employer dans les leçons. Les définitions sont des formulations de l
 | raccourci | foreshortening | Raccourcissement apparent d'une forme orientée vers l'œil |
 | forme du fond | negative space | Forme du vide autour du sujet |
 | mise en place | blocking in | Premier tracé simplifié des formes |
+| échelle de valeurs | value scale | Suite de gris réguliers, du noir au blanc |
 | valeur | value | Degré de clair ou de foncé |
 | teinte | hue | Ce qui distingue rouge, jaune, bleu, etc. |
 | chroma | chroma | Force d'une couleur par rapport à un gris de même valeur |

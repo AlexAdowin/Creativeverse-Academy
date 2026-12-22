@@ -9,6 +9,7 @@ const components = {
   cylinder: dynamic(() => import("./cylinder")),
   "mug-handle": dynamic(() => import("./mug-handle")),
   "floor-scale": dynamic(() => import("./floor-scale")),
+  "value-scale": dynamic(() => import("./value-scale")),
   "shading-series": dynamic(() => import("./shading-series")),
 } satisfies Record<InteractiveId, unknown>;
 
