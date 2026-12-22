@@ -1,6 +1,6 @@
 # Spécification : lecteur de leçons (version 1)
 
-Statut : à valider avec la [maquette](../design/mockups/index.html). Dépend de D-016.
+Statut : réalisée dans `web/`, avec un style provisoire (D-018). Restent la CI et les essais tactile, Chrome, Safari et lecteur d'écran (T-118).
 
 ## But
 
@@ -55,7 +55,7 @@ La maquette montre l'accueil et une leçon. La page de progression reprendra les
 
 Comptes, dépôt de travaux, projet personnel, portfolio, assistant IA, administration, diagnostic de niveau.
 
-## Contenu à préparer
+## Contenu préparé
 
 - Relier chaque critère à sa correction dans les fichiers de leçon.
 - Fournir les étapes de la figure 1 séparément.

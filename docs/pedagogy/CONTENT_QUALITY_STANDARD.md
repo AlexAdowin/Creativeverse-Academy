@@ -21,6 +21,16 @@ En-tête (identifiant, langue, compétence, niveau, prérequis, statut, sources)
 7. Les versions française et anglaise ont les mêmes sections, exercices et seuils. Chacune est écrite naturellement, sans calque.
 8. Toute figure a un texte de remplacement.
 
+## Format lu par l'application
+
+- Les modules et leurs titres sont dans `content/<domaine>/path.yaml`.
+- Chaque critère `- [ ]` est suivi de sa correction, sur une ligne `  > …`. Elle s'affiche quand l'apprenant répond « non ».
+- Un exercice interactif s'insère avec `<!-- interactive: two-point-box -->`, au même endroit dans les deux langues.
+- Une figure à plusieurs étapes peut avoir une version pour téléphone, nommée `<figure>.narrow.svg`.
+- Pas de HTML dans les leçons.
+
+La construction échoue si une traduction, une figure, un texte de remplacement ou une correction manque, ou si les deux langues n'ont pas la même structure.
+
 ## Statuts
 
 `draft` → `ai-reviewed` → `published`. Le passage à `ai-reviewed` demande un contrôle par un agent qui n'a pas rédigé la leçon. Mention affichée : « Relu par IA à partir des sources citées, non relu par un expert ».

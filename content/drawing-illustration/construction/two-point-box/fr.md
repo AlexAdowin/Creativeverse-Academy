@@ -54,6 +54,8 @@ Si vous levez ou baissez fortement la tête, les verticales convergent aussi. C'
 
 ## La place de l'horizon change tout
 
+<!-- interactive: two-point-box -->
+
 ![Trois boîtes : la 1 au-dessus de l'horizon montre son dessous, la 2 traversée par l'horizon ne montre ni dessus ni dessous, la 3 sous l'horizon montre son dessus.](fig-2-horizon.svg)
 
 | Boîte | Position | Ce que l'on voit |
@@ -97,10 +99,15 @@ La construction est la même partout ; seules changent les arêtes à repasser. 
 Prolongez vos arêtes à la règle, puis répondez par oui ou par non. Notez l'endroit précis de chaque « non ».
 
 - [ ] V1 et V2 sont sur l'horizon.
+  > Replacez les deux points sur la même ligne horizontale.
 - [ ] Toutes les verticales sont parallèles au bord de la feuille.
+  > Comparez chaque verticale au bord de la feuille et redressez celle qui penche.
 - [ ] Chaque arête horizontale prolongée passe à moins de 3 mm de son point de fuite avec la règle, 10 mm à main levée.
+  > Refaites seulement l'arête qui s'écarte, en visant son point de fuite.
 - [ ] G et J sont sur une même verticale.
+  > Contrôlez les huit lignes : A et B vers V1 et V2, C et D vers V2, E et F vers V1.
 - [ ] La boîte montre la bonne face selon sa position par rapport à l'horizon.
+  > Sous l'horizon, repassez les arêtes du dessus. Au-dessus, celles du dessous.
 
 Un « non » ? Corrigez cette seule ligne et refaites une boîte. Il n'y a pas de note.
 

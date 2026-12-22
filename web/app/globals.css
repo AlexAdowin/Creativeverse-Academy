@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f5f8fa;
+  --color-ink: #17203a;
+  --color-soft: #4c5872;
+  --color-construct: #a4dded;
+  --color-pale: #e0f3f9;
+  --color-link: #0b5c86;
+  --color-correct: #b3261e;
+  --color-ok: #1f6b45;
+  --color-rule: #d3dce4;
+  --color-control: #6b7a94;
+  --font-display: var(--font-bricolage), system-ui, sans-serif;
+  --font-body: var(--font-atkinson), system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-padding-top: 1.5rem; }
+  body { @apply bg-paper font-body text-ink text-lg leading-relaxed; }
+  h1, h2, h3 { @apply font-display leading-tight font-bold tracking-tight text-balance; }
+  a { @apply text-link underline underline-offset-4; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; border-radius: 3px; }
+}
+
+@layer components {
+  .btn { @apply inline-block rounded-md bg-ink px-6 py-3 font-bold text-white no-underline hover:bg-link disabled:cursor-not-allowed disabled:bg-control; }
+  .btn-light { @apply inline-block rounded-md border-2 border-ink bg-white px-5 py-2.5 font-bold text-ink no-underline hover:bg-pale; }
+  .prose > * { @apply mb-4 max-w-[66ch]; }
+  .prose :is(ul, ol) { @apply pl-6; }
+  .prose ul { list-style: disc; }
+  .prose ol { list-style: decimal; }
+  .prose li { @apply mb-2; }
+  .prose p:has(> picture) { max-width: none; }
+  .prose picture img { @apply h-auto w-full rounded-lg border border-rule bg-white; }
+  .prose > .table-scroll { @apply max-w-none overflow-x-auto; }
+  .prose table { @apply w-full border-collapse text-base; }
+  .prose :is(th, td) { @apply border-b border-rule px-3 py-2 text-left align-top first:pl-0; }
+  .prose th { @apply border-b-2 border-ink; }
+}

@@ -4,7 +4,7 @@ Tout ce qui est nécessaire est dans le dépôt : contenus, décisions, état, a
 
 ## Première installation
 
-1. Installer Git, Python 3.8 ou plus récent, et Claude Code.
+1. Installer Git, Node.js 22.12 ou plus récent, Python 3.8 ou plus récent, et Claude Code.
 2. Donner à l'appareil l'accès en écriture au dépôt : ajouter sa clé SSH au compte GitHub propriétaire, ou inviter un autre compte GitHub comme collaborateur. Le compte Claude et le compte GitHub sont indépendants.
 3. Cloner et entrer dans le dossier :
 
@@ -22,7 +22,15 @@ Tout ce qui est nécessaire est dans le dépôt : contenus, décisions, état, a
 
 5. Ouvrir Claude Code dans ce dossier, accepter de lui faire confiance, puis taper `/resume-project`.
 
-Aucune application n'existe encore : il n'y a ni dépendance à installer ni variable d'environnement.
+## Lancer l'application
+
+```bash
+cd web
+npm ci
+npm run dev
+```
+
+Ouvrir ensuite <http://localhost:3000>. Les dépendances occupent environ 700 Mo. Aucune variable d'environnement n'est nécessaire. La progression reste dans le navigateur : pour la retrouver sur un autre appareil, l'exporter puis l'importer depuis la page « Ma progression ».
 
 ## Changer d'appareil
 
@@ -35,8 +43,14 @@ Ce qui n'est pas poussé reste sur l'ancien appareil. Évitez de travailler sur 
 
 ## Commandes
 
+Les commandes `npm` se lancent dans `web/`, les scripts Python à la racine.
+
 | Commande | Rôle |
 |---|---|
+| `npm run dev` | Lance l'application en local |
+| `npm test` | Tests des contenus, de la progression et de la géométrie |
+| `npm run lint` et `npm run typecheck` | Contrôles du code |
+| `npm run build` | Construit le site dans `web/out/`. Échoue si une leçon est incomplète |
 | `python3 tools/fetch_sources.py` | Télécharge les textes sources dans `.sources/`. Utile seulement pour rédiger ou relire une leçon |
 | `python3 tools/build_two_point_box_figures.py` | Recalcule les figures de la leçon « boîte » |
 | `python3 tools/build_shade_a_color_figures.py` | Recalcule les figures de la leçon « ombrer » |

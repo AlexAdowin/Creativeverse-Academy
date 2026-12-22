@@ -40,13 +40,16 @@ Architecture définitive, structure de base de données, installation importante
 ## Conventions
 - Échanges et documentation en français ; code et identifiants en anglais.
 - Interface et cours publiés en français et en anglais, en parallèle (D-013).
-- Stack du lecteur de leçons validée : Next.js, React, TypeScript, Tailwind CSS (D-016). Base de données et authentification : proposées seulement. Aucune commande de build ou de test n'existe encore.
+- Stack du lecteur de leçons validée : Next.js, React, TypeScript, Tailwind CSS (D-016). Base de données et authentification : proposées seulement.
+- Commandes, dans `web/` : `npm ci`, `npm run dev`, `npm test`, `npm run lint`, `npm run typecheck`, `npm run build`.
+- Design et maquettes reportés (D-018) : garder le style provisoire.
 - Toujours mettre les chemins entre guillemets : le dossier local peut contenir une espace.
 
 ## Documentation
 - `docs/product/` : vision, exigences, brief d'origine
 - `docs/pedagogy/` : méthode de recherche, sources, référentiels
 - `content/` : leçons en `fr.md` et `en.md`, règles dans `docs/pedagogy/CONTENT_QUALITY_STANDARD.md`
+- `web/` : lecteur de leçons ; il lit `content/`, ne jamais y copier de texte de leçon
 - `tools/` : scripts qui calculent les figures (`python3 tools/<script>.py`)
 - `docs/design/` : design system et maquettes
 - `docs/architecture/` : architecture, données, API, sécurité

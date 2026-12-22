@@ -32,5 +32,8 @@ Statuts : à faire, en cours, bloqué, terminé.
 | T-111 | Trouver des sources pour le module 8, personnages et décors | À faire |
 | T-112 | Essai de la leçon modèle par le porteur du projet | À faire |
 | T-113 | Module 2 complet (DRW-05 à DRW-08) | Après T-112 |
-| T-114 | Spécification et maquette du lecteur de leçons, sans compte ni base | Terminé, à valider par le porteur du projet |
-| T-115 | Lecteur, étape 1 : socle Next.js, lecture des contenus, contrôles de construction | Après validation de la maquette |
+| T-114 | Spécification et maquette du lecteur de leçons, sans compte ni base | Terminé ; design reporté (D-018) |
+| T-115 | Lecteur de leçons, étapes 1 à 4 de la spécification | Terminé, sauf les tests listés en T-118 |
+| T-116 | Vérificateur de couleurs (teinte, saturation, valeur) dans « Ombrer une couleur » | À faire |
+| T-117 | Reprendre le design et les maquettes | Reporté par le porteur du projet |
+| T-118 | CI : tests, construction et parcours Playwright (Chrome, Firefox, WebKit, tactile) ; essai au lecteur d'écran | À faire |

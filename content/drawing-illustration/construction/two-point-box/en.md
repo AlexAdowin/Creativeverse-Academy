@@ -54,6 +54,8 @@ If you tilt your head well up or down, the verticals converge too. That is a dif
 
 ## The horizon changes everything
 
+<!-- interactive: two-point-box -->
+
 ![Three boxes: box 1 above the horizon shows its underside, box 2 crossed by the horizon shows neither top nor underside, box 3 below the horizon shows its top.](fig-2-horizon.svg)
 
 | Box | Position | What you see |
@@ -97,10 +99,15 @@ The construction is the same everywhere; only the edges you go over change. Abov
 Extend your edges with a ruler, then answer yes or no. Mark the exact spot of every "no".
 
 - [ ] V1 and V2 are on the horizon.
+  > Move both points onto the same horizontal line.
 - [ ] All verticals are parallel to the side of the page.
+  > Compare each vertical with the side of the page and straighten the one that leans.
 - [ ] Each horizontal edge, once extended, passes within 3 mm (1/8 in) of its vanishing point with a ruler, or 10 mm (3/8 in) freehand.
+  > Redraw only the edge that misses, aiming at its vanishing point.
 - [ ] G and J are on the same vertical line.
+  > Check all eight lines: A and B to V1 and V2, C and D to V2, E and F to V1.
 - [ ] The box shows the correct face for its position relative to the horizon.
+  > Below the horizon, go over the edges of the top. Above it, those of the underside.
 
 Got a "no"? Fix that one line and draw another box. There is no grade.
 

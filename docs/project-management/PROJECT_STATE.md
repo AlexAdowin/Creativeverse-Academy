@@ -4,9 +4,9 @@ Mise à jour : 2026-12-22.
 
 | | |
 |---|---|
-| Phase | 1, recherche pédagogique |
+| Phase | 1, recherche pédagogique, avec le lecteur de leçons avancé (D-016, D-018) |
 | Objectif | Parcours « Dessin et illustration » sourcé, et modèle de leçon éprouvé |
-| Application | Inexistante : aucun code applicatif |
+| Application | Lecteur de leçons dans `web/`, utilisable en local, non déployé |
 | Dépôt | `AlexAdowin/Creativeverse-Academy`, public, branche `main` |
 
 ## Terminé
@@ -15,8 +15,10 @@ Mise à jour : 2026-12-22.
 - Trois agents et deux skills de continuité.
 - Leçon modèle « Construire une boîte en perspective à deux points de fuite », en français et en anglais, avec figures calculées.
 - Leçon « Ombrer une couleur » (DRW-17), dans les deux langues, relue par un agent distinct.
+- Lecteur de leçons bilingue : parcours, leçons, boîte à manipuler, auto-évaluation avec corrections, seconde évaluation, progression gardée dans le navigateur, export et import.
 
 ## Limites connues
+- Le style de l'application est provisoire : design et maquettes sont reportés (D-018).
 - Les sources ont été lues par passages, pas en entier.
 - Le module 8 (personnages et décors) n'a pas encore de source étudiée.
 - Les compétences marquées « * » demandent une lecture complémentaire avant rédaction.
@@ -24,13 +26,13 @@ Mise à jour : 2026-12-22.
 - Aucun apprenant n'a encore essayé les leçons.
 
 ## Validation en attente
-- [Maquette](../design/mockups/index.html), [spécification](../product/LESSON_READER_SPEC.md) et [design system](../design/DESIGN_SYSTEM.md) du lecteur de leçons. Ne rien installer ni coder avant l'accord du porteur du projet. Les outils (D-016) sont validés.
+Aucune ne bloque la suite. Tout déploiement demande un accord.
 
 ## Non commencé
-Spécification, architecture définitive, développement, laboratoires.
+Comptes, base de données, dépôt de travaux, projet personnel dans l'application, laboratoires, mise en ligne.
 
 ## Décisions
-D-015 fixe l'étendue du parcours et remplace D-003. Voir [DECISIONS_LOG.md](DECISIONS_LOG.md).
+D-015 fixe l'étendue du parcours et remplace D-003. D-018 lance le code et reporte le design. Voir [DECISIONS_LOG.md](DECISIONS_LOG.md).
 
 ## Problèmes ouverts
 - Questions Q4 (mineurs) et Q5 (budget, accès gratuit ou payant) du [PRD](../product/PRD.md).
@@ -43,8 +45,11 @@ D-015 fixe l'étendue du parcours et remplace D-003. Voir [DECISIONS_LOG.md](DEC
 - Sections, exercices et critères en nombre égal dans les deux langues.
 - Relecture par un agent distinct : trois attributions fausses et plusieurs imprécisions trouvées, puis corrigées.
 - Maquette, dans Firefox seulement : trois états de l'horizon, 400 déplacements au clavier sans valeur invalide, auto-évaluation oui/non. Souris et tactile non testés automatiquement.
-- Aucun test logiciel : il n'y a pas d'application.
+- Application, le 2026-12-22 : 37 tests Vitest, ESLint, TypeScript et construction statique réussis.
+- Parcours complet dans Firefox 136 (souris, clavier, largeurs 1280 et 375 px, export et import) : réussi. axe-core : aucune violation sur les cinq pages contrôlées. Des erreurs « Permission denied » viennent du pilote de test (`__bidi_args`) : la page n'en enregistre aucune.
+- Non testés : tactile, Chrome, Safari, lecteur d'écran. Le script du parcours Firefox n'est pas dans le dépôt (T-118).
 
 ## Prochaine tâche
-1. T-112 : essai de la leçon modèle par le porteur du projet.
-2. T-115 : socle du lecteur, dès que la maquette est validée.
+1. T-112 : essai des deux leçons dans l'application par le porteur du projet.
+2. T-116 : vérificateur de couleurs dans la leçon « Ombrer une couleur ».
+3. T-113 : suite du module 2.

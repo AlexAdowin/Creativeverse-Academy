@@ -2,7 +2,19 @@
 
 Outil d'autoformation à la création numérique, ouvert à toute personne qui veut apprendre et réaliser ses propres projets : illustration, animation, UI/UX, graphisme, 3D et motion design. En français et en anglais.
 
-**État : phase 1 (recherche pédagogique). Aucune application n'est encore développée.** Ce dépôt contient la documentation et les premiers contenus.
+**État : premières leçons utilisables en local.** Le lecteur contient deux leçons, l'auto-évaluation et le suivi de progression. Il n'est pas en ligne, et son apparence est provisoire.
+
+## Lancer l'application
+
+Avec Node.js 22.12 ou plus récent :
+
+```bash
+cd web
+npm ci
+npm run dev
+```
+
+Puis ouvrir <http://localhost:3000>.
 
 ## Reprendre le travail sur un autre appareil
 
@@ -18,7 +30,7 @@ Cloner le dépôt, ouvrir Claude Code dans le dossier, puis taper `/resume-proje
 | [Carte du parcours](docs/pedagogy/CURRICULUM_MAP.md) | Les dix modules « Dessin et illustration » |
 | [Première leçon](content/drawing-illustration/construction/two-point-box/fr.md) | Leçon modèle, aussi [en anglais](content/drawing-illustration/construction/two-point-box/en.md) |
 | [Maquette](docs/design/mockups/index.html) | Accueil et leçon, à ouvrir dans un navigateur après clonage |
-| [Spécification du lecteur](docs/product/LESSON_READER_SPEC.md) | Première version de l'application |
+| [Spécification du lecteur](docs/product/LESSON_READER_SPEC.md) | Exigences de l'application |
 | [Stratégie de recherche](docs/pedagogy/RESEARCH_STRATEGY.md) | Méthode de construction des cursus |
 | [Registre des sources](docs/pedagogy/SOURCE_REGISTER.md) | Sources, statut de vérification, conditions de réutilisation |
 | [Modèle d'évaluation](docs/pedagogy/EVALUATION_MODEL.md) | Comment progresser et prouver ses acquis sans évaluateur |

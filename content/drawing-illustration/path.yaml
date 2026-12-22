@@ -1,0 +1,41 @@
+# Parcours affiché par l'application. Référence : docs/pedagogy/CURRICULUM_MAP.md
+# `folder` est le dossier des leçons du module. Un module sans leçon est « en préparation ».
+title: { fr: Dessin et illustration, en: Drawing and illustration }
+modules:
+  - folder: start
+    title: { fr: Commencer, en: Getting started }
+    outcome: { fr: Votre fiche d’intention et un premier dessin témoin, en: Your project brief and a first reference drawing }
+  - folder: line
+    title: { fr: Trait et observation, en: Line and observation }
+    outcome: { fr: Une planche de dix objets du quotidien, en: A page of ten everyday objects }
+  - folder: construction
+    title: { fr: Construction et perspective, en: Construction and perspective }
+    outcome: { fr: Un coin de pièce avec ses meubles, en: The corner of a room with its furniture }
+  - folder: light
+    title: { fr: "Valeurs, lumière et ombre", en: "Values, light and shadow" }
+    outcome: { fr: Une nature morte en noir et blanc, en: A still life in black and white }
+  - folder: composition
+    title: { fr: Composition, en: Composition }
+    outcome: { fr: Six miniatures d’une même scène, en: Six thumbnails of the same scene }
+  - folder: color
+    title: { fr: Couleur et colorimétrie, en: Color and colorimetry }
+    outcome: { fr: Une scène sous trois lumières, en: One scene under three lights }
+  - folder: digital-painting
+    title: { fr: Peinture numérique et matières, en: Digital painting and materials }
+    outcome: { fr: Trois objets de matières différentes, en: Three objects made of different materials }
+  - folder: figure
+    title: { fr: Figure humaine, en: The human figure }
+    outcome: { fr: Un carnet de poses et un personnage construit, en: A sketchbook of poses and one constructed character }
+  - folder: characters-and-sets
+    title: { fr: Personnages et décors, en: Characters and settings }
+    outcome: { fr: Une fiche de personnage et son lieu, en: A character sheet and its setting }
+  - folder: final-project
+    title: { fr: Projet complet, en: Complete project }
+    outcome: { fr: Votre illustration finale et son processus, en: Your final illustration and how you made it }
+# Compétences citées par les leçons. Référence : docs/pedagogy/COMPETENCY_FRAMEWORK.md
+competencies:
+  DRW-01: { fr: Contrôler le trait, en: Control your line }
+  DRW-05: { fr: Construire une boîte en perspective, en: Build a box in perspective }
+  DRW-10: { fr: Séparer lumière et ombre, en: Separate light and shadow }
+  DRW-15: { fr: Décrire une couleur, en: Describe a color }
+  DRW-17: { fr: Ombrer une couleur, en: Shade a color }

@@ -55,12 +55,12 @@ def shift(p, dx, dy):
     return (p[0] + dx, p[1] + dy)
 
 
-def steps():
+def steps(cols=2):
     body, w, h = [], 620, 330
     v1, v2 = (40, 90), (580, 90)
     k = box(v1, v2, 290, 150, 275, 185, 425)
     for n in range(4):
-        dx, dy = (n % 2) * w, (n // 2) * h
+        dx, dy = (n % cols) * w, (n // cols) * h
         s = lambda p: shift(p, dx, dy)
         P = {key: s(val) for key, val in k.items()}
         V1, V2 = s(v1), s(v2)
@@ -87,8 +87,10 @@ def steps():
                      text(P["E"], "E", -13, 24), text(P["F"], "F", 13, 10)]
         if n == 3:
             body += [text(P["G"], "G", 0, -8), text(P["J"], "J", 0, 21, ACCENT)]
-    body += [line((w, 0), (w, 2 * h), "#d1d5db", 1), line((0, h), (2 * w, h), "#d1d5db", 1)]
-    return svg(2 * w, 2 * h, body)
+    rows = 4 // cols
+    body += [line((c * w, 0), (c * w, rows * h), "#d1d5db", 1) for c in range(1, cols)]
+    body += [line((0, r * h), (cols * w, r * h), "#d1d5db", 1) for r in range(1, rows)]
+    return svg(cols * w, rows * h, body)
 
 
 def horizon():
@@ -119,5 +121,7 @@ def horizon():
 
 if __name__ == "__main__":
     (OUT / "fig-1-steps.svg").write_text(steps())
+    # One column, shown on narrow screens so that the letters stay readable.
+    (OUT / "fig-1-steps.narrow.svg").write_text(steps(cols=1))
     (OUT / "fig-2-horizon.svg").write_text(horizon())
     print("figures written")

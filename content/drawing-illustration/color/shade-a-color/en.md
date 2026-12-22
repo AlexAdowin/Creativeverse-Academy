@@ -104,10 +104,15 @@ Start with the simple series, then add these effects once you can say where the 
 Note H, S and V for your five tones, then answer yes or no.
 
 - [ ] H varies by no more than 3 degrees, for a color whose S is at least 40.
+  > Set H back to its starting number on the tone that drifted.
 - [ ] S varies by no more than 5 points with the numbers showing, or 10 points by eye.
+  > Set S back to its starting number. Any lower and the shadow turns gray; any higher and it looks garish.
 - [ ] V drops with every tone.
+  > Darken the tone that is not darker than the one before it.
 - [ ] On the cube, you can tell where the light comes from.
+  > Spread the tones of the three faces: use tones 1, 3 and 5.
 - [ ] The cube looks made of a single material.
+  > Compare H and S on the three faces: one of them has changed.
 
 Got a "no"? Fix that one number and compare before and after. There is no grade.
 

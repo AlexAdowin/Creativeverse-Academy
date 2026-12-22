@@ -104,10 +104,15 @@ Commencez par la série simple, puis ajoutez ces effets quand vous pouvez dire d
 Relevez T, S et V de vos cinq tons, puis répondez par oui ou par non.
 
 - [ ] T varie de 3 degrés au plus, pour une couleur dont S vaut au moins 40.
+  > Remettez T à sa valeur de départ sur le ton qui s'écarte.
 - [ ] S varie de 5 points au plus avec les nombres affichés, 10 points à l'œil.
+  > Remettez S à sa valeur de départ. Plus bas, l'ombre devient grise ; plus haut, criarde.
 - [ ] V baisse à chaque ton.
+  > Assombrissez le ton qui n'est pas plus foncé que le précédent.
 - [ ] Sur le cube, on devine d'où vient la lumière.
+  > Éloignez les tons des trois faces : prenez les tons 1, 3 et 5.
 - [ ] Le cube semble fait d'une seule matière.
+  > Comparez T et S des trois faces : l'une d'elles a changé.
 
 Un « non » ? Corrigez ce seul nombre et comparez avant et après. Il n'y a pas de note.
 

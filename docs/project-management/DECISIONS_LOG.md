@@ -137,3 +137,19 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Justification** : demande du porteur du projet.
 - **Conséquences** : un travail non poussé n'existe que sur un appareil. Voir le [guide](../development/DEVELOPMENT_GUIDE.md).
 - **Statut** : validé.
+
+## D-018 — Application d'abord, design plus tard
+- **Problème** : la maquette attendait une validation qui bloquait le code.
+- **Options** : valider le design d'abord ; construire l'application avec un style provisoire.
+- **Décision** : construire l'application maintenant. Le design et les maquettes seront repris plus tard. Cette entrée lève la condition posée par D-016.
+- **Justification** : demande du porteur du projet, qui veut travailler sur l'essentiel.
+- **Conséquences** : les couleurs et polices sont regroupées dans `web/app/globals.css` et `web/app/fonts.ts` pour rester faciles à changer.
+- **Statut** : validé.
+
+## D-019 — Organisation technique du lecteur
+- **Problème** : emplacement du code et outils de contrôle.
+- **Options** : code à la racine ou dans `web/` ; npm ou pnpm ; ESLint 9 ou 10.
+- **Décision** : code dans `web/`, contenus dans `content/`, npm, TypeScript 6.0, ESLint 9.
+- **Justification** : npm est livré avec Node, donc rien de plus à installer sur un nouvel appareil. Les outils de contrôle de Next.js n'acceptent pas encore TypeScript 7 ni ESLint 10.
+- **Conséquences** : ESLint 9 n'est plus maintenu en amont ; passer à la version 10 dès que les extensions le permettent.
+- **Statut** : appliqué, modifiable.
