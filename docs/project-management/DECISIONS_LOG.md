@@ -129,3 +129,11 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Justification** : utilisable tôt, léger pour le poste, base réutilisable ensuite.
 - **Conséquences** : progression liée à un seul navigateur, ce que l'interface doit dire. Spécification et maquette avant le code.
 - **Statut** : proposé.
+
+## D-017 — Projet transportable
+- **Problème** : continuer à tout moment sur un autre appareil, avec un autre compte Claude.
+- **Options** : transférer les conversations ; tout garder dans le dépôt.
+- **Décision** : le dépôt contient tout le nécessaire, et chaque point de contrôle est commité et poussé.
+- **Justification** : demande du porteur du projet.
+- **Conséquences** : un travail non poussé n'existe que sur un appareil. Voir le [guide](../development/DEVELOPMENT_GUIDE.md).
+- **Statut** : validé.

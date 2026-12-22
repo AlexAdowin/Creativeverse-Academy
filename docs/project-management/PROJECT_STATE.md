@@ -23,6 +23,9 @@ Mise à jour : 2026-12-22.
 - Les seuils de 3 et 10 mm de la leçon modèle ne sont pas éprouvés.
 - Aucun apprenant n'a encore essayé les leçons.
 
+## Validation en attente
+- D-016 : lecteur de leçons en Next.js, React, TypeScript et Tailwind CSS. Ne rien installer ni coder avant l'accord du porteur du projet.
+
 ## Non commencé
 Spécification, architecture définitive, développement, laboratoires.
 
@@ -32,7 +35,7 @@ D-015 fixe l'étendue du parcours et remplace D-003. Voir [DECISIONS_LOG.md](DEC
 ## Problèmes ouverts
 - Questions Q4 (mineurs) et Q5 (budget, accès gratuit ou payant) du [PRD](../product/PRD.md).
 - Drawabox et Proko refusent l'accès automatisé.
-- Ubuntu 20.04 n'est plus listé par Playwright ; Docker absent.
+- Premier poste utilisé : Ubuntu 20.04, qui n'est plus listé par Playwright, et Docker absent. À réévaluer sur chaque appareil.
 
 ## Contrôles effectués
 - Prérequis du référentiel : aucun cycle, aucune référence manquante.

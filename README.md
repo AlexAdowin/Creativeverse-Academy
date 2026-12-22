@@ -4,6 +4,10 @@ Outil d'autoformation à la création numérique, ouvert à toute personne qui v
 
 **État : phase 1 (recherche pédagogique). Aucune application n'est encore développée.** Ce dépôt contient la documentation et les premiers contenus.
 
+## Reprendre le travail sur un autre appareil
+
+Cloner le dépôt, ouvrir Claude Code dans le dossier, puis taper `/resume-project`. Détails : [guide de développement](docs/development/DEVELOPMENT_GUIDE.md).
+
 ## Par où commencer
 
 | Document | Contenu |

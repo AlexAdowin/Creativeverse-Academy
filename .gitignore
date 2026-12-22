@@ -25,3 +25,6 @@ test-results/
 CLAUDE.local.md
 .DS_Store
 *.log
+
+# Textes sources téléchargés (tools/fetch_sources.py)
+.sources/

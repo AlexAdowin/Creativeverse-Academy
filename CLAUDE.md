@@ -5,17 +5,17 @@ Phase actuelle et prochaine tâche : `docs/project-management/PROJECT_STATE.md`.
 
 ## Reprise de session
 1. Lire `PROJECT_STATE.md`, `TASK_TRACKER.md` et `DECISIONS_LOG.md` dans `docs/project-management/`.
-2. Lancer `git status` et `git log --oneline -10`.
+2. Lancer `git pull --ff-only` si rien n'est modifié localement, puis `git status` et `git log --oneline -10`.
 3. Signaler les incohérences entre documents et code avant de continuer.
 4. Chercher dans les fichiers avant de poser une question.
 
 ## Fin de session
-Mettre à jour `PROJECT_STATE.md` et `TASK_TRACKER.md`, enregistrer les décisions, noter les tests réellement exécutés.
+Mettre à jour `PROJECT_STATE.md` et `TASK_TRACKER.md`, enregistrer les décisions, noter les tests réellement exécutés, puis commiter et pousser : le projet se poursuit sur plusieurs appareils et comptes Claude (D-017). Rien d'important ne doit rester dans la conversation ou la mémoire automatique.
 
 ## Économie de contexte
 - Lire d'abord `PROJECT_STATE.md`, puis seulement les fichiers utiles à la tâche. Ne pas relire `MASTER_BRIEF.md` en entier : y chercher une section.
 - Une étape = une leçon ou une fonctionnalité, terminée par `/session-checkpoint` et un commit. Ouvrir ensuite une nouvelle session.
-- Filtrer les sorties longues ; garder les sources téléchargées hors du dépôt.
+- Filtrer les sorties longues ; les textes sources se récupèrent avec `python3 tools/fetch_sources.py` dans `.sources/`, hors Git.
 
 ## Validation requise avant
 Architecture définitive, structure de base de données, installation importante, service payant, compte ou intégration externe, changement de direction produit, passage à la phase suivante, déploiement.
@@ -41,7 +41,7 @@ Architecture définitive, structure de base de données, installation importante
 - Échanges et documentation en français ; code et identifiants en anglais.
 - Interface et cours publiés en français et en anglais, en parallèle (D-013).
 - Stack : proposée seulement (décisions D-005 à D-009). Aucune commande de build ou de test n'existe encore.
-- Le chemin local contient une espace : toujours mettre les chemins entre guillemets.
+- Toujours mettre les chemins entre guillemets : le dossier local peut contenir une espace.
 
 ## Documentation
 - `docs/product/` : vision, exigences, brief d'origine
