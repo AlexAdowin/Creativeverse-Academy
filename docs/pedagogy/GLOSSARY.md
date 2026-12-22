@@ -8,6 +8,9 @@ Termes à employer dans les leçons. Les définitions sont des formulations de l
 | point de fuite | vanishing point | Point où convergent, sur le dessin, des droites parallèles dans l'espace |
 | ellipse | ellipse | Courbe sous laquelle on voit un cercle en perspective |
 | ouverture (d'une ellipse) | openness (of an ellipse) | Hauteur de l'ellipse comparée à sa largeur |
+| volume | form | Forme à trois dimensions : boîte, cylindre, cône |
+| cône coupé | cut cone | Cône dont on a retiré la pointe |
+| axe | axis | Ligne centrale d'un volume ou d'un empilement |
 | arête | edge (of a box) | Ligne où deux faces se rencontrent |
 | contour | edge (of a shape) | Limite visible entre deux formes |
 | raccourci | foreshortening | Raccourcissement apparent d'une forme orientée vers l'œil |

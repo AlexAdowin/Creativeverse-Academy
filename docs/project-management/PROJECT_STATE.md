@@ -16,6 +16,7 @@ Mise à jour : 2026-12-22.
 - Leçon modèle « Construire une boîte en perspective à deux points de fuite », en français et en anglais, avec figures calculées.
 - Leçon « Ombrer une couleur » (DRW-17), dans les deux langues, relue par un agent distinct.
 - Leçon « Construire un cylindre avec des ellipses justes » (DRW-06), dans les deux langues, avec un cylindre à manipuler. Relue par un agent distinct ; il a recontrôlé les passages réécrits, sauf trois précisions finales.
+- Leçon « Assembler des volumes pour dessiner un objet » (DRW-07), dans les deux langues, avec une anse à faire tourner. Deux sources ajoutées : Norton (B-10) et Cross (B-11). Relue par un agent distinct, puis corrigée.
 - Lecteur de leçons bilingue : parcours, leçons, boîte à manipuler, auto-évaluation avec corrections, seconde évaluation, progression gardée dans le navigateur, export et import.
 - Vérificateur de série d'ombrage dans « Ombrer une couleur » : il mesure les écarts de T, S et V selon les seuils de la leçon et montre la série corrigée. L'apprenant répond lui-même aux critères.
 
@@ -47,13 +48,12 @@ D-015 fixe l'étendue du parcours et remplace D-003. D-018 lance le code et repo
 - Sections, exercices et critères en nombre égal dans les deux langues.
 - Relecture par un agent distinct : trois attributions fausses et plusieurs imprécisions trouvées, puis corrigées.
 - Maquette, dans Firefox seulement : trois états de l'horizon, 400 déplacements au clavier sans valeur invalide, auto-évaluation oui/non. Souris et tactile non testés automatiquement.
-- Application, le 2026-12-22 : 50 tests Vitest, ESLint, TypeScript et construction statique réussis.
+- Application, le 2026-12-22 : 54 tests Vitest, ESLint, TypeScript et construction statique réussis.
 - Parcours complet dans Firefox 136 (souris, clavier, largeurs 1280 et 375 px, export et import) : réussi. axe-core : aucune violation sur les cinq pages contrôlées. Des erreurs « Permission denied » viennent du pilote de test (`__bidi_args`) : la page n'en enregistre aucune.
 - Vérificateur de couleurs : saisie au clavier, choix d'une couleur, erreurs, deux langues, largeurs 320, 375 et 1280 px dans Firefox. 22 680 séries justes calculées : aucune accusée à cause des arrondis d'écran.
 - Leçon DRW-06 : règle du carré, huit points et alignement des ellipses vérifiés par projection 3D sur 20 000 positions, puis par un second calcul indépendant du relecteur.
 - Non testés : tactile, Chrome, Safari, lecteur d'écran. Le script du parcours Firefox n'est pas dans le dépôt (T-118).
 
 ## Prochaine tâche
-1. T-112 : essai des trois leçons dans l'application par le porteur du projet.
-2. T-113 : leçon DRW-07, « Assembler des volumes ». Étudier d'abord B-07 (Bridgman) et chercher une source sur les objets courants.
-3. DRW-08 : étudier d'abord les passages de B-06 sur l'échelle des objets (marqués « * »).
+1. T-112 : essai des quatre leçons dans l'application par le porteur du projet.
+2. T-113 : leçon DRW-08, « Placer des objets dans un espace », dernière du module 2. Étudier d'abord les passages de B-06 sur l'échelle des objets (marqués « * ») et B-10, chapitres sur les intérieurs.

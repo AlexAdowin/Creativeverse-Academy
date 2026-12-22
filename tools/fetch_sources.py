@@ -13,7 +13,9 @@ OUT = Path(__file__).resolve().parent.parent / ".sources"
 GUTENBERG = {"B-03-speed": 14264, "B-04-dow": 45410, "B-05-ruskin": 30325,
              "B-06-storey": 20165, "B-09-munsell": 26054}
 ARCHIVE = {"B-07-bridgman": "constructive-anatomy-by-george-b.-bridgman",
-           "B-08-vanderpoel": "human-figure-john-vanderpoel"}
+           "B-08-vanderpoel": "human-figure-john-vanderpoel",
+           "B-10-norton": "freehandperspec00nortgoog",
+           "B-11-cross": "freehanddrawingl00crosiala"}
 BRIGGS = ["022", "023", "035", "093", "101", "102", "104", "105", "108"]
 KRITA = "https://docs.krita.org/en/"
 PAGES = {

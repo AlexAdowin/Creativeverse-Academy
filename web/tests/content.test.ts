@@ -18,7 +18,7 @@ describe("real content", () => {
   it("loads every lesson in both languages", () => {
     const { lessons, path: learningPath } = loadLibrary();
     expect(learningPath.modules).toHaveLength(10);
-    expect(lessons.map((l) => l.fr.id)).toEqual(["two-point-box", "cylinder-ellipses", "shade-a-color"]);
+    expect(lessons.map((l) => l.fr.id)).toEqual(["two-point-box", "cylinder-ellipses", "assemble-volumes", "shade-a-color"]);
     for (const l of lessons) for (const c of lessonChecks(l.en)) expect(c.fix.length).toBeGreaterThan(10);
   });
   it("finds the narrow version of a figure", () => {
@@ -29,7 +29,7 @@ describe("real content", () => {
 
 describe("invalid content stops the build", () => {
   const load = () => loadLibrary(dir);
-  it("accepts an untouched copy", () => expect(load().lessons).toHaveLength(3));
+  it("accepts an untouched copy", () => expect(load().lessons).toHaveLength(4));
   it("missing translation", () => { rmSync(lesson("en.md")); expect(load).toThrow("en.md is missing"); });
   it("missing figure", () => { rmSync(lesson("fig-2-horizon.svg")); expect(load).toThrow("missing figure"); });
   it("invalid header", () => { edit("fr.md", "level: beginner", "level: easy"); expect(load).toThrow("fr.md"); });
@@ -43,6 +43,6 @@ describe("invalid content stops the build", () => {
 
 it("hides drafts", () => {
   for (const f of ["fr.md", "en.md"]) edit(f, "status: ai-reviewed", "status: draft");
-  expect(loadLibrary(dir).lessons.map((l) => l.fr.id)).toEqual(["cylinder-ellipses", "shade-a-color"]);
+  expect(loadLibrary(dir).lessons.map((l) => l.fr.id)).toEqual(["cylinder-ellipses", "assemble-volumes", "shade-a-color"]);
 });
 it("makes readable anchors", () => expect(slugify("Quand la règle ne suffit plus")).toBe("quand-la-regle-ne-suffit-plus"));

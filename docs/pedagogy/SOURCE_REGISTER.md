@@ -54,8 +54,10 @@ Dates de publication : notées seulement lorsqu'elles ont été relevées.
 | B-07 | [*Constructive Anatomy*](https://archive.org/details/constructive-anatomy-by-george-b.-bridgman), 1920 | George B. Bridgman | Étudié en partie (introduction, masses) |
 | B-08 | [*The Human Figure*](https://archive.org/details/human-figure-john-vanderpoel), 1907 | John H. Vanderpoel | Étudié en partie (introduction) |
 | B-09 | [*A Color Notation*](https://www.gutenberg.org/ebooks/26054) | A. H. Munsell (1858-1918) | Étudié en partie (§ 11, 12, 20, 21) |
+| B-10 | [*Freehand Perspective and Sketching*](https://archive.org/details/freehandperspec00nortgoog), 1909 | Dora Miriam Norton | Étudié en partie (ch. II à VI, VIII, XXVII) |
+| B-11 | [*Free-Hand Drawing, Light and Shade and Free-Hand Perspective*](https://archive.org/details/freehanddrawingl00crosiala), 1892 | Anson Kent Cross (1862-1944) | Étudié en partie (p. 123 à 126) |
 
-**Droits sur les ouvrages anciens.** B-03 à B-06 et B-09 sont diffusés par Project Gutenberg, qui vérifie le domaine public pour les États-Unis. Dans les pays qui protègent une œuvre 70 ans après la mort de l'auteur, Speed (mort en 1957) reste protégé jusqu'à la fin de 2027. On reformule donc, sans reprendre ses textes ni ses images. La situation de B-07 et B-08 est à confirmer avant toute reprise d'image.
+**Droits sur les ouvrages anciens.** B-03 à B-06 et B-09 sont diffusés par Project Gutenberg, qui vérifie le domaine public pour les États-Unis. Dans les pays qui protègent une œuvre 70 ans après la mort de l'auteur, Speed (mort en 1957) reste protégé jusqu'à la fin de 2027. On reformule donc, sans reprendre ses textes ni ses images. La situation de B-07 et B-08 est à confirmer avant toute reprise d'image. Internet Archive indique que B-10 et B-11 ne sont plus protégés aux États-Unis ; la date de mort de Norton n'a pas été trouvée. L'exemplaire de B-10 vient de Google, qui demande un usage non commercial de ses fichiers : on ne redistribue ni le fichier ni ses images.
 
 Un ouvrage non consulté ne peut pas justifier une leçon.
 

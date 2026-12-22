@@ -46,7 +46,7 @@ export default async function LessonPage({ params }: Props) {
         <div className="text-xl"><Markdown nodes={lesson.intro} figures={lesson.figures} /></div>
         <Prerequisites lang={lang} items={prerequisites} />
       </div>
-      <div className="grid gap-x-16 gap-y-10 lg:grid-cols-[13rem_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-x-16 gap-y-10 lg:grid-cols-[13rem_minmax(0,1fr)]">
         <nav aria-label={t.inLesson} className="self-start text-base lg:sticky lg:top-6">
           <ol className="border-l-2 border-construct">
             {lesson.sections.map((s) => (

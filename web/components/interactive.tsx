@@ -7,6 +7,7 @@ import type { InteractiveId } from "@/lib/interactives";
 const components = {
   "two-point-box": dynamic(() => import("./two-point-box")),
   cylinder: dynamic(() => import("./cylinder")),
+  "mug-handle": dynamic(() => import("./mug-handle")),
   "shading-series": dynamic(() => import("./shading-series")),
 } satisfies Record<InteractiveId, unknown>;
 

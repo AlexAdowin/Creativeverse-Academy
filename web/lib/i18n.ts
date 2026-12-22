@@ -68,6 +68,12 @@ const fr = {
     faces: { top: "On voit le dessus.", under: "On voit le dessous.", none: "On ne voit ni le dessus, ni le dessous." },
     open: { top: "L’ellipse du haut est la plus ouverte.", base: "L’ellipse du bas est la plus ouverte.", same: "Les deux ellipses sont aussi ouvertes l’une que l’autre." },
   },
+  mug: {
+    label: "Tasse vue d’un peu plus haut, avec une anse qui tourne autour du centre O",
+    turn: "Tourner l’anse",
+    help: "La ligne bleue passe toujours par le centre O. Les deux attaches restent sur une même verticale.",
+    positions: { front: "L’anse est devant : on la voit par la tranche.", side: "L’anse est sur le côté : on voit ses deux attaches.", back: "L’anse est derrière : la tasse cache ses attaches." },
+  },
   shading: {
     label: "Vérificateur de série d’ombrage",
     help: "Ces nombres sont un exemple raté : la rangée B de la leçon. Remplacez-les par les vôtres, ou touchez une case de couleur pour la choisir.",
@@ -152,6 +158,12 @@ const en: Dictionary = {
     horizon: "Height of the horizon", top: "Height of the top", base: "Height of the base",
     faces: { top: "You see the top.", under: "You see the underside.", none: "You see neither the top nor the underside." },
     open: { top: "The upper ellipse is more open.", base: "The lower ellipse is more open.", same: "Both ellipses are equally open." },
+  },
+  mug: {
+    label: "Mug seen from slightly above, with a handle that turns around the center O",
+    turn: "Turn the handle",
+    help: "The blue line always passes through the center O. Both ends of the handle stay on the same vertical line.",
+    positions: { front: "The handle is in front: you see it edge-on.", side: "The handle is at the side: you see both of its ends.", back: "The handle is behind: the mug hides its ends." },
   },
   shading: {
     label: "Shading series checker",
