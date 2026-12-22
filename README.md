@@ -17,6 +17,8 @@ Cloner le dépôt, ouvrir Claude Code dans le dossier, puis taper `/resume-proje
 | [Exigences](docs/product/PRD.md) | Exigences, périmètre proposé, hypothèses, questions ouvertes |
 | [Carte du parcours](docs/pedagogy/CURRICULUM_MAP.md) | Les dix modules « Dessin et illustration » |
 | [Première leçon](content/drawing-illustration/construction/two-point-box/fr.md) | Leçon modèle, aussi [en anglais](content/drawing-illustration/construction/two-point-box/en.md) |
+| [Maquette](docs/design/mockups/index.html) | Accueil et leçon, à ouvrir dans un navigateur après clonage |
+| [Spécification du lecteur](docs/product/LESSON_READER_SPEC.md) | Première version de l'application |
 | [Stratégie de recherche](docs/pedagogy/RESEARCH_STRATEGY.md) | Méthode de construction des cursus |
 | [Registre des sources](docs/pedagogy/SOURCE_REGISTER.md) | Sources, statut de vérification, conditions de réutilisation |
 | [Modèle d'évaluation](docs/pedagogy/EVALUATION_MODEL.md) | Comment progresser et prouver ses acquis sans évaluateur |

@@ -128,7 +128,7 @@ Statuts : proposé, validé, remplacé. Date de toutes les entrées : 2026-12-22
 - **Décision** : lecteur bilingue en Next.js, React, TypeScript et Tailwind CSS, pages préparées à l'avance, progression gardée dans le navigateur, sans compte ni base.
 - **Justification** : utilisable tôt, léger pour le poste, base réutilisable ensuite.
 - **Conséquences** : progression liée à un seul navigateur, ce que l'interface doit dire. Spécification et maquette avant le code.
-- **Statut** : proposé.
+- **Statut** : validé le 2026-12-22 pour les outils et la préparation. Le code attend la validation de la maquette.
 
 ## D-017 — Projet transportable
 - **Problème** : continuer à tout moment sur un autre appareil, avec un autre compte Claude.

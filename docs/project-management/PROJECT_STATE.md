@@ -24,7 +24,7 @@ Mise à jour : 2026-12-22.
 - Aucun apprenant n'a encore essayé les leçons.
 
 ## Validation en attente
-- D-016 : lecteur de leçons en Next.js, React, TypeScript et Tailwind CSS. Ne rien installer ni coder avant l'accord du porteur du projet.
+- [Maquette](../design/mockups/index.html), [spécification](../product/LESSON_READER_SPEC.md) et [design system](../design/DESIGN_SYSTEM.md) du lecteur de leçons. Ne rien installer ni coder avant l'accord du porteur du projet. Les outils (D-016) sont validés.
 
 ## Non commencé
 Spécification, architecture définitive, développement, laboratoires.
@@ -42,8 +42,9 @@ D-015 fixe l'étendue du parcours et remplace D-003. Voir [DECISIONS_LOG.md](DEC
 - Figures : alignement du coin arrière vérifié par calcul, rendu contrôlé dans Firefox.
 - Sections, exercices et critères en nombre égal dans les deux langues.
 - Relecture par un agent distinct : trois attributions fausses et plusieurs imprécisions trouvées, puis corrigées.
+- Maquette, dans Firefox seulement : trois états de l'horizon, 400 déplacements au clavier sans valeur invalide, auto-évaluation oui/non. Souris et tactile non testés automatiquement.
 - Aucun test logiciel : il n'y a pas d'application.
 
 ## Prochaine tâche
 1. T-112 : essai de la leçon modèle par le porteur du projet.
-2. T-114 : spécification et maquette du lecteur de leçons, dès que D-016 est validée.
+2. T-115 : socle du lecteur, dès que la maquette est validée.

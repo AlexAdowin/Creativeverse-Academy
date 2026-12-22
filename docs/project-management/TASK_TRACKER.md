@@ -32,4 +32,5 @@ Statuts : à faire, en cours, bloqué, terminé.
 | T-111 | Trouver des sources pour le module 8, personnages et décors | À faire |
 | T-112 | Essai de la leçon modèle par le porteur du projet | À faire |
 | T-113 | Module 2 complet (DRW-05 à DRW-08) | Après T-112 |
-| T-114 | Spécification et maquette du lecteur de leçons, sans compte ni base | En attente de validation, avec le choix de la stack (D-016) |
+| T-114 | Spécification et maquette du lecteur de leçons, sans compte ni base | Terminé, à valider par le porteur du projet |
+| T-115 | Lecteur, étape 1 : socle Next.js, lecture des contenus, contrôles de construction | Après validation de la maquette |

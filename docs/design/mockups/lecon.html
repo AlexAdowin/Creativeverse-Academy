@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Construire une boîte en perspective (maquette)</title><link rel="stylesheet" href="mockup.css"></head><body>
+<div class="mock-note">Maquette à valider. Contenu abrégé, rien n’est enregistré.</div>
+<div class="wrap">
+<header class="top"><a class="brand" href="index.html">CreativeVerse Academy</a>
+<nav aria-label="Principal"><a href="index.html#parcours">Parcours</a><span class="lang"><b>FR</b> <span>EN</span></span></nav></header>
+<main class="lesson">
+<div class="lesson-head"><a href="index.html#parcours">Construction et perspective</a>
+<h1>Construire une boîte en perspective</h1>
+<p>Une boîte bien construite sert de base à presque tout : un meuble, une maison, une tête. Prenez une feuille, un crayon et une règle.</p></div>
+<div class="lesson-grid">
+<nav class="toc" aria-label="Dans cette leçon"><ol><li><a href="#geste">Le geste clé</a></li><li><a href="#demo">Démonstration</a></li><li><a href="#horizon">La place de l’horizon</a></li><li><a href="#conseils">Conseils</a></li><li><a href="#exercice">Exercice</a></li><li><a href="#verifier">Vérifier seul</a></li></ol></nav>
+<div>
+<section id="geste"><h2>Le geste clé</h2><p class="key">Chaque arête qui s’éloigne vise un point de fuite. Les arêtes verticales restent verticales.</p></section>
+<section id="demo"><h2>Démonstration</h2>
+<figure class="fig wide"><img src="../../../content/drawing-illustration/construction/two-point-box/fig-1-steps.svg" alt="Quatre étapes : l’arête proche AB sous l’horizon, les lignes vers V1 et V2, les deux faces visibles, puis le dessus et les arêtes cachées."></figure>
+<ol class="steps"><li>Tracez l’horizon H, placez V1 et V2, puis l’arête proche AB.</li><li>Reliez légèrement A et B à V1, puis à V2.</li><li>Coupez ces lignes par deux verticales, CD et EF.</li><li>Reliez C et D à V2, E et F à V1. Les lignes se croisent en G et J.</li></ol>
+<p><strong>Le contrôle caché :</strong> G et J doivent se trouver sur une même verticale. S’ils sont décalés, une ligne est fausse.</p></section>
+<section id="horizon"><h2>La place de l’horizon change tout</h2><p>Montez et descendez l’horizon avec V1 ou V2. Observez la face qui apparaît.</p>
+<figure class="demo wide" data-box><svg viewBox="0 0 640 420" role="group" aria-label="Boîte en perspective à manipuler"></svg><figcaption><output aria-live="polite"></output>Souris, doigt ou flèches du clavier.</figcaption></figure></section>
+<section id="conseils"><h2>Conseils</h2><ul class="tips"><li><strong>Éloignez V1 et V2.</strong> S’ils sont trop proches, la boîte paraît étirée.</li><li><strong>Tracez léger, repassez ensuite.</strong> Vous pourrez corriger sans tout effacer.</li><li><strong>Dessinez les arêtes cachées.</strong> Elles donnent le contrôle entre G et J.</li></ul></section>
+<section id="exercice"><h2>Exercice</h2><p>Sur une feuille, tracez un horizon, deux points de fuite et trois boîtes : une au-dessus, une traversée, une au-dessous.</p>
+<details><summary>Je bloque</summary><p>Reproduisez seulement la figure, une étape par feuille. Ne passez à la suivante que si l’étape est juste.</p></details></section>
+<section id="verifier"><h2>Vérifier seul</h2><p>Prolongez vos arêtes à la règle, puis répondez. Il n’y a pas de note : un « non » vous montre quoi corriger.</p>
+<ul class="checks" id="checks"></ul><p class="result" id="result" aria-live="polite"></p></section>
+</div></div></main>
+<footer class="foot">Source : G. A. Storey, <cite>The Theory and Practice of Perspective</cite>. Relu par IA à partir des sources citées, non relu par un expert.</footer>
+</div><script src="box.js"></script><script>
+const items=[["V1 et V2 sont sur l’horizon.","Replacez les deux points sur la même ligne horizontale."],["Toutes les verticales sont parallèles au bord de la feuille.","Comparez chaque verticale au bord de la feuille et redressez-la."],["Chaque arête prolongée passe à moins de 3 mm de son point de fuite.","Refaites seulement l’arête qui s’écarte."],["G et J sont sur une même verticale.","Contrôlez les huit lignes : A et B vers V1 et V2, C et D vers V2, E et F vers V1."],["La boîte montre la bonne face selon l’horizon.","Sous l’horizon, on voit le dessus. Au-dessus, le dessous."]];
+const list=document.getElementById("checks"),result=document.getElementById("result");
+list.innerHTML=items.map(([q],i)=>`<li><fieldset><legend>${q}</legend><div class="yn"><label><input type="radio" name="c${i}" value="yes"><span>Oui</span></label><label><input type="radio" name="c${i}" value="no"><span>Non</span></label></div></fieldset><p class="fix" hidden></p></li>`).join("");
+list.addEventListener("change",(e)=>{const i=+e.target.name.slice(1),fix=e.target.closest("li").querySelector(".fix");fix.hidden=e.target.value==="yes";fix.textContent=items[i][1];
+const v=[...list.querySelectorAll("input:checked")].map(x=>x.value),no=v.filter(x=>x==="no").length;
+result.textContent=v.length<items.length?`${v.length} réponses sur ${items.length}`:no?`${no} point${no>1?"s":""} à corriger, puis refaites une boîte.`:"Tout est juste. Refaites trois boîtes dans quelques jours pour confirmer.";});
+</script></body></html>
